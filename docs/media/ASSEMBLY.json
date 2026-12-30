@@ -1,0 +1,99 @@
+{
+ "role": "PRESENTATION_ASSEMBLY",
+ "plan": {
+  "segments": [
+   {
+    "card": {
+     "title": "Frontier-based semantic river survey with three UAVs",
+     "lines": [
+      "Certified completion relative to a GIS river corridor: a simulation study",
+      "Do Thi Khanh Ha \u00b7 MSc thesis, University of Turku",
+      "All footage is simulation. No hardware flight is shown."
+     ],
+     "seconds": 5
+    }
+   },
+   {
+    "card": {
+     "title": "1 \u00b7 The system in Unreal Engine",
+     "lines": [
+      "Live rendering of the frozen configuration (W1G), Ounasjoki 450 m, played at 2x.",
+      "Staged kinematic pose commands, not flight dynamics. The water segmenter was fine-tuned on renders of this river. One mission (n = 1).",
+      "Left: simulator view; dots mark UAV 1 (red), 2 (purple), 3 (green). Right: shared semantic task map and completion certificate."
+     ],
+     "seconds": 7
+    }
+   },
+   {
+    "video": "external/research-artifacts/frontier-recording-r4/composite.mp4",
+    "speed": 2.0
+   },
+   {
+    "card": {
+     "title": "2 \u00b7 When the GIS map is wrong",
+     "lines": [
+      "Both planners are given a river centreline shifted 20 m (offline replay, ideal labels).",
+      "The sweep that trusts the GIS line observes 66 % of the water and is not certified; the frontier survey observes all of it and certifies."
+     ],
+     "seconds": 6
+    }
+   },
+   {
+    "video": "external/research-artifacts/video-scene2-c1g-ounasjoki-shift-20/comparison.mp4"
+   },
+   {
+    "card": {
+     "title": "3 \u00b7 Keeping the UAVs apart",
+     "lines": [
+      "Same start pose, offline replay. Without the separation package two UAVs come within 0.53 m and all three end at one point.",
+      "With buffered Voronoi separation the closest pair is 10.8 m. This is commanded separation in a kinematic model, not a flight-safety claim."
+     ],
+     "seconds": 6
+    }
+   },
+   {
+    "video": "external/research-artifacts/video-scene3-p1g-separation-ounasjoki-d21-r2/separation.mp4"
+   },
+   {
+    "card": {
+     "title": "4 \u00b7 A limitation",
+     "lines": [
+      "The certificate is about the water connected to the mapped river.",
+      "On Oulankajoki part of the water is not connected: the certificate fires with 67 % of the band's water observed. This is predictable from GIS before flight."
+     ],
+     "seconds": 6
+    }
+   },
+   {
+    "video": "external/research-artifacts/video-scene4-w4g-oulankajoki-d01/comparison.mp4"
+   },
+   {
+    "card": {
+     "title": "Measured offline, frozen configuration",
+     "lines": [
+      "Three connected reaches, 40 start poses, ideal or calibrated-noise labels: 238 of 240 runs certified, 0 false completions (59 of 60 on confirmatory poses).",
+      "Sweep along the GIS line + certificate repair: three-lane 60 of 60 certified at 0.95-1.21x the frontier survey's travel; a one-lane sweep alone never certifies.",
+      "GIS centreline shifted 10-30 m: the survey is complete in all 18 runs; in 4 of them the return to station is not confirmed."
+     ],
+     "seconds": 10
+    }
+   },
+   {
+    "card": {
+     "title": "What this does not show",
+     "lines": [
+      "No flight dynamics, wind or real imagery; offline sensing is a flat renderer.",
+      "Disconnected water (3 of 10 reaches) defeats the certificate's meaning; it is flagged from GIS before flight."
+     ],
+     "seconds": 6
+    }
+   }
+  ]
+ },
+ "source_sha256": {
+  "external/research-artifacts/frontier-recording-r4/composite.mp4": "1fe3756b6fdfb509a235067a40587b18b92fda4f3a20203693e9beaf09abf481",
+  "external/research-artifacts/video-scene2-c1g-ounasjoki-shift-20/comparison.mp4": "025ac907ed70530ca31843ee4af470a4233c849452fb8e67db13f111b76b7651",
+  "external/research-artifacts/video-scene3-p1g-separation-ounasjoki-d21-r2/separation.mp4": "3bdb8bfc48e28731c1ffb5df51cb3ca3b84a375729a4dbd5dfd752f990f99e82",
+  "external/research-artifacts/video-scene4-w4g-oulankajoki-d01/comparison.mp4": "7d8f1d9513c6dcf1efe386a0e339bd991f2b6b6018c79ccae16cbbba8e8e76bb"
+ }
+}

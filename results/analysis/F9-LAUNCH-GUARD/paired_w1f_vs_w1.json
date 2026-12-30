@@ -1,0 +1,178 @@
+{
+  "aurajoki": {
+    "pairs": 20,
+    "certified": {
+      "W1": 19,
+      "W1U": 20,
+      "W1_wilson": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "W1U_wilson": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    "false_completions": {
+      "W1": 0,
+      "W1U": 0
+    },
+    "travel_ratio": {
+      "n": 20,
+      "ratio_mean": 1.0287696854185853,
+      "ratio_upper95": 1.056444254244445,
+      "ratio_median": 1.0
+    },
+    "captures_ratio": {
+      "n": 20,
+      "ratio_mean": 1.077968833063982,
+      "ratio_upper95": 1.1169773717091716,
+      "ratio_median": 1.0307764064044151
+    },
+    "W1U_min_survey_separation_m": 10.000602653536047,
+    "status_changes": [
+      {
+        "stratum": "ideal",
+        "draw": 16,
+        "W1": "NO_FEASIBLE_CONTINUATION_FOUND",
+        "W1U": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT"
+      }
+    ],
+    "draw_unit": {
+      "travel": {
+        "n": 20,
+        "ratio": 1.0307100488796244,
+        "lower": 0.9959289087165867,
+        "upper": 1.0667058617973666
+      },
+      "tost_5pct": {
+        "n": 20,
+        "margin": 0.05,
+        "p": 0.13615378939468323,
+        "equivalent": false
+      },
+      "certified_only_base": 0,
+      "certified_only_test": 1,
+      "mcnemar_p": 1.0
+    }
+  },
+  "lapuanjoki": {
+    "pairs": 20,
+    "certified": {
+      "W1": 17,
+      "W1U": 20,
+      "W1_wilson": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "W1U_wilson": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    "false_completions": {
+      "W1": 0,
+      "W1U": 0
+    },
+    "travel_ratio": {
+      "n": 20,
+      "ratio_mean": 1.1687685531245802,
+      "ratio_upper95": 1.2624504020831508,
+      "ratio_median": 1.0370798729052224
+    },
+    "captures_ratio": {
+      "n": 20,
+      "ratio_mean": 1.1513289795618828,
+      "ratio_upper95": 1.2406653707858293,
+      "ratio_median": 1.0223432940117576
+    },
+    "W1U_min_survey_separation_m": 10.000489207399596,
+    "status_changes": [
+      {
+        "stratum": "ideal",
+        "draw": 1,
+        "W1": "NO_FEASIBLE_CONTINUATION_FOUND",
+        "W1U": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT"
+      },
+      {
+        "stratum": "ideal",
+        "draw": 7,
+        "W1": "NO_FEASIBLE_CONTINUATION_FOUND",
+        "W1U": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT"
+      },
+      {
+        "stratum": "ideal",
+        "draw": 20,
+        "W1": "NO_FEASIBLE_CONTINUATION_FOUND",
+        "W1U": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT"
+      }
+    ],
+    "draw_unit": {
+      "travel": {
+        "n": 20,
+        "ratio": 1.1680331130109463,
+        "lower": 1.0657881505568503,
+        "upper": 1.2800868093506437
+      },
+      "tost_5pct": {
+        "n": 20,
+        "margin": 0.05,
+        "p": 0.9875150346950117,
+        "equivalent": false
+      },
+      "certified_only_base": 0,
+      "certified_only_test": 3,
+      "mcnemar_p": 0.25
+    }
+  },
+  "ounasjoki": {
+    "pairs": 20,
+    "certified": {
+      "W1": 20,
+      "W1U": 20,
+      "W1_wilson": [
+        0.8388748419471806,
+        1.0
+      ],
+      "W1U_wilson": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    "false_completions": {
+      "W1": 0,
+      "W1U": 0
+    },
+    "travel_ratio": {
+      "n": 20,
+      "ratio_mean": 1.0,
+      "ratio_upper95": 1.0,
+      "ratio_median": 1.0
+    },
+    "captures_ratio": {
+      "n": 20,
+      "ratio_mean": 1.0,
+      "ratio_upper95": 1.0,
+      "ratio_median": 1.0
+    },
+    "W1U_min_survey_separation_m": 10.002786350287872,
+    "status_changes": [],
+    "draw_unit": {
+      "travel": {
+        "n": 20,
+        "ratio": 0.9943378500275047,
+        "lower": 0.9670233737618203,
+        "upper": 1.022423849126982
+      },
+      "tost_5pct": {
+        "n": 20,
+        "margin": 0.05,
+        "p": 0.0021571461909448697,
+        "equivalent": true
+      },
+      "certified_only_base": 0,
+      "certified_only_test": 0,
+      "mcnemar_p": 1.0
+    }
+  }
+}

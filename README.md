@@ -1,68 +1,133 @@
-# Multi-UAV Semantic River Survey with Frontier-Based Exploration
+# Multi-UAV semantic river survey with frontier-based exploration
 
-Do Thi Khanh Ha · University of Turku · MSc research in progress
+**Thi Khanh Ha Do · University of Turku · MSc research in progress**
 
-**When can three UAVs stop surveying a river?** A connected channel can lead the fleet to new water as it explores. A separate channel may leave no trace on the shared map. This study compares a stopping decision made from onboard observations with water coverage measured afterwards against a reference mask.
+When can three UAVs stop surveying a river? The fleet can follow a connected channel until the shared map has no significant frontier. A separate pool may never appear on that map. This simulation study tests how often a map-based stopping decision agrees with observation coverage measured afterwards against an independent reference mask.
 
-The contribution is an integrated simulation study of how this decision behaves under travel, sensing and separation constraints. This repository provides the core algorithms and selected run records. It supports inspecting individual decisions without the simulator.
+## Watch a survey
 
-```mermaid
-flowchart TD
-  A[Aligned depth, water labels and pose] --> B[Shared spatial task map]
-  B --> C[Channel components and unseen neighbours]
-  C --> D{Map closure?}
-  D -->|No| E[Frontier and centreline viewpoints]
-  E --> F[A* routes and budgeted fleet assignment]
-  F --> G[Separation filter and staged motion]
-  G --> A
-  D -->|Yes| H[Check extent and recover fleet]
-  B --> I[Offline coverage evaluation]
-  J[Reference water mask] --> I
-```
+[![Ounasjoki simulation with three UAVs and the shared map at five times speed](docs/media/survey_demo_5x.gif)](https://raw.githubusercontent.com/khanhhado1208/multi-uav-frontier-river-survey/main/docs/media/supplementary_video.mp4)
 
-## Run locally
+[Watch or download the 2 min 29 s video](https://raw.githubusercontent.com/khanhhado1208/multi-uav-frontier-river-survey/main/docs/media/supplementary_video.mp4) · [Full dashboard image](docs/media/planning.png) · [Disconnected-water failure](docs/media/oulankajoki.png) · [Recording provenance](docs/media/ASSEMBLY.json)
 
-Use Python 3.10–3.12 in a clean virtual environment. From the repository root run
+The opening sequence is a recorded Unreal Engine and Project AirSim mission on Ounasjoki, a training river. The R4 demonstration is unscored. The video also contains offline replays with evaluator-only water truth. In the shifted-prior segment, “complete” refers to the map predicate. Recovery succeeded in 14 of 18 frontier runs.
 
-```sh
-python -m pip install '.[test]'
+![Recorded planning step 13 with RGB images, predicted water outlines, task grid, frontiers and selected targets](docs/media/planning.png)
+
+The yellow outlines show SegFormer predictions. Lines trace executed endpoints. Stars identify selected observation targets. The map is the snapshot after step 12, immediately before planning step 13.
+
+## Method and repository layout
+
+1. Three simulated UAVs acquire aligned RGB, depth and pose. A [SegFormer worker](tools/water_segformer_worker.py) estimates water labels.
+2. The [mission](tools/map_assisted/survey_mission.py) projects samples into a common metric frame. The [shared map](src/semantic_uav_coverage/spatial_task_map.py) retains observations and identifies frontiers adjacent to the mapped channel.
+3. The planner selects viewpoints, computes A* routes and assigns targets subject to return, image and separation constraints. The controller executes staged kinematic movements.
+4. The mission records map closure and recovery separately. The [evaluator](tools/map_assisted/map_scoring_w2.py) measures which reference water cells were observed and how accurately water was labelled.
+
+[Method and equations](docs/METHOD.md) · [Experiments and evidence](docs/EXPERIMENTS.md) · [Limitations](docs/LIMITATIONS.md)
+
+| Directory | Contents |
+|---|---|
+| [src](src) | Research modules and the portable example |
+| [tools/map_assisted](tools/map_assisted) | Controller, simulator adapters, baselines, campaign drivers and scoring |
+| [tools/live](tools/live) and [unreal](unreal) | Live launcher, dashboard and native project source |
+| [configs](configs) and [data](data) | Draws, priors, scenes and derived terrain inputs |
+| [results](results) and [docs/paper](docs/paper) | Recorded evidence, generated tables and figures |
+| [tests](tests) | Software verification and regression tests |
+
+## Install and run on CPU
+
+Use Linux, Git and Python 3.10 with venv. The CPU example needs no simulator or GPU. Install FFmpeg for the video commands.
+
+```bash
+git clone https://github.com/khanhhado1208/multi-uav-frontier-river-survey.git
+cd multi-uav-frontier-river-survey
+unset PYTHONPATH
+python3.10 -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test,gis]'
 python -m pip check
-python -m pytest -q
 python demo.py
+python -m pytest -ra -q
+make check-run
+make tables figures
 ```
 
-[The demo](demo.py) recounts the [recorded runs](runs.csv), then runs one planning round on the synthetic canopy fixture from the viewpoint tests. It proposes three viewpoints while the map remains open. The 100 m fixture uses a straight channel and a supplied obstacle surface. No images are rendered or vehicles flown. [Tests](tests/test_survey.py) also exercise failure cases, including false land labels that hide a lateral frontier.
+The demo recounts [90 selected records](runs.csv) and proposes three targets on a synthetic fixture. Expect one significant frontier and an open map. The reference check runs a complete offline Ounasjoki mission and compares it with the archived draw 21. The paper commands rebuild five tables and four figures.
 
-## Recorded simulation evidence
+## Reproduce the offline experiments
 
-| Setting | Certified / valid | Certified below 99% observation |
+Run from the root with the CPU environment active. Use an absolute output directory **outside** the checkout. The full campaign needs approximately 106 GiB of output space and 4.3 CPU-hours on the original machine. For just two cases use a fresh directory and the following commands.
+
+```bash
+export RUNS="$(mktemp -d)"
+export OPENBLAS_NUM_THREADS=1
+python tools/map_assisted/w4_campaign.py --root "$RUNS/rerun-w4-g-001" --arms W1G --worlds ounasjoki --strata ideal --first-draw 21 --draws 1
+python tools/map_assisted/w4_campaign.py --root "$RUNS/rerun-w4-g-001" --arms W1G --worlds oulankajoki --strata ideal --first-draw 1 --draws 1 --oulankajoki-inputs data/oulankajoki_inputs_018
+```
+
+For all six families, start in a new directory. Keep its absolute path for resumption. The runner skips rows already in the corresponding summaries.
+
+```bash
+export RUNS="$(mktemp -d)"
+OPENBLAS_NUM_THREADS=1 PYTHON=python scripts/run_frozen_campaign.sh
+python scripts/verify_campaign.py "$RUNS"
+PYTHONPATH=src python tools/map_assisted/rerun_w1g_analysis.py --raw "$RUNS" --out "$RUNS/analysis"
+```
+
+### Visualise a premature stop
+
+![Oulankajoki offline map with missed water shown in red](docs/media/oulankajoki.png)
+
+On Oulankajoki development draw 1 the fleet certified its mapped task after 32 steps. It observed **67.01%** of reference water. Red areas remained unseen. This replay shows recorded endpoints and the final observation map. It requires FFmpeg on PATH and a new output directory.
+
+```bash
+python tools/map_assisted/replay_comparison_video.py --left "$RUNS/rerun-w4-g-001/oulankajoki_W1G_ideal_d01" --left-label 'W1G Oulankajoki, draw 01' --world oulankajoki --title 'Disconnected water after map closure' --footer 'Offline simulation | Ideal labels | Evaluator reference shown' --note 'The mission certified its map. Red cells show reference water that was never observed.' --out "$RUNS/visuals/oulankajoki"
+```
+
+Open `$RUNS/visuals/oulankajoki/comparison.mp4` or `final_reveal.png`. To render the dashboard from the original R4 recording package, run `python tools/live/render_snapshot.py "$R4_RUN" --step 13 --out "$RUNS/planning.png"`. R4 requires its archived intermediate snapshots.
+
+## Run the three-UAV photorealistic mission
+
+The verified route uses an NVIDIA GPU, Vulkan, the original Linux packaged GIS world and a matching water checkpoint. **The cooked maps and trained weights require separate authorised access.** The [asset guide](docs/REPRODUCIBILITY.md) lists the exact paths, preparation requirements and checksums. A stock simulator alone cannot supply this river scene.
+
+Create separate controller and inference environments. Keep the CPU environment active for the launcher.
+
+```bash
+python3.11 -m venv .backend
+.backend/bin/python -m pip install projectairsim==1.0.2 numpy==2.2.6 shapely==2.1.2 pillow==12.3.0 pyproj==3.7.2
+.backend/bin/python -m pip check
+python3.10 -m venv .perception
+.perception/bin/python -m pip install torch==2.11.0 torchvision==0.26.0 transformers==4.57.6 numpy==1.26.4 pillow==11.3.0
+.perception/bin/python -m pip check
+export HADO_PACKAGE_ROOT="${ASSETS:?set ASSETS to the absolute package root}"
+export SURVEY_WORKER_CMD="$PWD/.perception/bin/python"
+export SURVEY_MISSION_PYTHON="$PWD/.backend/bin/python"
+export SURVEY_WATER_CHECKPOINT="$ASSETS/models/segformer_b4_water_ounasjoki"
+export LIVE="$(mktemp -d)"
+python tools/live/heldout_live_campaign.py --out "$LIVE" --worlds lapuanjoki --draws 21 --dry-run
+python tools/live/heldout_live_campaign.py --out "$LIVE" --worlds lapuanjoki --draws 21 --max-launches 1
+```
+
+The driver generates the three spawn poses, starts the off-screen renderer, connects the controller, executes W1GL and scores valid runs. Leave ports 8989 and 8990 free. Check `launches.json` before `summary.json`. The latter contains the mission directory, with `result.json`, trajectories, `mission_events.jsonl`, task grids and capture files. A launch rejected before the first step yields no survey score.
+
+## Recorded outcomes and limitations
+
+The [reproduction check](docs/REPRODUCIBILITY.md#comparing-results) covered all 1,064 offline missions. All four analysis files matched the archived versions byte for byte. The table below highlights the ideal-label confirmatory subset and the separate live study. The Lapuanjoki replay contributes no extra trial.
+
+| Population | Terminal certifications | Certified below 99% observation |
 |---|---:|---:|
-| Offline, three connected reaches | 59/60 | 0 |
-| Offline, Oulankajoki (four water components) | 20/20 | 20 |
-| Live simulation, two held-out reaches | 9/10 | 0 |
+| Connected reaches, ideal labels, draws 21–40 | 59/60 | 0 |
+| Oulankajoki, ideal labels, draws 21–40 | 20/20 | 20 |
+| Live simulation on two rivers excluded from segmentation fine-tuning | 9/10 | 0 |
 
-![Observation coverage by reach for the 80 ideal-label runs](coverage.png)
+![Observation coverage on the 80 confirmatory ideal-label records](coverage.png)
 
-Each horizontal group shows start draws 21–40 in order. The dashed line marks 99%. The cross on Lapuanjoki marks a run that observed all reference water cells but found no feasible continuation. Conversely, all Oulankajoki runs closed the mapped task with only about two thirds of reference water observed. Repeated starts on one reach demonstrate a failure mode. They cannot estimate its frequency on other rivers.
+The cross marks a Lapuanjoki run with full reference observation but no feasible continuation. Two live launch-guard movements fell below 2 m of clearance, with a minimum of −2.28 m. Kinematic movement can pass through obstacles. These results establish neither physical flight safety nor river-wide completeness from map closure. Repeated start poses on the same reach cannot establish prevalence across rivers.
 
-- **W1G** used exact poses and ideal reference-derived labels on 450 m reaches. Ounasjoki and Aurajoki each certified 20/20, Lapuanjoki 19/20. These are the confirmatory ideal-label records only.
-- **W1GL** used a SegFormer water head in Unreal Engine and Project AirSim on Lapuanjoki and Aurajoki, draws 21–25. Neither reach was used for fine-tuning on Ounasjoki. The first of 11 launches failed before any mission step because a robot configuration was missing. Protocol amendment A1 excluded it. The remaining ten include the unsuccessful Aurajoki draw 22.
-- **Safety limitation.** Two live launch-guard movements fell below the 2 m clearance requirement, reaching −2.28 m relative to the canopy surface. Blank live guard readings mean no guard flight or an offline row. Kinematic pose commands can pass through obstacles. Certification gives no physical safety guarantee.
+See [reproducibility](docs/REPRODUCIBILITY.md) for verified execution modes, external inputs and tests. The evaluator counts distinct reference water cells with a valid observation, independent of the predicted label. Map IoU measures a different property.
 
-The CSV contains selected fields from the frozen campaign summaries and live clearance audit. Recounting uses terminal status for certification and the raw completion flag with coverage below 0.99 for premature closure. The demo cannot regenerate those observations. The simulator adapter, full mission loop, GIS worlds, raw frames, trained weights and GPU inference environment are external.
+## Citation and rights
 
-## From measurements to decisions
+Use [CITATION.cff](CITATION.cff) and identify the revision. The [MIT licence](LICENSE) applies to authorised project code. [Third-party notices](THIRD_PARTY_NOTICES.md) cover data provenance, models, media and simulator restrictions. This is ongoing MSc research.
 
-1. **Projection.** In [planning.py](src/river_survey/planning.py), `project_with_depth` samples every 12 pixels. For positive finite optical-axis depth $d$, the world point is $p_{WB}+R_{WB}(t_{BC}+R_{BC}dK^{-1}[u,v,1]^T)$. Rotations map camera to body and body to world. Intrinsics use pixels. World distances use metres in a translated EPSG:3067 frame. Survey altitude is 25 m. Capture checks use a 23–27 m height band, 1 m position tolerance and 0.5° attitude tolerance.
-2. **Mapping.** `integrate_capture` accepts aligned labels and depth after admission. [SpatialTaskMap](src/river_survey/spatial.py) floors each horizontal coordinate relative to the grid origin at 2 m resolution. Samples within ±1.5 m of the water plane contribute votes. A strict majority marks water. Higher and lower returns have separate counts. They can establish that a cell was seen without measuring water at the plane.
-3. **Exploration.** `task_component` selects eight-connected water components intersecting the centreline, falling back to the nearest component when necessary. A frontier cell borders an unseen in-region neighbour. `owed_clusters` includes frontier clusters of at least three cells and unseen centreline groups. `safe_viewpoints` tries offsets and rotated footprints, checking predicted clearance against the 2 m minimum plus a 1 m margin.
-4. **Assignment.** `SafeRouter.route` searches a windowed eight-neighbour grid over the 4 m prior surface. It forces the start cell free. A route alone cannot certify clearance along each segment. `residual_assign` exposes the nearest-pair branch of the original mission loop. It greedily selects feasible pairs by routed distance, spacing viewpoints by at least 30 m. Each UAV must satisfy $D_{used}+D_{out}+D_{return}\\leq2160$ m after reserving 10% of 2400 m. The full loop also limits each vehicle to 96 observations and 96 inferences.
-5. **Motion.** [joint_filter](src/river_survey/separation.py) constrains simultaneous planar displacements using buffered Voronoi cells. The 10 m nominal separation assumes feasible initial positions and synchronized straight segments, subject to numerical tolerance. The simulator stages motion between decisions. Full launch, clearance composition and recovery logic are outside this extraction.
-6. **Stopping.** `certificate` requires nonempty in-region task water, no significant frontier and no unseen centreline cells. Contact with the lateral boundary or a significant adjacent group of water-like below-plane returns can leave extent unresolved. The mission distinguishes that outcome from successful closure. Exhausting available actions alone cannot establish closure.
-7. **Evaluation.** [score_grids](src/river_survey/evaluation.py) uses reference water cells $T$ in the flat-ended 300 m buffer around the 450 m centreline. With $O$ the cells having positive plane observation counts, coverage is $|T\\cap O|/|T|$, undefined for empty $T$. Classification errors can affect map IoU without changing this count. The reference mask is unavailable to the planner.
-
-## Attribution and redistribution
-
-The original [MIT licence](LICENSE) is retained. NumPy and SciPy use BSD licences. Shapely uses BSD terms and its wheels include GEOS under LGPL terms. pytest and setuptools use MIT licences. All install separately. No third-party binaries, geographic layers, model files or simulator assets are bundled.
-
-Claude Code, OpenAI Codex and ChatGPT provided substantial assistance with implementation, execution, analysis and writing. Codex prepared this extraction. The author directed the research and is responsible for interpretation.
+Claude Code, OpenAI Codex and ChatGPT provided substantial assistance with implementation, execution, analysis and writing. The author directed the research and is responsible for interpretation.

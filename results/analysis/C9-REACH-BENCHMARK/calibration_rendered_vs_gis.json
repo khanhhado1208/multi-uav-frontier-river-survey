@@ -1,0 +1,50 @@
+{
+ "sources": {
+  "ounasjoki": "results/analysis/CORRIDOR-SCREEN-007/qualifier_inputs_01/water_3067.geojson",
+  "aurajoki": "results/analysis/TRANSFER-AURAJOKI/inputs_01/water_3067.geojson",
+  "lapuanjoki": "external/archive/results/analysis/GENERALIZATION-020/world/inputs_01/water_3067.geojson",
+  "oulankajoki": "external/research-artifacts/oulankajoki-inputs-018/water_3067.geojson"
+ },
+ "results": {
+  "ounasjoki": {
+   "band_iou_rendered_vs_gis": 0.62,
+   "rendered_m2": 30896,
+   "gis_m2": 48918,
+   "gis_predictor": {
+    "components": 3,
+    "S3_f_out": 0.4235,
+    "S3_pred": false
+   }
+  },
+  "aurajoki": {
+   "band_iou_rendered_vs_gis": 0.98,
+   "rendered_m2": 24199,
+   "gis_m2": 24473,
+   "gis_predictor": {
+    "components": 1,
+    "S3_f_out": 0.0,
+    "S3_pred": true
+   }
+  },
+  "lapuanjoki": {
+   "band_iou_rendered_vs_gis": 0.941,
+   "rendered_m2": 28648,
+   "gis_m2": 30384,
+   "gis_predictor": {
+    "components": 1,
+    "S3_f_out": 0.0,
+    "S3_pred": true
+   }
+  },
+  "oulankajoki": {
+   "band_iou_rendered_vs_gis": 0.612,
+   "rendered_m2": 37606,
+   "gis_m2": 57789,
+   "gis_predictor": {
+    "components": 6,
+    "S3_f_out": 0.5616,
+    "S3_pred": false
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "c9_lestijoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_lestijoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_lestijoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_lestijoki",
+  "map": "/Game/c9_lestijoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_lestijoki",
+  "origin_epsg3067": [
+    345078.0,
+    7095039.0
+  ]
+}

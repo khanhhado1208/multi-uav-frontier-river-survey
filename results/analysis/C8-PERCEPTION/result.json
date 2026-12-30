@@ -1,0 +1,167 @@
+{
+ "calibration": {
+  "fp_rate": 0.006174929785072605,
+  "fn_rate": 0.021527871507625862,
+  "land_points": 50203,
+  "water_points": 74090,
+  "blob_m2": 13.776662484316185,
+  "blobs": 501,
+  "kappa": 0.27708779443254816,
+  "kappa_pairs": 4670
+ },
+ "groups": {
+  "O": {
+   "world": "ounasjoki",
+   "status": "NOT_TESTABLE: every run replays the calibration mission"
+  },
+  "L": {
+   "fp_rate": 0.013979706877113867,
+   "fn_rate": 0.012320929483896457,
+   "land_points": 8870,
+   "water_points": 68339,
+   "blob_m2": 5.107692307692307,
+   "blobs": 172,
+   "kappa": 0.12160694896851248,
+   "kappa_pairs": 921,
+   "captures": 61,
+   "points": 77209,
+   "bin_points": [
+    0,
+    0,
+    0,
+    221,
+    3283,
+    2701,
+    2665,
+    1642,
+    2110,
+    4018,
+    8079,
+    17113,
+    32604,
+    2773
+   ],
+   "bin_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    124,
+    805,
+    37,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "bin_rate": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04652908067542214,
+    0.4902557856272838,
+    0.017535545023696683,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_bank_error_share": 1.0,
+   "runs": [
+    "external/archive/SUCCESSOR-019/lapuanjoki/frontier_only_20260916T230355_2156493_0"
+   ],
+   "checks": {
+    "fp": false,
+    "fn": true,
+    "near_bank": true
+   },
+   "passed": false,
+   "world": "lapuanjoki"
+  },
+  "R": {
+   "fp_rate": 0.004879145587408657,
+   "fn_rate": 0.019745920646437057,
+   "land_points": 44475,
+   "water_points": 70293,
+   "blob_m2": 14.565349544072948,
+   "blobs": 410,
+   "kappa": 0.31560989479670176,
+   "kappa_pairs": 3517,
+   "captures": 81,
+   "points": 114768,
+   "bin_points": [
+    4397,
+    9772,
+    10915,
+    8588,
+    5206,
+    2773,
+    2824,
+    1836,
+    3180,
+    6061,
+    12217,
+    23838,
+    17476,
+    5685
+   ],
+   "bin_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    23,
+    194,
+    1005,
+    311,
+    71,
+    1,
+    0,
+    0,
+    0
+   ],
+   "bin_rate": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.008294266137756943,
+    0.06869688385269122,
+    0.5473856209150327,
+    0.09779874213836479,
+    0.011714238574492658,
+    8.185315543914218e-05,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "near_bank_error_share": 0.9993769470404984,
+   "runs": [
+    "external/research-artifacts/frontier-recording-r3/run/native-output/ounasjoki/frontier_only_20261014T152104_59670_0"
+   ],
+   "checks": {
+    "fp": false,
+    "fn": true,
+    "blob": true,
+    "kappa": true
+   },
+   "passed": false,
+   "world": "ounasjoki"
+  }
+ },
+ "replays_excluded": [
+  "external/archive/SUCCESSOR-019/ounasjoki/frontier_only_20260916T225517_101929_0",
+  "external/archive/SUCCESSOR-019/ounasjoki/frontier_only_20260917T045642_180807_0",
+  "external/archive/SUCCESSOR-019/ounasjoki/frontier_only_20260917T125430_227471_0",
+  "external/archive/SUCCESSOR-019/lapuanjoki/frontier_only_20260917T023529_2179490_0"
+ ]
+}

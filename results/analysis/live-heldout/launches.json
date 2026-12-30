@@ -1,0 +1,332 @@
+[
+ {
+  "world": "lapuanjoki",
+  "draw": 21,
+  "scene": "configs/development/live_heldout/lapuanjoki_W1GL_d21.json",
+  "launcher_exit": 1,
+  "wall_s": 10.7,
+  "host_peak": {
+   "gpu_c": 44.0,
+   "cpu_c": 58.0,
+   "gpu_mib": 2492.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d21_a1/lapuanjoki/frontier_only_20261015T213126_28326_0",
+  "valid": true,
+  "status": "EXECUTION_FAILURE",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999947,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999947,
+   "spawn_offsets_m": [
+    -12.815,
+    2.185,
+    17.185
+   ],
+   "spawn_chainage_m": 1.239
+  }
+ },
+ {
+  "world": "lapuanjoki",
+  "draw": 21,
+  "scene": "configs/development/generalization_020/generalization_3_020_launch_W1GL_d21.json",
+  "launcher_exit": 0,
+  "wall_s": 75.5,
+  "host_peak": {
+   "gpu_c": 65.0,
+   "cpu_c": 79.0,
+   "gpu_mib": 3455.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d21_l02/lapuanjoki/frontier_only_20261015T213345_29019_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999947,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999947,
+   "spawn_offsets_m": [
+    -12.815,
+    2.185,
+    17.185
+   ],
+   "spawn_chainage_m": 1.239
+  }
+ },
+ {
+  "world": "lapuanjoki",
+  "draw": 22,
+  "scene": "configs/development/generalization_020/generalization_3_020_launch_W1GL_d22.json",
+  "launcher_exit": 0,
+  "wall_s": 85.5,
+  "host_peak": {
+   "gpu_c": 69.0,
+   "cpu_c": 89.0,
+   "gpu_mib": 3454.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d22_l03/lapuanjoki/frontier_only_20261015T213501_30112_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999964,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999964,
+   "spawn_offsets_m": [
+    -11.478,
+    3.522,
+    18.522
+   ],
+   "spawn_chainage_m": 2.493
+  }
+ },
+ {
+  "world": "lapuanjoki",
+  "draw": 23,
+  "scene": "configs/development/generalization_020/generalization_3_020_launch_W1GL_d23.json",
+  "launcher_exit": 0,
+  "wall_s": 85.4,
+  "host_peak": {
+   "gpu_c": 71.0,
+   "cpu_c": 88.0,
+   "gpu_mib": 3458.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d23_l04/lapuanjoki/frontier_only_20261015T213627_31205_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999964,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999964,
+   "spawn_offsets_m": [
+    -14.294,
+    0.706,
+    15.706
+   ],
+   "spawn_chainage_m": 6.133
+  }
+ },
+ {
+  "world": "lapuanjoki",
+  "draw": 24,
+  "scene": "configs/development/generalization_020/generalization_3_020_launch_W1GL_d24.json",
+  "launcher_exit": 0,
+  "wall_s": 90.5,
+  "host_peak": {
+   "gpu_c": 72.0,
+   "cpu_c": 88.0,
+   "gpu_mib": 3456.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d24_l05/lapuanjoki/frontier_only_20261015T213752_32262_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999947,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999947,
+   "spawn_offsets_m": [
+    -10.442,
+    4.558,
+    19.558
+   ],
+   "spawn_chainage_m": 3.705
+  }
+ },
+ {
+  "world": "lapuanjoki",
+  "draw": 25,
+  "scene": "configs/development/generalization_020/generalization_3_020_launch_W1GL_d25.json",
+  "launcher_exit": 0,
+  "wall_s": 90.4,
+  "host_peak": {
+   "gpu_c": 73.0,
+   "cpu_c": 92.0,
+   "gpu_mib": 3463.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d25_l06/lapuanjoki/frontier_only_20261015T213923_33128_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999947,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999947,
+   "spawn_offsets_m": [
+    -10.870000000000001,
+    4.13,
+    19.13
+   ],
+   "spawn_chainage_m": 4.327
+  }
+ },
+ {
+  "world": "aurajoki",
+  "draw": 21,
+  "scene": "configs/development/transfer_aurajoki/transfer_3_013_launch_W1GL_d21.json",
+  "launcher_exit": 0,
+  "wall_s": 70.4,
+  "host_peak": {
+   "gpu_c": 73.0,
+   "cpu_c": 87.0,
+   "gpu_mib": 3460.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d21_l07/aurajoki/frontier_only_20261015T214054_34030_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999982,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999982,
+   "spawn_offsets_m": [
+    -12.815,
+    2.185,
+    17.185
+   ],
+   "spawn_chainage_m": 1.239
+  }
+ },
+ {
+  "world": "aurajoki",
+  "draw": 22,
+  "scene": "configs/development/transfer_aurajoki/transfer_3_013_launch_W1GL_d22.json",
+  "launcher_exit": 1,
+  "wall_s": 70.4,
+  "host_peak": {
+   "gpu_c": 73.0,
+   "cpu_c": 91.0,
+   "gpu_mib": 3454.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d22_l08/aurajoki/frontier_only_20261015T214204_34725_0",
+  "valid": true,
+  "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999982,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999982,
+   "spawn_offsets_m": [
+    -11.478,
+    3.522,
+    18.522
+   ],
+   "spawn_chainage_m": 2.493
+  }
+ },
+ {
+  "world": "aurajoki",
+  "draw": 23,
+  "scene": "configs/development/transfer_aurajoki/transfer_3_013_launch_W1GL_d23.json",
+  "launcher_exit": 0,
+  "wall_s": 80.4,
+  "host_peak": {
+   "gpu_c": 74.0,
+   "cpu_c": 88.0,
+   "gpu_mib": 3458.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d23_l09/aurajoki/frontier_only_20261015T214315_35429_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 15.000000000000002,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 15.000000000000002,
+   "spawn_offsets_m": [
+    -14.294,
+    0.706,
+    15.706
+   ],
+   "spawn_chainage_m": 6.133
+  }
+ },
+ {
+  "world": "aurajoki",
+  "draw": 24,
+  "scene": "configs/development/transfer_aurajoki/transfer_3_013_launch_W1GL_d24.json",
+  "launcher_exit": 0,
+  "wall_s": 65.3,
+  "host_peak": {
+   "gpu_c": 73.0,
+   "cpu_c": 91.0,
+   "gpu_mib": 3458.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d24_l10/aurajoki/frontier_only_20261015T214435_36143_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999998,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999998,
+   "spawn_offsets_m": [
+    -10.442,
+    4.558,
+    19.558
+   ],
+   "spawn_chainage_m": 3.705
+  }
+ },
+ {
+  "world": "aurajoki",
+  "draw": 25,
+  "scene": "configs/development/transfer_aurajoki/transfer_3_013_launch_W1GL_d25.json",
+  "launcher_exit": 0,
+  "wall_s": 75.4,
+  "host_peak": {
+   "gpu_c": 74.0,
+   "cpu_c": 92.0,
+   "gpu_mib": 3459.0
+  },
+  "interrupted": null,
+  "run_dir": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d25_l11/aurajoki/frontier_only_20261015T214541_36753_0",
+  "valid": true,
+  "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+  "detail": null,
+  "reason": null,
+  "attempt": 1,
+  "launch": {
+   "min_segment_m": 14.999999999999977,
+   "max_transit_m": 0.0,
+   "pairwise_launch_min_m": 14.999999999999977,
+   "spawn_offsets_m": [
+    -10.870000000000001,
+    4.13,
+    19.13
+   ],
+   "spawn_chainage_m": 4.327
+  }
+ }
+]

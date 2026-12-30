@@ -1,0 +1,252 @@
+{
+ "protocol": "docs/research/survey/PERTURBATION_CAMPAIGN_PROTOCOL_W4.md",
+ "generator": "numpy.random.default_rng(20261013 + k); lateral U(-5,5) m rigid shift of the W1 launch offsets (-15,0,15); chainage U(0,10) m; noise seed = 20261013 + k used in the label-noise stratum only",
+ "base_offsets_m": [
+  -15.0,
+  0.0,
+  15.0
+ ],
+ "draws": [
+  {
+   "draw": 1,
+   "lateral_m": 2.823,
+   "chainage_m": 4.768,
+   "noise_seed": 20261014
+  },
+  {
+   "draw": 2,
+   "lateral_m": -2.191,
+   "chainage_m": 5.875,
+   "noise_seed": 20261015
+  },
+  {
+   "draw": 3,
+   "lateral_m": -1.549,
+   "chainage_m": 5.567,
+   "noise_seed": 20261016
+  },
+  {
+   "draw": 4,
+   "lateral_m": 3.276,
+   "chainage_m": 5.075,
+   "noise_seed": 20261017
+  },
+  {
+   "draw": 5,
+   "lateral_m": 3.746,
+   "chainage_m": 3.861,
+   "noise_seed": 20261018
+  },
+  {
+   "draw": 6,
+   "lateral_m": -2.473,
+   "chainage_m": 7.384,
+   "noise_seed": 20261019
+  },
+  {
+   "draw": 7,
+   "lateral_m": 3.699,
+   "chainage_m": 1.34,
+   "noise_seed": 20261020
+  },
+  {
+   "draw": 8,
+   "lateral_m": -2.849,
+   "chainage_m": 0.259,
+   "noise_seed": 20261021
+  },
+  {
+   "draw": 9,
+   "lateral_m": -3.573,
+   "chainage_m": 0.022,
+   "noise_seed": 20261022
+  },
+  {
+   "draw": 10,
+   "lateral_m": -1.846,
+   "chainage_m": 5.966,
+   "noise_seed": 20261023
+  },
+  {
+   "draw": 11,
+   "lateral_m": 2.584,
+   "chainage_m": 4.911,
+   "noise_seed": 20261024
+  },
+  {
+   "draw": 12,
+   "lateral_m": -3.398,
+   "chainage_m": 1.424,
+   "noise_seed": 20261025
+  },
+  {
+   "draw": 13,
+   "lateral_m": 2.869,
+   "chainage_m": 6.296,
+   "noise_seed": 20261026
+  },
+  {
+   "draw": 14,
+   "lateral_m": 4.871,
+   "chainage_m": 9.623,
+   "noise_seed": 20261027
+  },
+  {
+   "draw": 15,
+   "lateral_m": -4.84,
+   "chainage_m": 1.691,
+   "noise_seed": 20261028
+  },
+  {
+   "draw": 16,
+   "lateral_m": -0.745,
+   "chainage_m": 9.606,
+   "noise_seed": 20261029
+  },
+  {
+   "draw": 17,
+   "lateral_m": -0.34,
+   "chainage_m": 6.13,
+   "noise_seed": 20261030
+  },
+  {
+   "draw": 18,
+   "lateral_m": -1.452,
+   "chainage_m": 5.71,
+   "noise_seed": 20261031
+  },
+  {
+   "draw": 19,
+   "lateral_m": 4.009,
+   "chainage_m": 6.08,
+   "noise_seed": 20261032
+  },
+  {
+   "draw": 20,
+   "lateral_m": 2.768,
+   "chainage_m": 3.522,
+   "noise_seed": 20261033
+  },
+  {
+   "draw": 21,
+   "lateral_m": 2.185,
+   "chainage_m": 1.239,
+   "noise_seed": 20261034
+  },
+  {
+   "draw": 22,
+   "lateral_m": 3.522,
+   "chainage_m": 2.493,
+   "noise_seed": 20261035
+  },
+  {
+   "draw": 23,
+   "lateral_m": 0.706,
+   "chainage_m": 6.133,
+   "noise_seed": 20261036
+  },
+  {
+   "draw": 24,
+   "lateral_m": 4.558,
+   "chainage_m": 3.705,
+   "noise_seed": 20261037
+  },
+  {
+   "draw": 25,
+   "lateral_m": 4.13,
+   "chainage_m": 4.327,
+   "noise_seed": 20261038
+  },
+  {
+   "draw": 26,
+   "lateral_m": 2.399,
+   "chainage_m": 1.108,
+   "noise_seed": 20261039
+  },
+  {
+   "draw": 27,
+   "lateral_m": -1.333,
+   "chainage_m": 6.148,
+   "noise_seed": 20261040
+  },
+  {
+   "draw": 28,
+   "lateral_m": -4.307,
+   "chainage_m": 0.304,
+   "noise_seed": 20261041
+  },
+  {
+   "draw": 29,
+   "lateral_m": -0.214,
+   "chainage_m": 0.163,
+   "noise_seed": 20261042
+  },
+  {
+   "draw": 30,
+   "lateral_m": 2.485,
+   "chainage_m": 7.997,
+   "noise_seed": 20261043
+  },
+  {
+   "draw": 31,
+   "lateral_m": 4.254,
+   "chainage_m": 7.94,
+   "noise_seed": 20261044
+  },
+  {
+   "draw": 32,
+   "lateral_m": 3.908,
+   "chainage_m": 9.997,
+   "noise_seed": 20261045
+  },
+  {
+   "draw": 33,
+   "lateral_m": 2.867,
+   "chainage_m": 8.166,
+   "noise_seed": 20261046
+  },
+  {
+   "draw": 34,
+   "lateral_m": -0.913,
+   "chainage_m": 9.403,
+   "noise_seed": 20261047
+  },
+  {
+   "draw": 35,
+   "lateral_m": -3.919,
+   "chainage_m": 5.122,
+   "noise_seed": 20261048
+  },
+  {
+   "draw": 36,
+   "lateral_m": -0.145,
+   "chainage_m": 1.359,
+   "noise_seed": 20261049
+  },
+  {
+   "draw": 37,
+   "lateral_m": -1.12,
+   "chainage_m": 1.506,
+   "noise_seed": 20261050
+  },
+  {
+   "draw": 38,
+   "lateral_m": 3.319,
+   "chainage_m": 2.311,
+   "noise_seed": 20261051
+  },
+  {
+   "draw": 39,
+   "lateral_m": 2.659,
+   "chainage_m": 8.004,
+   "noise_seed": 20261052
+  },
+  {
+   "draw": 40,
+   "lateral_m": -4.597,
+   "chainage_m": 3.046,
+   "noise_seed": 20261053
+  }
+ ],
+ "confirmatory_draws": "d21-d40 added 2026-10-15 with the same generator, before any run on them (SAFETY_CLOSURE_PROTOCOL_F11.md); d01-d20 are the development set of F5-F11"
+}

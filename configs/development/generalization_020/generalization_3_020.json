@@ -1,0 +1,44 @@
+{
+  "id": "HADOgeneralizationLapuanjoki020",
+  "actors": [
+    {
+      "type": "robot",
+      "name": "quadrotor0",
+      "origin": {
+        "xyz": "635.1159091349691 -649.8401874451665 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor1",
+      "origin": {
+        "xyz": "635.1159091349691 -639.8401874451665 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor2",
+      "origin": {
+        "xyz": "635.1159091349691 -629.8401874451665 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    }
+  ],
+  "clock": {
+    "type": "steppable",
+    "step-ns": 1000000,
+    "real-time-update-rate": 1000000,
+    "pause-on-start": true
+  },
+  "home-geo-point": {
+    "latitude": 63.430652729347266,
+    "longitude": 22.603918348304635,
+    "altitude": 0.0
+  },
+  "scene-type": "UnrealNative"
+}

@@ -1,0 +1,105 @@
+{
+ "ounasjoki_ideal_d21-d40": {
+  "n": 20,
+  "certified": 20,
+  "wilson": [
+   0.8388748419471806,
+   1.0
+  ],
+  "false_cov": 0,
+  "false_recall_def": 0,
+  "statuses": []
+ },
+ "aurajoki_ideal_d21-d40": {
+  "n": 20,
+  "certified": 20,
+  "wilson": [
+   0.8388748419471806,
+   1.0
+  ],
+  "false_cov": 0,
+  "false_recall_def": 0,
+  "statuses": []
+ },
+ "lapuanjoki_ideal_d21-d40": {
+  "n": 20,
+  "certified": 19,
+  "wilson": [
+   0.763868806553258,
+   0.9911185511992047
+  ],
+  "false_cov": 0,
+  "false_recall_def": 0,
+  "statuses": [
+   "NO_FEASIBLE_CONTINUATION_FOUND"
+  ]
+ },
+ "oulankajoki_ideal_d21-d40": {
+  "n": 20,
+  "certified": 20,
+  "wilson": [
+   0.8388748419471806,
+   1.0
+  ],
+  "false_cov": 20,
+  "false_recall_def": 20,
+  "statuses": []
+ },
+ "oulankajoki_ideal_d01-d20": {
+  "n": 20,
+  "certified": 19,
+  "wilson": [
+   0.763868806553258,
+   0.9911185511992047
+  ],
+  "false_cov": 19,
+  "false_recall_def": 19,
+  "statuses": [
+   "NO_FEASIBLE_CONTINUATION_FOUND"
+  ]
+ },
+ "ounasjoki_noise_d01-d40": {
+  "n": 40,
+  "certified": 40,
+  "wilson": [
+   0.9123783988027135,
+   1.0
+  ],
+  "false_cov": 0,
+  "false_recall_def": 39,
+  "statuses": []
+ },
+ "aurajoki_noise_d01-d40": {
+  "n": 40,
+  "certified": 40,
+  "wilson": [
+   0.9123783988027135,
+   1.0
+  ],
+  "false_cov": 0,
+  "false_recall_def": 20,
+  "statuses": []
+ },
+ "lapuanjoki_noise_d01-d40": {
+  "n": 40,
+  "certified": 40,
+  "wilson": [
+   0.9123783988027135,
+   1.0
+  ],
+  "false_cov": 0,
+  "false_recall_def": 1,
+  "statuses": []
+ },
+ "oulankajoki_noise_d01-d40": {
+  "n": 40,
+  "certified": 40,
+  "wilson": [
+   0.9123783988027135,
+   1.0
+  ],
+  "false_cov": 40,
+  "false_recall_def": 40,
+  "statuses": []
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "c9_muonionjoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_muonionjoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_muonionjoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_muonionjoki",
+  "map": "/Game/c9_muonionjoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_muonionjoki",
+  "origin_epsg3067": [
+    368496.0,
+    7323784.0
+  ]
+}

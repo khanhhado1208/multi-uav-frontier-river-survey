@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this ongoing MSc research software with the exact revision used."
+title: "Multi-UAV Semantic River Survey with Frontier-Based Exploration"
+type: software
+authors:
+  - family-names: Do
+    given-names: Thi Khanh Ha
+    affiliation: University of Turku
+repository-code: https://github.com/khanhhado1208/multi-uav-frontier-river-survey

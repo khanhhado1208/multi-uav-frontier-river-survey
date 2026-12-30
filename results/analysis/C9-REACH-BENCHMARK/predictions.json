@@ -1,0 +1,134 @@
+{
+ "c9_kiiminkijoki": {
+  "name": "Kiiminkijoki",
+  "lat": 65.07465515237445,
+  "truth_cells": 7711,
+  "components": 1,
+  "max_lateral_m": 55.40350958553693,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.026326027752561276,
+   "predicted_certifies": false,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.0,
+   "predicted_certifies": true
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": false
+  }
+ },
+ "c9_lestijoki": {
+  "name": "Lestijoki",
+  "lat": 63.94836806296079,
+  "truth_cells": 6961,
+  "components": 1,
+  "max_lateral_m": 44.88200289109356,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.0005746300818847866,
+   "predicted_certifies": true,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.0,
+   "predicted_certifies": true
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": false
+  }
+ },
+ "c9_loimijoki": {
+  "name": "Loimijoki",
+  "lat": 61.141986592052966,
+  "truth_cells": 7506,
+  "components": 1,
+  "max_lateral_m": 58.322340178124094,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.030242472688515855,
+   "predicted_certifies": false,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.0,
+   "predicted_certifies": true
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": false
+  }
+ },
+ "c9_muonionjoki": {
+  "name": "Muonionjoki",
+  "lat": 66.0074233776114,
+  "truth_cells": 8494,
+  "components": 2,
+  "max_lateral_m": 160.55932898147628,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.0778196373910996,
+   "predicted_certifies": false,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.029903461266776548,
+   "predicted_certifies": false
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": true
+  }
+ },
+ "c9_siuruanjoki": {
+  "name": "Siuruanjoki",
+  "lat": 65.64446629646945,
+  "truth_cells": 8302,
+  "components": 2,
+  "max_lateral_m": 267.11174384057716,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.2582510238496748,
+   "predicted_certifies": false,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.12009154420621537,
+   "predicted_certifies": false
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": true
+  }
+ },
+ "c9_vaskojoki": {
+  "name": "Vaskojoki",
+  "lat": 68.82888459603556,
+  "truth_cells": 8676,
+  "components": 1,
+  "max_lateral_m": 135.68344806757185,
+  "S1": {
+   "reach_m": 44.5,
+   "f_out": 0.11088059013370216,
+   "predicted_certifies": false,
+   "predicted_certifies_mechanism": false
+  },
+  "S3": {
+   "reach_m": 74.5,
+   "f_out": 0.03780544029506685,
+   "predicted_certifies": false
+  },
+  "W1": {
+   "predicted_certifies_at_least": 9,
+   "false_completion_expected": false
+  }
+ }
+}

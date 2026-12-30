@@ -1,0 +1,12 @@
+{
+  "name": "c9_kiiminkijoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_kiiminkijoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_kiiminkijoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_kiiminkijoki",
+  "map": "/Game/c9_kiiminkijoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_kiiminkijoki",
+  "origin_epsg3067": [
+    447177.0,
+    7217403.0
+  ]
+}

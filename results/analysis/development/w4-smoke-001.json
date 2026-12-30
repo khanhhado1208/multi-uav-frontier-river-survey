@@ -1,0 +1,43 @@
+{
+ "source": "w4-smoke-001",
+ "original_summary_sha256": "0d30dffaeadaac205358306da46c0f8fd24ed545483bcef00b291a34cba65e21",
+ "terminal_counts": {
+  "TASK_COMPLETE_UNDER_DECLARED_CONTRACT": 1
+ },
+ "rows": [
+  {
+   "world": "ounasjoki",
+   "arm": "W1",
+   "stratum": "noise",
+   "draw": 1,
+   "lateral_m": 2.823,
+   "chainage_m": 4.768,
+   "out": "external/research-artifacts/w4-smoke-001/ounasjoki_W1_noise_d01",
+   "wall_s": 24.1,
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 26,
+   "fleet_distance_m": 2050.6,
+   "captures": 79,
+   "complete": true,
+   "unknown_extent": false,
+   "e2_coverage": 0.999767474308091,
+   "map_iou": 0.982774135492994,
+   "map_recall": 0.988109086209125,
+   "false_completion": true,
+   "min_segment_m": 11.041128544277088,
+   "mission_time_s": 406.0,
+   "joint_safety": {
+    "separation_m": 10.0,
+    "min_survey_segment_m": 11.03953189511179,
+    "min_recovery_segment_m": 13.539886448195379,
+    "filter_modified_steps": 20,
+    "deadlock_events": [],
+    "hold_releases": [],
+    "recovery_extra_legs": 0
+   },
+   "noise_flipped_samples": 12830,
+   "noise_samples": 1166400
+  }
+ ],
+ "additional_result_files": {}
+}

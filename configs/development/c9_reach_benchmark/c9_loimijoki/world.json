@@ -1,0 +1,12 @@
+{
+  "name": "c9_loimijoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_loimijoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_loimijoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_loimijoki",
+  "map": "/Game/c9_loimijoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_loimijoki",
+  "origin_epsg3067": [
+    268157.0,
+    6786310.0
+  ]
+}

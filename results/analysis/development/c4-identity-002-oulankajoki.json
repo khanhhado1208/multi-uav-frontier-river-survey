@@ -1,0 +1,45 @@
+{
+ "source": "c4-identity-002-oulankajoki",
+ "original_summary_sha256": "9e1b1002b838a530934ec2b9940383a09c58b59d000a867bb3f12816949a259b",
+ "terminal_counts": {
+  "TASK_COMPLETE_UNDER_DECLARED_CONTRACT": 1
+ },
+ "rows": [
+  {
+   "world": "oulankajoki",
+   "arm": "W1",
+   "stratum": "ideal",
+   "draw": 1,
+   "lateral_m": 2.823,
+   "chainage_m": 4.768,
+   "out": "external/research-artifacts/c4-identity-002-oulankajoki/oulankajoki_W1_ideal_d01",
+   "wall_s": 26.1,
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 32,
+   "fleet_distance_m": 2510.8,
+   "captures": 95,
+   "complete": true,
+   "unknown_extent": false,
+   "e2_coverage": 0.6704222232568978,
+   "observation_coverage": 0.6700987156352829,
+   "map_iou": 0.6518642647674906,
+   "map_recall": 0.6606517354845558,
+   "map_precision": 0.9800031491103763,
+   "false_completion": true,
+   "min_segment_m": 11.357768266697473,
+   "mission_time_s": 506.8,
+   "joint_safety": {
+    "separation_m": 10.0,
+    "min_survey_segment_m": 11.358071101231145,
+    "min_recovery_segment_m": 10.05575182143727,
+    "filter_modified_steps": 19,
+    "deadlock_events": [],
+    "hold_releases": [],
+    "max_readback_error_m": 0.0,
+    "min_measured_endpoint_m": 10.061350268764562,
+    "recovery_extra_legs": 0
+   }
+  }
+ ],
+ "additional_result_files": {}
+}

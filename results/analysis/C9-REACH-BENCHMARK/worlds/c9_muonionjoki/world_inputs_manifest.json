@@ -1,0 +1,158 @@
+{
+  "status": "TRANSFER_WORLD_INPUTS_BUILT",
+  "built_utc": "2026-10-14T13:25:07.643695+00:00",
+  "files": {
+    "core_3067.geojson": {
+      "sha256": "bdd3f98d9cce4c383b300a2c3fd710cf7f443943bd55589e92e15eebc6ac7c11",
+      "bytes": 4671
+    },
+    "dem_source_N2000_m.npy": {
+      "sha256": "f8a596ac141e28b6b326bf867f827bf15716b94744692722061e19e9ddcaedf4",
+      "bytes": 10305928
+    },
+    "foliage.json": {
+      "sha256": "663a4aa368f88f3c61124d75d5fd79d67beab1bfdf07f3315e53ae645db3329e",
+      "bytes": 105692704
+    },
+    "inputs.json": {
+      "sha256": "f1d669208f744993aec30a025533305699ecd543cf1c292e4ef06a186702e028",
+      "bytes": 155626
+    },
+    "landscape_height_u16.raw": {
+      "sha256": "86f1b48dcd061c32375388f19168182d77b95c3179d81a1756723fcd29e39d65",
+      "bytes": 2576450
+    },
+    "rocks.json": {
+      "sha256": "e7b0530bf56dcd53b3f39a6bc3b33fa5128ab4eaedb82756aed56de74456fad5",
+      "bytes": 110615
+    },
+    "terrain_material_weights.png": {
+      "sha256": "782c9658fa66deaef542b5ece762b2bf5d2efadad5915b3b20e001690a7df7fc",
+      "bytes": 37568
+    },
+    "terrain_modeled_N2000_m.npy": {
+      "sha256": "e9904e6b4e39e795bf15214fa94b9a6aa518360d73219d1c32d806042892ef71",
+      "bytes": 10305928
+    },
+    "water_3067.geojson": {
+      "sha256": "d25eabc9b0dd775dfa6616506d2fcc6ad634e05991c050e15c58272a40cf40c8",
+      "bytes": 39413
+    }
+  },
+  "luke": [
+    {
+      "path": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_muonionjoki/luke_01/height.tif",
+      "sha256": "aeaeb710445a32c65ec6a336583c496216ad173d67b99b60b87a65e02ef5a666",
+      "bytes": 21126,
+      "copied_from": "external/research-artifacts/c9-selection/round_6_seed_35/luke/368496_7323784/height.tif",
+      "credit": "Natural Resources Institute Finland 2023; Multi-source National Forest Inventory Raster Maps 2023; CC BY 4.0"
+    },
+    {
+      "path": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_muonionjoki/luke_01/canopy.tif",
+      "sha256": "2d6269ff56e1f1a208a87ca02fc702e99228c7a1b2d2b1fdfd41f62ec029b8e4",
+      "bytes": 21126,
+      "copied_from": "external/research-artifacts/c9-selection/round_6_seed_35/luke/368496_7323784/canopy.tif",
+      "credit": "Natural Resources Institute Finland 2023; Multi-source National Forest Inventory Raster Maps 2023; CC BY 4.0"
+    }
+  ],
+  "prior": {
+    "path": "configs/development/c9_reach_benchmark/c9_muonionjoki/corridor_prior.json",
+    "sha256": "57883ab8cb9a03c4deb13422f769e29c54ba90679132a08d36f6f173b0b4d7d4",
+    "width_blocks": [
+      {
+        "s_start_m": 0.0,
+        "s_end_m": 199.24665166968362,
+        "sample_count": 8,
+        "median_raw_width_m": 92.05955629807059,
+        "width_m": 100.0
+      },
+      {
+        "s_start_m": 199.24665166968362,
+        "s_end_m": 398.49330333936723,
+        "sample_count": 8,
+        "median_raw_width_m": 60.084684080276475,
+        "width_m": 70.0
+      },
+      {
+        "s_start_m": 398.49330333936723,
+        "s_end_m": 597.7399550090508,
+        "sample_count": 8,
+        "median_raw_width_m": 61.33391981684243,
+        "width_m": 70.0
+      },
+      {
+        "s_start_m": 597.7399550090508,
+        "s_end_m": 796.9866066787345,
+        "sample_count": 8,
+        "median_raw_width_m": 80.74082684482858,
+        "width_m": 90.0
+      },
+      {
+        "s_start_m": 796.9866066787345,
+        "s_end_m": 996.2332583484182,
+        "sample_count": 8,
+        "median_raw_width_m": 92.52285341470063,
+        "width_m": 100.0
+      },
+      {
+        "s_start_m": 996.2332583484182,
+        "s_end_m": 1195.4799100181017,
+        "sample_count": 8,
+        "median_raw_width_m": 66.2703306917335,
+        "width_m": 70.0
+      },
+      {
+        "s_start_m": 1195.4799100181017,
+        "s_end_m": 1394.7265616877853,
+        "sample_count": 8,
+        "median_raw_width_m": 79.3686741255544,
+        "width_m": 80.0
+      },
+      {
+        "s_start_m": 1394.7265616877853,
+        "s_end_m": 1593.973213357469,
+        "sample_count": 8,
+        "median_raw_width_m": 68.21455668332234,
+        "width_m": 70.0
+      },
+      {
+        "s_start_m": 1593.973213357469,
+        "s_end_m": 1793.2198650271525,
+        "sample_count": 8,
+        "median_raw_width_m": 54.882849295742275,
+        "width_m": 60.0
+      },
+      {
+        "s_start_m": 1793.2198650271525,
+        "s_end_m": 1992.4665166964805,
+        "sample_count": 8,
+        "median_raw_width_m": 71.56184855997695,
+        "width_m": 80.0
+      }
+    ]
+  },
+  "scene_config_sha256": "34ca5ed66ac4054189430550353324009a927da44a2ff5faec7577759c49e6fc",
+  "spline_stations": 359,
+  "skipped_spline_stations": 0,
+  "rocks": 530,
+  "water_info_resolution": 4096,
+  "water_info_resolution_formula": 8192,
+  "spawn_positions_hado_m": {
+    "quadrotor0": [
+      383.81449270038866,
+      -837.8891134206206,
+      25.0
+    ],
+    "quadrotor1": [
+      393.81449270038866,
+      -837.8891134206206,
+      25.0
+    ],
+    "quadrotor2": [
+      403.81449270038866,
+      -837.8891134206206,
+      25.0
+    ]
+  },
+  "survey_altitude_hado_z_m": 25.0
+}

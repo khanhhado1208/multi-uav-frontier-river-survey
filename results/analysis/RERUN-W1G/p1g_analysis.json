@@ -1,0 +1,356 @@
+{
+ "019": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.013798407679864,
+    "lower": 0.9671942791077882,
+    "upper": 1.062648150030762
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 0.12154683382346808
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.9850362796856225,
+    "lower": 0.9538899491317397,
+    "upper": 1.017199597479862
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 0.038064757732684494
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 17,
+   "ref_certified": 19,
+   "wilson": [
+    0.6395811352592431,
+    0.9476312541037835
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.8736998959728113,
+    "lower": 0.7994629304881006,
+    "upper": 0.954830398148477
+   },
+   "mcnemar_p": 0.625,
+   "coverage_median": 1.0,
+   "min_sep_audit": 0.020634467523971634
+  }
+ },
+ "W3LG": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 17,
+   "ref_certified": 20,
+   "wilson": [
+    0.6395811352592431,
+    0.9476312541037835
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 2.544515025786985,
+    "lower": 2.415130967262473,
+    "upper": 2.680830482578172
+   },
+   "mcnemar_p": 0.25,
+   "coverage_median": 1.0,
+   "min_sep_audit": 9.997584708318286
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.4200322607420157,
+    "lower": 1.3491086361120446,
+    "upper": 1.4946843920289077
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 10.129486660241023
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 19,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.4001489772204603,
+    "lower": 1.297905531612992,
+    "upper": 1.5104467240964468
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 9.993287747283189
+  }
+ },
+ "W3S1G": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 0,
+   "ref_certified": 20,
+   "wilson": [
+    0.0,
+    0.16112515805281938
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.21773561940699374,
+    "lower": 0.20993300794496034,
+    "upper": 0.22582823169464014
+   },
+   "mcnemar_p": 1.9073486328125e-06,
+   "coverage_median": 0.6064366033346258,
+   "min_sep_audit": 12.474668394891303
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 0,
+   "ref_certified": 20,
+   "wilson": [
+    0.0,
+    0.16112515805281938
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.3172943614796048,
+    "lower": 0.3093154931926139,
+    "upper": 0.3254790466123154
+   },
+   "mcnemar_p": 1.9073486328125e-06,
+   "coverage_median": 0.9928843289756744,
+   "min_sep_audit": 12.481667807228325
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 0,
+   "ref_certified": 19,
+   "wilson": [
+    0.0,
+    0.16112515805281938
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.3241647151160814,
+    "lower": 0.3081144719166001,
+    "upper": 0.34105104467385694
+   },
+   "mcnemar_p": 3.814697265625e-06,
+   "coverage_median": 0.9980392156862745,
+   "min_sep_audit": 9.992196955624825
+  }
+ },
+ "W3S3G": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 0,
+   "ref_certified": 20,
+   "wilson": [
+    0.0,
+    0.16112515805281938
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.6361633637304743,
+    "lower": 0.6127970911766754,
+    "upper": 0.6604206044382017
+   },
+   "mcnemar_p": 1.9073486328125e-06,
+   "coverage_median": 0.7736848907845418,
+   "min_sep_audit": 27.903012382178385
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 0,
+   "ref_certified": 20,
+   "wilson": [
+    0.0,
+    0.16112515805281938
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.6643852690237184,
+    "lower": 0.6495434489449491,
+    "upper": 0.6795662190307602
+   },
+   "mcnemar_p": 1.9073486328125e-06,
+   "coverage_median": 0.993711732583154,
+   "min_sep_audit": 27.899483866193638
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 18,
+   "ref_certified": 19,
+   "wilson": [
+    0.6989663547715128,
+    0.9721335187862319
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.9168827386657169,
+    "lower": 0.8928979272244554,
+    "upper": 0.9415118243989582
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 12.501719881680293
+  }
+ },
+ "C0S1RG": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.9990498451452187,
+    "lower": 0.963480300644048,
+    "upper": 1.0359325379226696
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 10.193923588344179
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.145062469633169,
+    "lower": 1.1197511022551057,
+    "upper": 1.1709459867659924
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 9.9910459912864
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 10,
+   "ref_certified": 19,
+   "wilson": [
+    0.2992980081982123,
+    0.7007019918017877
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.0252901016037008,
+    "lower": 0.9820146704599079,
+    "upper": 1.0704725948281488
+   },
+   "mcnemar_p": 0.00390625,
+   "coverage_median": 1.0,
+   "min_sep_audit": 9.992196955624825
+  }
+ },
+ "C0S3RG": {
+  "ounasjoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.2076896654007718,
+    "lower": 1.158670773589052,
+    "upper": 1.2587823574750165
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 14.334353839639897
+  },
+  "aurajoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 20,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 1.1554121232411676,
+    "lower": 1.1299939485513093,
+    "upper": 1.1814020563952128
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 27.899483866193638
+  },
+  "lapuanjoki": {
+   "n": 20,
+   "certified": 20,
+   "ref_certified": 19,
+   "wilson": [
+    0.8388748419471806,
+    1.0
+   ],
+   "false": 0,
+   "travel": {
+    "n": 20,
+    "ratio": 0.9513171196098862,
+    "lower": 0.9032789350518801,
+    "upper": 1.0019100711242328
+   },
+   "mcnemar_p": 1.0,
+   "coverage_median": 1.0,
+   "min_sep_audit": 12.501719881680293
+  }
+ }
+}

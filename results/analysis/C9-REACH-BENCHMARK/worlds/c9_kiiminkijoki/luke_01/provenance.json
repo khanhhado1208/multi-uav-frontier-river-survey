@@ -1,0 +1,16 @@
+[
+  {
+    "path": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_kiiminkijoki/luke_01/height.tif",
+    "sha256": "57d8271576a9928da28c9c4512deeba9e2fece1753155c766b1f7f3960f4b8cd",
+    "bytes": 16774,
+    "copied_from": "external/research-artifacts/c9-selection/round_7_seed_36/luke/447177_7217403/height.tif",
+    "credit": "Natural Resources Institute Finland 2023; Multi-source National Forest Inventory Raster Maps 2023; CC BY 4.0"
+  },
+  {
+    "path": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_kiiminkijoki/luke_01/canopy.tif",
+    "sha256": "cde3fd6ea805034d5c2935e11521b571b1661bf47df2a9177c7218d808bf4fa1",
+    "bytes": 16774,
+    "copied_from": "external/research-artifacts/c9-selection/round_7_seed_36/luke/447177_7217403/canopy.tif",
+    "credit": "Natural Resources Institute Finland 2023; Multi-source National Forest Inventory Raster Maps 2023; CC BY 4.0"
+  }
+]

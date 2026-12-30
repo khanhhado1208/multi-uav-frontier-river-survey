@@ -1,0 +1,7520 @@
+{
+ "version": "SUCCESSOR-W1G",
+ "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+ "steps": [
+  {
+   "step": 0,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -411.82,
+     159.63,
+     25.03
+    ],
+    "quadrotor1": [
+     -411.26,
+     177.19,
+     25.03
+    ],
+    "quadrotor2": [
+     -411.11,
+     197.08,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 0.0,
+    "quadrotor1": -75.6,
+    "quadrotor2": 0.0
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 25.0,
+    "quadrotor1": 25.0,
+    "quadrotor2": 25.0
+   },
+   "inferences": {
+    "quadrotor0": 2,
+    "quadrotor1": 2,
+    "quadrotor2": 2
+   },
+   "frames": [
+    "step000_quadrotor0_rgb.png",
+    "step000_quadrotor1_rgb.png",
+    "step000_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 14,
+    "OBSERVED": 4,
+    "UNKNOWN": 0,
+    "COMPLETED": 0,
+    "corrections": 0,
+    "total_lanes": 18
+   },
+   "certificate": {
+    "task_cells": 904,
+    "task_area_m2": 3616.0,
+    "frontier_cells": 24,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 213,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 24,
+     "centre": [
+      -367.2,
+      190.2
+     ],
+     "chainage_m": [
+      63.0,
+      80.7
+     ]
+    }
+   ]
+  },
+  {
+   "step": 1,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -386.85,
+     160.84,
+     25.03
+    ],
+    "quadrotor1": [
+     -388.8,
+     181.97,
+     25.03
+    ],
+    "quadrotor2": [
+     -386.32,
+     193.81,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -9.46,
+    "quadrotor1": -22.96,
+    "quadrotor2": -68.5
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 50.0,
+    "quadrotor1": 48.0,
+    "quadrotor2": 50.0
+   },
+   "inferences": {
+    "quadrotor0": 3,
+    "quadrotor1": 3,
+    "quadrotor2": 3
+   },
+   "frames": [
+    "step001_quadrotor0_rgb.png",
+    "step001_quadrotor1_rgb.png",
+    "step001_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 14,
+    "OBSERVED": 4,
+    "UNKNOWN": 0,
+    "COMPLETED": 0,
+    "corrections": 0,
+    "total_lanes": 18
+   },
+   "certificate": {
+    "task_cells": 1035,
+    "task_area_m2": 4140.0,
+    "frontier_cells": 31,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 207,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 31,
+     "centre": [
+      -354.3,
+      195.9
+     ],
+     "chainage_m": [
+      78.9,
+      97.3
+     ]
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -371.39,
+     167.9,
+     25.03
+    ],
+    "quadrotor1": [
+     -370.39,
+     179.18,
+     25.03
+    ],
+    "quadrotor2": [
+     -365.0,
+     191.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 8.42,
+    "quadrotor1": -22.96,
+    "quadrotor2": -68.5
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 67.0,
+    "quadrotor1": 66.6,
+    "quadrotor2": 71.5
+   },
+   "inferences": {
+    "quadrotor0": 4,
+    "quadrotor1": 4,
+    "quadrotor2": 4
+   },
+   "frames": [
+    "step002_quadrotor0_rgb.png",
+    "step002_quadrotor1_rgb.png",
+    "step002_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 13,
+    "OBSERVED": 4,
+    "UNKNOWN": 0,
+    "COMPLETED": 1,
+    "corrections": 0,
+    "total_lanes": 18
+   },
+   "certificate": {
+    "task_cells": 1192,
+    "task_area_m2": 4768.0,
+    "frontier_cells": 27,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 200,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 27,
+     "centre": [
+      -341.1,
+      204.0
+     ],
+     "chainage_m": [
+      97.9,
+      107.9
+     ]
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -360.86,
+     167.64,
+     25.03
+    ],
+    "quadrotor1": [
+     -364.13,
+     177.97,
+     25.03
+    ],
+    "quadrotor2": [
+     -354.38,
+     213.63,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 8.42,
+    "quadrotor1": -22.96,
+    "quadrotor2": -3.87
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 77.5,
+    "quadrotor1": 73.0,
+    "quadrotor2": 96.5
+   },
+   "inferences": {
+    "quadrotor0": 5,
+    "quadrotor1": 5,
+    "quadrotor2": 5
+   },
+   "frames": [
+    "step003_quadrotor0_rgb.png",
+    "step003_quadrotor1_rgb.png",
+    "step003_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 12,
+    "OBSERVED": 5,
+    "UNKNOWN": 0,
+    "COMPLETED": 1,
+    "corrections": 0,
+    "total_lanes": 18
+   },
+   "certificate": {
+    "task_cells": 1495,
+    "task_area_m2": 5980.0,
+    "frontier_cells": 25,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 175,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 25,
+     "centre": [
+      -316.0,
+      230.8
+     ],
+     "chainage_m": [
+      125.9,
+      145.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 4,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -344.97,
+     173.12,
+     25.03
+    ],
+    "quadrotor1": [
+     -349.12,
+     187.85,
+     25.03
+    ],
+    "quadrotor2": [
+     -343.75,
+     236.26,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 8.42,
+    "quadrotor1": -22.96,
+    "quadrotor2": -3.87
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 94.3,
+    "quadrotor1": 90.9,
+    "quadrotor2": 121.5
+   },
+   "inferences": {
+    "quadrotor0": 6,
+    "quadrotor1": 6,
+    "quadrotor2": 6
+   },
+   "frames": [
+    "step004_quadrotor0_rgb.png",
+    "step004_quadrotor1_rgb.png",
+    "step004_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 11,
+    "OBSERVED": 6,
+    "UNKNOWN": 0,
+    "COMPLETED": 1,
+    "corrections": 0,
+    "total_lanes": 17
+   },
+   "certificate": {
+    "task_cells": 1703,
+    "task_area_m2": 6812.0,
+    "frontier_cells": 18,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 1,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 164,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 1,
+     "centre": [
+      -301.0,
+      237.0
+     ],
+     "chainage_m": [
+      147.1,
+      147.1
+     ]
+    },
+    {
+     "cells": 17,
+     "centre": [
+      -318.6,
+      259.4
+     ],
+     "chainage_m": [
+      163.4,
+      169.8
+     ]
+    }
+   ]
+  },
+  {
+   "step": 5,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -332.73,
+     179.32,
+     25.03
+    ],
+    "quadrotor1": [
+     -342.65,
+     206.6,
+     25.03
+    ],
+    "quadrotor2": [
+     -333.13,
+     258.89,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 8.42,
+    "quadrotor1": -25.04,
+    "quadrotor2": -3.87
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 108.1,
+    "quadrotor1": 110.8,
+    "quadrotor2": 146.5
+   },
+   "inferences": {
+    "quadrotor0": 7,
+    "quadrotor1": 7,
+    "quadrotor2": 7
+   },
+   "frames": [
+    "step005_quadrotor0_rgb.png",
+    "step005_quadrotor1_rgb.png",
+    "step005_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 10,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 1,
+    "corrections": 0,
+    "total_lanes": 17
+   },
+   "certificate": {
+    "task_cells": 1886,
+    "task_area_m2": 7544.0,
+    "frontier_cells": 18,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 151,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 18,
+     "centre": [
+      -320.3,
+      282.7
+     ],
+     "chainage_m": [
+      188.6,
+      190.6
+     ]
+    }
+   ]
+  },
+  {
+   "step": 6,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -322.72,
+     193.08,
+     25.03
+    ],
+    "quadrotor1": [
+     -336.35,
+     227.39,
+     25.03
+    ],
+    "quadrotor2": [
+     -322.51,
+     281.52,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -25.04,
+    "quadrotor2": -3.87
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 125.1,
+    "quadrotor1": 132.5,
+    "quadrotor2": 171.5
+   },
+   "inferences": {
+    "quadrotor0": 8,
+    "quadrotor1": 8,
+    "quadrotor2": 8
+   },
+   "frames": [
+    "step006_quadrotor0_rgb.png",
+    "step006_quadrotor1_rgb.png",
+    "step006_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 9,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 1,
+    "corrections": 0,
+    "total_lanes": 17
+   },
+   "certificate": {
+    "task_cells": 2105,
+    "task_area_m2": 8420.0,
+    "frontier_cells": 21,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 139,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 21,
+     "centre": [
+      -316.1,
+      305.9
+     ],
+     "chainage_m": [
+      210.5,
+      215.9
+     ]
+    }
+   ]
+  },
+  {
+   "step": 7,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -314.65,
+     210.77,
+     25.03
+    ],
+    "quadrotor1": [
+     -330.05,
+     249.45,
+     25.03
+    ],
+    "quadrotor2": [
+     -319.0,
+     289.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -25.04,
+    "quadrotor2": -3.87
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 144.5,
+    "quadrotor1": 155.4,
+    "quadrotor2": 179.8
+   },
+   "inferences": {
+    "quadrotor0": 9,
+    "quadrotor1": 9,
+    "quadrotor2": 9
+   },
+   "frames": [
+    "step007_quadrotor0_rgb.png",
+    "step007_quadrotor1_rgb.png",
+    "step007_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 8,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 3,
+    "corrections": 0,
+    "total_lanes": 15
+   },
+   "certificate": {
+    "task_cells": 2179,
+    "task_area_m2": 8716.0,
+    "frontier_cells": 19,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 135,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 19,
+     "centre": [
+      -314.5,
+      313.5
+     ],
+     "chainage_m": [
+      218.7,
+      227.7
+     ]
+    }
+   ]
+  },
+  {
+   "step": 8,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -307.94,
+     230.46,
+     25.03
+    ],
+    "quadrotor1": [
+     -325.79,
+     264.39,
+     25.03
+    ],
+    "quadrotor2": [
+     -307.82,
+     311.36,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -25.04,
+    "quadrotor2": -41.14
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 165.3,
+    "quadrotor1": 171.0,
+    "quadrotor2": 204.8
+   },
+   "inferences": {
+    "quadrotor0": 10,
+    "quadrotor1": 10,
+    "quadrotor2": 10
+   },
+   "frames": [
+    "step008_quadrotor0_rgb.png",
+    "step008_quadrotor1_rgb.png",
+    "step008_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 7,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 3,
+    "corrections": 0,
+    "total_lanes": 16
+   },
+   "certificate": {
+    "task_cells": 2406,
+    "task_area_m2": 9624.0,
+    "frontier_cells": 85,
+    "frontier_clusters": 8,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 118,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -323.0,
+      317.0
+     ],
+     "chainage_m": [
+      220.3,
+      223.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -303.0,
+      317.0
+     ],
+     "chainage_m": [
+      226.2,
+      231.5
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -315.0,
+      321.0
+     ],
+     "chainage_m": [
+      224.7,
+      230.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -305.0,
+      325.0
+     ],
+     "chainage_m": [
+      232.6,
+      237.9
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -317.0,
+      329.0
+     ],
+     "chainage_m": [
+      231.1,
+      236.4
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -309.0,
+      333.0
+     ],
+     "chainage_m": [
+      238.1,
+      243.4
+     ]
+    },
+    {
+     "cells": 31,
+     "centre": [
+      -306.2,
+      339.9
+     ],
+     "chainage_m": [
+      243.7,
+      252.6
+     ]
+    },
+    {
+     "cells": 6,
+     "centre": [
+      -320.3,
+      336.7
+     ],
+     "chainage_m": [
+      236.7,
+      242.0
+     ]
+    }
+   ]
+  },
+  {
+   "step": 9,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -301.02,
+     250.12,
+     25.03
+    ],
+    "quadrotor1": [
+     -320.7,
+     284.01,
+     25.03
+    ],
+    "quadrotor2": [
+     -296.64,
+     333.72,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -25.04,
+    "quadrotor2": -41.14
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 186.2,
+    "quadrotor1": 191.2,
+    "quadrotor2": 229.8
+   },
+   "inferences": {
+    "quadrotor0": 11,
+    "quadrotor1": 11,
+    "quadrotor2": 11
+   },
+   "frames": [
+    "step009_quadrotor0_rgb.png",
+    "step009_quadrotor1_rgb.png",
+    "step009_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 6,
+    "OBSERVED": 7,
+    "UNKNOWN": 1,
+    "COMPLETED": 4,
+    "corrections": 0,
+    "total_lanes": 14
+   },
+   "certificate": {
+    "task_cells": 2579,
+    "task_area_m2": 10316.0,
+    "frontier_cells": 79,
+    "frontier_clusters": 6,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 104,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -323.0,
+      317.0
+     ],
+     "chainage_m": [
+      220.3,
+      223.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -299.0,
+      339.0
+     ],
+     "chainage_m": [
+      247.9,
+      253.3
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -291.0,
+      343.0
+     ],
+     "chainage_m": [
+      255.3,
+      260.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -303.0,
+      347.0
+     ],
+     "chainage_m": [
+      253.0,
+      258.4
+     ]
+    },
+    {
+     "cells": 39,
+     "centre": [
+      -292.2,
+      358.8
+     ],
+     "chainage_m": [
+      264.4,
+      276.9
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -295.0,
+      351.0
+     ],
+     "chainage_m": [
+      260.3,
+      265.8
+     ]
+    }
+   ]
+  },
+  {
+   "step": 10,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -294.89,
+     270.56,
+     25.03
+    ],
+    "quadrotor1": [
+     -314.59,
+     306.18,
+     25.03
+    ],
+    "quadrotor2": [
+     -285.46,
+     356.08,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -25.04,
+    "quadrotor2": -41.14
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 207.5,
+    "quadrotor1": 214.2,
+    "quadrotor2": 254.8
+   },
+   "inferences": {
+    "quadrotor0": 12,
+    "quadrotor1": 12,
+    "quadrotor2": 12
+   },
+   "frames": [
+    "step010_quadrotor0_rgb.png",
+    "step010_quadrotor1_rgb.png",
+    "step010_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 6,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 5,
+    "corrections": 0,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 2754,
+    "task_area_m2": 11016.0,
+    "frontier_cells": 73,
+    "frontier_clusters": 6,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 91,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 7,
+     "centre": [
+      -275.3,
+      361.3
+     ],
+     "chainage_m": [
+      278.8,
+      284.2
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -287.0,
+      365.0
+     ],
+     "chainage_m": [
+      276.5,
+      281.9
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -279.0,
+      369.0
+     ],
+     "chainage_m": [
+      283.8,
+      289.3
+     ]
+    },
+    {
+     "cells": 36,
+     "centre": [
+      -275.9,
+      377.0
+     ],
+     "chainage_m": [
+      288.9,
+      300.0
+     ]
+    },
+    {
+     "cells": 6,
+     "centre": [
+      -298.3,
+      370.7
+     ],
+     "chainage_m": [
+      275.9,
+      281.4
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -291.0,
+      375.0
+     ],
+     "chainage_m": [
+      283.3,
+      288.7
+     ]
+    }
+   ]
+  },
+  {
+   "step": 11,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -289.6,
+     291.03,
+     25.03
+    ],
+    "quadrotor1": [
+     -312.09,
+     331.05,
+     25.03
+    ],
+    "quadrotor2": [
+     -274.28,
+     378.44,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -28.92,
+    "quadrotor1": -135.0,
+    "quadrotor2": -41.14
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 228.6,
+    "quadrotor1": 239.2,
+    "quadrotor2": 279.8
+   },
+   "inferences": {
+    "quadrotor0": 13,
+    "quadrotor1": 13,
+    "quadrotor2": 13
+   },
+   "frames": [
+    "step011_quadrotor0_rgb.png",
+    "step011_quadrotor1_rgb.png",
+    "step011_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 5,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 5,
+    "corrections": 0,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 2954,
+    "task_area_m2": 11816.0,
+    "frontier_cells": 61,
+    "frontier_clusters": 6,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 76,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -269.0,
+      377.0
+     ],
+     "chainage_m": [
+      297.8,
+      303.4
+     ]
+    },
+    {
+     "cells": 5,
+     "centre": [
+      -254.2,
+      383.0
+     ],
+     "chainage_m": [
+      312.8,
+      317.1
+     ]
+    },
+    {
+     "cells": 7,
+     "centre": [
+      -282.7,
+      388.7
+     ],
+     "chainage_m": [
+      297.6,
+      303.2
+     ]
+    },
+    {
+     "cells": 30,
+     "centre": [
+      -263.7,
+      400.7
+     ],
+     "chainage_m": [
+      317.5,
+      324.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -275.0,
+      393.0
+     ],
+     "chainage_m": [
+      305.9,
+      311.5
+     ]
+    },
+    {
+     "cells": 3,
+     "centre": [
+      -277.0,
+      401.0
+     ],
+     "chainage_m": [
+      311.9,
+      314.9
+     ]
+    }
+   ]
+  },
+  {
+   "step": 12,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -291.69,
+     310.45,
+     25.03
+    ],
+    "quadrotor1": [
+     -294.81,
+     349.12,
+     25.03
+    ],
+    "quadrotor2": [
+     -265.0,
+     397.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 180.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -41.14
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 248.2,
+    "quadrotor1": 264.2,
+    "quadrotor2": 300.5
+   },
+   "inferences": {
+    "quadrotor0": 14,
+    "quadrotor1": 14,
+    "quadrotor2": 14
+   },
+   "frames": [
+    "step012_quadrotor0_rgb.png",
+    "step012_quadrotor1_rgb.png",
+    "step012_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 4,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 7,
+    "corrections": 0,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 3431,
+    "task_area_m2": 13724.0,
+    "frontier_cells": 184,
+    "frontier_clusters": 7,
+    "tolerated_frontier_cells": 1,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 63,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -249.0,
+      393.0
+     ],
+     "chainage_m": [
+      323.3,
+      328.9
+     ]
+    },
+    {
+     "cells": 135,
+     "centre": [
+      -279.0,
+      420.2
+     ],
+     "chainage_m": [
+      288.2,
+      348.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -303.0,
+      409.0
+     ],
+     "chainage_m": [
+      299.5,
+      305.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -255.0,
+      409.0
+     ],
+     "chainage_m": [
+      331.1,
+      336.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -267.0,
+      415.0
+     ],
+     "chainage_m": [
+      327.4,
+      333.1
+     ]
+    },
+    {
+     "cells": 1,
+     "centre": [
+      -281.0,
+      421.0
+     ],
+     "chainage_m": [
+      325.2,
+      325.2
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -271.0,
+      423.0
+     ],
+     "chainage_m": [
+      330.6,
+      336.3
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -283.0,
+      427.0
+     ],
+     "chainage_m": [
+      325.5,
+      331.2
+     ]
+    }
+   ]
+  },
+  {
+   "step": 13,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -302.04,
+     324.06,
+     25.03
+    ],
+    "quadrotor1": [
+     -275.69,
+     364.55,
+     25.03
+    ],
+    "quadrotor2": [
+     -255.0,
+     409.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -42.34
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 265.3,
+    "quadrotor1": 288.8,
+    "quadrotor2": 316.1
+   },
+   "inferences": {
+    "quadrotor0": 15,
+    "quadrotor1": 15,
+    "quadrotor2": 15
+   },
+   "frames": [
+    "step013_quadrotor0_rgb.png",
+    "step013_quadrotor1_rgb.png",
+    "step013_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 3,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 0,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 3692,
+    "task_area_m2": 14768.0,
+    "frontier_cells": 205,
+    "frontier_clusters": 9,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 51,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 141,
+     "centre": [
+      -270.9,
+      428.1
+     ],
+     "chainage_m": [
+      288.2,
+      362.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -237.0,
+      407.0
+     ],
+     "chainage_m": [
+      341.7,
+      350.3
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -303.0,
+      409.0
+     ],
+     "chainage_m": [
+      299.5,
+      305.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -241.0,
+      415.0
+     ],
+     "chainage_m": [
+      344.9,
+      351.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -247.0,
+      423.0
+     ],
+     "chainage_m": [
+      346.1,
+      351.4
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -259.0,
+      427.0
+     ],
+     "chainage_m": [
+      341.7,
+      346.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -263.0,
+      435.0
+     ],
+     "chainage_m": [
+      344.9,
+      346.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -277.0,
+      439.0
+     ],
+     "chainage_m": [
+      338.4,
+      344.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -269.0,
+      443.0
+     ],
+     "chainage_m": [
+      346.1,
+      346.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 14,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -311.94,
+     347.01,
+     25.03
+    ],
+    "quadrotor1": [
+     -287.45,
+     386.61,
+     25.03
+    ],
+    "quadrotor2": [
+     -271.32,
+     396.68,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -135.0
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 290.3,
+    "quadrotor1": 313.8,
+    "quadrotor2": 336.6
+   },
+   "inferences": {
+    "quadrotor0": 16,
+    "quadrotor1": 16,
+    "quadrotor2": 16
+   },
+   "frames": [
+    "step014_quadrotor0_rgb.png",
+    "step014_quadrotor1_rgb.png",
+    "step014_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 3,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 0,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 3698,
+    "task_area_m2": 14792.0,
+    "frontier_cells": 140,
+    "frontier_clusters": 4,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 51,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 116,
+     "centre": [
+      -277.0,
+      428.9
+     ],
+     "chainage_m": [
+      288.2,
+      362.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -303.0,
+      409.0
+     ],
+     "chainage_m": [
+      299.5,
+      305.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -277.0,
+      439.0
+     ],
+     "chainage_m": [
+      338.4,
+      344.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -269.0,
+      443.0
+     ],
+     "chainage_m": [
+      346.1,
+      346.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 15,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -321.84,
+     369.97,
+     25.03
+    ],
+    "quadrotor1": [
+     -299.2,
+     408.68,
+     25.03
+    ],
+    "quadrotor2": [
+     -251.22,
+     411.53,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -54.91
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 315.3,
+    "quadrotor1": 338.8,
+    "quadrotor2": 361.6
+   },
+   "inferences": {
+    "quadrotor0": 17,
+    "quadrotor1": 17,
+    "quadrotor2": 17
+   },
+   "frames": [
+    "step015_quadrotor0_rgb.png",
+    "step015_quadrotor1_rgb.png",
+    "step015_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 3,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 1,
+    "total_lanes": 13
+   },
+   "certificate": {
+    "task_cells": 4079,
+    "task_area_m2": 16316.0,
+    "frontier_cells": 193,
+    "frontier_clusters": 4,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 48,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 161,
+     "centre": [
+      -279.9,
+      435.9
+     ],
+     "chainage_m": [
+      279.2,
+      364.5
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -329.0,
+      399.0
+     ],
+     "chainage_m": [
+      285.9,
+      291.4
+     ]
+    },
+    {
+     "cells": 16,
+     "centre": [
+      -312.0,
+      416.0
+     ],
+     "chainage_m": [
+      296.2,
+      308.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -301.0,
+      427.0
+     ],
+     "chainage_m": [
+      314.4,
+      320.0
+     ]
+    }
+   ]
+  },
+  {
+   "step": 16,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -346.75,
+     372.11,
+     25.03
+    ],
+    "quadrotor1": [
+     -293.25,
+     432.96,
+     25.03
+    ],
+    "quadrotor2": [
+     -233.0,
+     425.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": 45.0,
+    "quadrotor2": -54.91
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 340.3,
+    "quadrotor1": 363.8,
+    "quadrotor2": 384.2
+   },
+   "inferences": {
+    "quadrotor0": 18,
+    "quadrotor1": 18,
+    "quadrotor2": 18
+   },
+   "frames": [
+    "step016_quadrotor0_rgb.png",
+    "step016_quadrotor1_rgb.png",
+    "step016_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 2,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 2,
+    "total_lanes": 15
+   },
+   "certificate": {
+    "task_cells": 4808,
+    "task_area_m2": 19232.0,
+    "frontier_cells": 315,
+    "frontier_clusters": 6,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 35,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 173,
+     "centre": [
+      -302.1,
+      445.9
+     ],
+     "chainage_m": [
+      277.0,
+      383.3
+     ]
+    },
+    {
+     "cells": 6,
+     "centre": [
+      -216.0,
+      423.0
+     ],
+     "chainage_m": [
+      369.8,
+      378.9
+     ]
+    },
+    {
+     "cells": 88,
+     "centre": [
+      -223.3,
+      445.9
+     ],
+     "chainage_m": [
+      370.7,
+      387.8
+     ]
+    },
+    {
+     "cells": 16,
+     "centre": [
+      -312.0,
+      434.0
+     ],
+     "chainage_m": [
+      308.2,
+      321.1
+     ]
+    },
+    {
+     "cells": 16,
+     "centre": [
+      -298.0,
+      448.0
+     ],
+     "chainage_m": [
+      326.7,
+      340.8
+     ]
+    },
+    {
+     "cells": 16,
+     "centre": [
+      -284.0,
+      462.0
+     ],
+     "chainage_m": [
+      346.1,
+      347.7
+     ]
+    }
+   ]
+  },
+  {
+   "step": 17,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -359.57,
+     393.58,
+     25.03
+    ],
+    "quadrotor1": [
+     -292.68,
+     453.32,
+     25.03
+    ],
+    "quadrotor2": [
+     -219.0,
+     435.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 135.0,
+    "quadrotor1": 45.0,
+    "quadrotor2": -58.06
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 365.3,
+    "quadrotor1": 384.2,
+    "quadrotor2": 401.5
+   },
+   "inferences": {
+    "quadrotor0": 19,
+    "quadrotor1": 19,
+    "quadrotor2": 19
+   },
+   "frames": [
+    "step017_quadrotor0_rgb.png",
+    "step017_quadrotor1_rgb.png",
+    "step017_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 1,
+    "OBSERVED": 9,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 2,
+    "total_lanes": 17
+   },
+   "certificate": {
+    "task_cells": 5533,
+    "task_area_m2": 22132.0,
+    "frontier_cells": 331,
+    "frontier_clusters": 8,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 24,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 3,
+     "centre": [
+      -359.0,
+      401.0
+     ],
+     "chainage_m": [
+      274.1,
+      277.6
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -353.0,
+      407.0
+     ],
+     "chainage_m": [
+      281.3,
+      286.8
+     ]
+    },
+    {
+     "cells": 250,
+     "centre": [
+      -298.1,
+      461.8
+     ],
+     "chainage_m": [
+      288.1,
+      396.0
+     ]
+    },
+    {
+     "cells": 3,
+     "centre": [
+      -359.0,
+      415.0
+     ],
+     "chainage_m": [
+      286.4,
+      289.9
+     ]
+    },
+    {
+     "cells": 16,
+     "centre": [
+      -207.0,
+      436.0
+     ],
+     "chainage_m": [
+      384.8,
+      393.5
+     ]
+    },
+    {
+     "cells": 35,
+     "centre": [
+      -201.5,
+      451.7
+     ],
+     "chainage_m": [
+      396.0,
+      408.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -311.0,
+      455.0
+     ],
+     "chainage_m": [
+      327.3,
+      333.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -297.0,
+      469.0
+     ],
+     "chainage_m": [
+      346.1,
+      346.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 18,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -372.38,
+     415.04,
+     25.03
+    ],
+    "quadrotor1": [
+     -316.11,
+     444.61,
+     25.03
+    ],
+    "quadrotor2": [
+     -229.32,
+     416.68,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 135.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -135.0
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 390.3,
+    "quadrotor1": 409.2,
+    "quadrotor2": 422.5
+   },
+   "inferences": {
+    "quadrotor0": 20,
+    "quadrotor1": 20,
+    "quadrotor2": 20
+   },
+   "frames": [
+    "step018_quadrotor0_rgb.png",
+    "step018_quadrotor1_rgb.png",
+    "step018_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 1,
+    "OBSERVED": 9,
+    "UNKNOWN": 0,
+    "COMPLETED": 8,
+    "corrections": 2,
+    "total_lanes": 17
+   },
+   "certificate": {
+    "task_cells": 5818,
+    "task_area_m2": 23272.0,
+    "frontier_cells": 271,
+    "frontier_clusters": 4,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 24,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 220,
+     "centre": [
+      -298.1,
+      470.8
+     ],
+     "chainage_m": [
+      296.2,
+      396.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -339.0,
+      435.0
+     ],
+     "chainage_m": [
+      296.2,
+      301.0
+     ]
+    },
+    {
+     "cells": 35,
+     "centre": [
+      -200.4,
+      451.6
+     ],
+     "chainage_m": [
+      396.0,
+      411.8
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -285.0,
+      483.0
+     ],
+     "chainage_m": [
+      349.2,
+      354.8
+     ]
+    }
+   ]
+  },
+  {
+   "step": 19,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -363.32,
+     408.68,
+     25.03
+    ],
+    "quadrotor1": [
+     -309.32,
+     456.68,
+     25.03
+    ],
+    "quadrotor2": [
+     -210.59,
+     433.23,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": -135.0,
+    "quadrotor2": -73.27
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 401.3,
+    "quadrotor1": 423.0,
+    "quadrotor2": 447.5
+   },
+   "inferences": {
+    "quadrotor0": 21,
+    "quadrotor1": 21,
+    "quadrotor2": 21
+   },
+   "frames": [
+    "step019_quadrotor0_rgb.png",
+    "step019_quadrotor1_rgb.png",
+    "step019_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 1,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 9,
+    "corrections": 2,
+    "total_lanes": 15
+   },
+   "certificate": {
+    "task_cells": 6046,
+    "task_area_m2": 24184.0,
+    "frontier_cells": 200,
+    "frontier_clusters": 2,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 20,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 22,
+     "centre": [
+      -190.3,
+      450.7
+     ],
+     "chainage_m": [
+      410.1,
+      412.4
+     ]
+    },
+    {
+     "cells": 178,
+     "centre": [
+      -288.5,
+      479.8
+     ],
+     "chainage_m": [
+      296.2,
+      396.0
+     ]
+    }
+   ]
+  },
+  {
+   "step": 20,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -371.14,
+     432.42,
+     25.03
+    ],
+    "quadrotor1": [
+     -327.16,
+     474.19,
+     25.03
+    ],
+    "quadrotor2": [
+     -195.0,
+     447.0,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 131.44,
+    "quadrotor1": 141.34,
+    "quadrotor2": -73.27
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 426.3,
+    "quadrotor1": 448.0,
+    "quadrotor2": 468.3
+   },
+   "inferences": {
+    "quadrotor0": 22,
+    "quadrotor1": 22,
+    "quadrotor2": 22
+   },
+   "frames": [
+    "step020_quadrotor0_rgb.png",
+    "step020_quadrotor1_rgb.png",
+    "step020_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 9,
+    "UNKNOWN": 0,
+    "COMPLETED": 9,
+    "corrections": 2,
+    "total_lanes": 15
+   },
+   "certificate": {
+    "task_cells": 6582,
+    "task_area_m2": 26328.0,
+    "frontier_cells": 272,
+    "frontier_clusters": 10,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 10,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 20,
+     "centre": [
+      -171.9,
+      455.1
+     ],
+     "chainage_m": [
+      425.3,
+      434.2
+     ]
+    },
+    {
+     "cells": 27,
+     "centre": [
+      -350.2,
+      456.8
+     ],
+     "chainage_m": [
+      298.4,
+      312.3
+     ]
+    },
+    {
+     "cells": 172,
+     "centre": [
+      -283.4,
+      490.3
+     ],
+     "chainage_m": [
+      346.1,
+      398.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -329.0,
+      477.0
+     ],
+     "chainage_m": [
+      331.5,
+      337.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -331.0,
+      485.0
+     ],
+     "chainage_m": [
+      336.0,
+      341.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -323.0,
+      487.0
+     ],
+     "chainage_m": [
+      342.9,
+      346.1
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -333.0,
+      493.0
+     ],
+     "chainage_m": [
+      340.6,
+      346.1
+     ]
+    },
+    {
+     "cells": 5,
+     "centre": [
+      -347.8,
+      497.0
+     ],
+     "chainage_m": [
+      334.1,
+      338.4
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -341.0,
+      499.0
+     ],
+     "chainage_m": [
+      339.7,
+      345.3
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -343.0,
+      507.0
+     ],
+     "chainage_m": [
+      344.2,
+      346.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 21,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -378.96,
+     456.17,
+     25.03
+    ],
+    "quadrotor1": [
+     -345.0,
+     491.71,
+     25.03
+    ],
+    "quadrotor2": [
+     -170.11,
+     449.37,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 131.44,
+    "quadrotor1": 141.34,
+    "quadrotor2": -112.23
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 451.3,
+    "quadrotor1": 473.0,
+    "quadrotor2": 493.3
+   },
+   "inferences": {
+    "quadrotor0": 23,
+    "quadrotor1": 23,
+    "quadrotor2": 23
+   },
+   "frames": [
+    "step021_quadrotor0_rgb.png",
+    "step021_quadrotor1_rgb.png",
+    "step021_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 9,
+    "UNKNOWN": 0,
+    "COMPLETED": 9,
+    "corrections": 2,
+    "total_lanes": 14
+   },
+   "certificate": {
+    "task_cells": 6763,
+    "task_area_m2": 27052.0,
+    "frontier_cells": 176,
+    "frontier_clusters": 4,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -355.0,
+      453.0
+     ],
+     "chainage_m": [
+      298.4,
+      304.1
+     ]
+    },
+    {
+     "cells": 12,
+     "centre": [
+      -346.0,
+      456.0
+     ],
+     "chainage_m": [
+      306.5,
+      312.3
+     ]
+    },
+    {
+     "cells": 153,
+     "centre": [
+      -278.1,
+      489.9
+     ],
+     "chainage_m": [
+      346.1,
+      398.1
+     ]
+    },
+    {
+     "cells": 3,
+     "centre": [
+      -165.0,
+      467.0
+     ],
+     "chainage_m": [
+      435.2,
+      439.2
+     ]
+    }
+   ]
+  },
+  {
+   "step": 22,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -383.77,
+     470.79,
+     25.03
+    ],
+    "quadrotor1": [
+     -326.81,
+     508.87,
+     25.03
+    ],
+    "quadrotor2": [
+     -168.62,
+     474.33,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 131.44,
+    "quadrotor1": 83.94,
+    "quadrotor2": 90.0
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 466.7,
+    "quadrotor1": 498.0,
+    "quadrotor2": 518.3
+   },
+   "inferences": {
+    "quadrotor0": 24,
+    "quadrotor1": 24,
+    "quadrotor2": 24
+   },
+   "frames": [
+    "step022_quadrotor0_rgb.png",
+    "step022_quadrotor1_rgb.png",
+    "step022_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 10,
+    "corrections": 2,
+    "total_lanes": 9
+   },
+   "certificate": {
+    "task_cells": 6910,
+    "task_area_m2": 27640.0,
+    "frontier_cells": 136,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 136,
+     "centre": [
+      -269.9,
+      489.4
+     ],
+     "chainage_m": [
+      346.1,
+      398.1
+     ]
+    }
+   ]
+  },
+  {
+   "step": 23,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -359.88,
+     478.15,
+     25.03
+    ],
+    "quadrotor1": [
+     -308.63,
+     526.02,
+     25.03
+    ],
+    "quadrotor2": [
+     -192.66,
+     481.2,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 14.04,
+    "quadrotor1": 83.94,
+    "quadrotor2": 51.98
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 491.7,
+    "quadrotor1": 523.0,
+    "quadrotor2": 543.3
+   },
+   "inferences": {
+    "quadrotor0": 25,
+    "quadrotor1": 25,
+    "quadrotor2": 25
+   },
+   "frames": [
+    "step023_quadrotor0_rgb.png",
+    "step023_quadrotor1_rgb.png",
+    "step023_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 10,
+    "corrections": 2,
+    "total_lanes": 9
+   },
+   "certificate": {
+    "task_cells": 7036,
+    "task_area_m2": 28144.0,
+    "frontier_cells": 123,
+    "frontier_clusters": 1,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 123,
+     "centre": [
+      -259.7,
+      488.3
+     ],
+     "chainage_m": [
+      356.7,
+      404.8
+     ]
+    }
+   ]
+  },
+  {
+   "step": 24,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -359.88,
+     478.15,
+     25.03
+    ],
+    "quadrotor1": [
+     -283.81,
+     523.02,
+     25.03
+    ],
+    "quadrotor2": [
+     -216.7,
+     488.06,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": 14.04,
+    "quadrotor1": 67.91,
+    "quadrotor2": 51.98
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 491.7,
+    "quadrotor1": 548.0,
+    "quadrotor2": 568.3
+   },
+   "inferences": {
+    "quadrotor0": 25,
+    "quadrotor1": 26,
+    "quadrotor2": 26
+   },
+   "frames": [
+    "step024_quadrotor1_rgb.png",
+    "step024_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 8,
+    "UNKNOWN": 0,
+    "COMPLETED": 10,
+    "corrections": 2,
+    "total_lanes": 9
+   },
+   "certificate": {
+    "task_cells": 7488,
+    "task_area_m2": 29952.0,
+    "frontier_cells": 183,
+    "frontier_clusters": 10,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 111,
+     "centre": [
+      -250.4,
+      499.7
+     ],
+     "chainage_m": [
+      360.6,
+      405.9
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -243.0,
+      477.0
+     ],
+     "chainage_m": [
+      377.5,
+      383.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -235.0,
+      479.0
+     ],
+     "chainage_m": [
+      385.4,
+      390.9
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -229.0,
+      487.0
+     ],
+     "chainage_m": [
+      394.7,
+      396.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -221.0,
+      489.0
+     ],
+     "chainage_m": [
+      396.0,
+      396.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -231.0,
+      495.0
+     ],
+     "chainage_m": [
+      396.0,
+      396.0
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -215.0,
+      497.0
+     ],
+     "chainage_m": [
+      398.4,
+      403.4
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -217.0,
+      505.0
+     ],
+     "chainage_m": [
+      398.8,
+      403.8
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -285.0,
+      509.0
+     ],
+     "chainage_m": [
+      364.1,
+      369.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -279.0,
+      519.0
+     ],
+     "chainage_m": [
+      371.0,
+      374.7
+     ]
+    }
+   ]
+  },
+  {
+   "step": 25,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -334.98,
+     480.38,
+     25.03
+    ],
+    "quadrotor1": [
+     -266.07,
+     520.88,
+     25.03
+    ],
+    "quadrotor2": [
+     -237.81,
+     494.1,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": 67.91,
+    "quadrotor2": 51.98
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 516.7,
+    "quadrotor1": 565.9,
+    "quadrotor2": 590.2
+   },
+   "inferences": {
+    "quadrotor0": 26,
+    "quadrotor1": 27,
+    "quadrotor2": 27
+   },
+   "frames": [
+    "step025_quadrotor0_rgb.png",
+    "step025_quadrotor1_rgb.png",
+    "step025_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 11,
+    "corrections": 2,
+    "total_lanes": 7
+   },
+   "certificate": {
+    "task_cells": 7804,
+    "task_area_m2": 31216.0,
+    "frontier_cells": 24,
+    "frontier_clusters": 3,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": false,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": [
+    {
+     "cells": 8,
+     "centre": [
+      -247.0,
+      497.0
+     ],
+     "chainage_m": [
+      384.7,
+      390.2
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -227.0,
+      517.0
+     ],
+     "chainage_m": [
+      396.0,
+      397.7
+     ]
+    },
+    {
+     "cells": 8,
+     "centre": [
+      -235.0,
+      523.0
+     ],
+     "chainage_m": [
+      396.0,
+      396.0
+     ]
+    }
+   ]
+  },
+  {
+   "step": 26,
+   "phase": "RESIDUAL",
+   "positions": {
+    "quadrotor0": [
+     -334.98,
+     480.38,
+     25.03
+    ],
+    "quadrotor1": [
+     -266.07,
+     520.88,
+     25.03
+    ],
+    "quadrotor2": [
+     -251.32,
+     490.68,
+     25.03
+    ]
+   },
+   "yaw_deg": {
+    "quadrotor0": -135.0,
+    "quadrotor1": 67.91,
+    "quadrotor2": -135.0
+   },
+   "consumed_distance_m": {
+    "quadrotor0": 516.7,
+    "quadrotor1": 565.9,
+    "quadrotor2": 604.2
+   },
+   "inferences": {
+    "quadrotor0": 26,
+    "quadrotor1": 27,
+    "quadrotor2": 28
+   },
+   "frames": [
+    "step026_quadrotor2_rgb.png"
+   ],
+   "provenance": {
+    "PRIOR": 0,
+    "OBSERVED": 7,
+    "UNKNOWN": 0,
+    "COMPLETED": 11,
+    "corrections": 2,
+    "total_lanes": 7
+   },
+   "certificate": {
+    "task_cells": 7805,
+    "task_area_m2": 31220.0,
+    "frontier_cells": 0,
+    "frontier_clusters": 0,
+    "tolerated_frontier_cells": 0,
+    "unknown_extent": false,
+    "centreline_unseen_cells": 0,
+    "complete": true,
+    "wet_below_plane_groups": 0,
+    "tolerated_wet_below_plane_cells": 0
+   },
+   "frontier_clusters": []
+  }
+ ],
+ "replans": [],
+ "residual": [
+  {
+   "step": 0,
+   "owed_viewpoints": 21,
+   "assigned": {
+    "quadrotor1": [
+     -409.0,
+     177.0,
+     25.03
+    ],
+    "quadrotor2": [
+     -376.6,
+     201.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -376.6,
+     153.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 1,
+   "owed_viewpoints": 18,
+   "assigned": {
+    "quadrotor2": [
+     -365.0,
+     191.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -335.07,
+     163.34,
+     25.03
+    ],
+    "quadrotor1": [
+     -325.0,
+     219.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 2,
+   "owed_viewpoints": 12,
+   "assigned": {
+    "quadrotor2": [
+     -365.0,
+     191.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -325.0,
+     219.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -319.0,
+     259.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 3,
+   "owed_viewpoints": 11,
+   "assigned": {
+    "quadrotor1": [
+     -325.0,
+     219.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -319.0,
+     259.0,
+     25.03
+    ],
+    "quadrotor2": [
+     -319.0,
+     289.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 5,
+   "owed_viewpoints": 9,
+   "assigned": {
+    "quadrotor0": [
+     -319.0,
+     259.0,
+     25.03
+    ],
+    "quadrotor2": [
+     -319.0,
+     289.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -307.0,
+     331.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 6,
+   "owed_viewpoints": 7,
+   "assigned": {
+    "quadrotor2": [
+     -319.0,
+     289.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -307.0,
+     331.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -283.0,
+     373.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 8,
+   "owed_viewpoints": 6,
+   "assigned": {
+    "quadrotor1": [
+     -307.0,
+     331.0,
+     25.03
+    ],
+    "quadrotor0": [
+     -283.0,
+     373.0,
+     25.03
+    ],
+    "quadrotor2": [
+     -265.0,
+     397.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 11,
+   "owed_viewpoints": 9,
+   "assigned": {
+    "quadrotor0": [
+     -283.0,
+     373.0,
+     25.03
+    ],
+    "quadrotor2": [
+     -265.0,
+     397.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -311.32,
+     338.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 12,
+   "owed_viewpoints": 11,
+   "assigned": {
+    "quadrotor2": [
+     -265.0,
+     397.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -293.32,
+     350.68,
+     25.03
+    ],
+    "quadrotor0": [
+     -311.4,
+     399.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 13,
+   "owed_viewpoints": 17,
+   "assigned": {
+    "quadrotor2": [
+     -255.0,
+     409.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -273.32,
+     366.68,
+     25.03
+    ],
+    "quadrotor0": [
+     -327.32,
+     382.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 14,
+   "owed_viewpoints": 17,
+   "assigned": {
+    "quadrotor0": [
+     -327.32,
+     382.68,
+     25.03
+    ],
+    "quadrotor2": [
+     -271.32,
+     396.68,
+     25.03
+    ],
+    "quadrotor1": [
+     -301.32,
+     412.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 15,
+   "owed_viewpoints": 10,
+   "assigned": {
+    "quadrotor0": [
+     -327.32,
+     382.68,
+     25.03
+    ],
+    "quadrotor1": [
+     -301.32,
+     412.68,
+     25.03
+    ],
+    "quadrotor2": [
+     -233.0,
+     425.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 16,
+   "owed_viewpoints": 13,
+   "assigned": {
+    "quadrotor2": [
+     -233.0,
+     425.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -292.68,
+     435.32,
+     25.03
+    ],
+    "quadrotor0": [
+     -353.32,
+     372.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 17,
+   "owed_viewpoints": 17,
+   "assigned": {
+    "quadrotor2": [
+     -219.0,
+     435.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -292.68,
+     453.32,
+     25.03
+    ],
+    "quadrotor0": [
+     -377.32,
+     423.32,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 18,
+   "owed_viewpoints": 15,
+   "assigned": {
+    "quadrotor0": [
+     -377.32,
+     423.32,
+     25.03
+    ],
+    "quadrotor2": [
+     -229.32,
+     416.68,
+     25.03
+    ],
+    "quadrotor1": [
+     -321.32,
+     442.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 19,
+   "owed_viewpoints": 12,
+   "assigned": {
+    "quadrotor0": [
+     -363.32,
+     408.68,
+     25.03
+    ],
+    "quadrotor1": [
+     -309.32,
+     456.68,
+     25.03
+    ],
+    "quadrotor2": [
+     -195.0,
+     447.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 20,
+   "owed_viewpoints": 9,
+   "assigned": {
+    "quadrotor2": [
+     -195.0,
+     447.0,
+     25.03
+    ],
+    "quadrotor1": [
+     -349.86,
+     496.49,
+     25.03
+    ],
+    "quadrotor0": [
+     -383.77,
+     470.79,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 21,
+   "owed_viewpoints": 10,
+   "assigned": {
+    "quadrotor1": [
+     -349.86,
+     496.49,
+     25.03
+    ],
+    "quadrotor0": [
+     -383.77,
+     470.79,
+     25.03
+    ],
+    "quadrotor2": [
+     -153.0,
+     451.0,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 22,
+   "owed_viewpoints": 7,
+   "assigned": {
+    "quadrotor0": [
+     -383.77,
+     470.79,
+     25.03
+    ],
+    "quadrotor2": [
+     -167.0,
+     501.4,
+     25.03
+    ],
+    "quadrotor1": [
+     -307.37,
+     527.21,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 23,
+   "owed_viewpoints": 4,
+   "assigned": {
+    "quadrotor1": [
+     -307.37,
+     527.21,
+     25.03
+    ],
+    "quadrotor2": [
+     -237.81,
+     494.1,
+     25.03
+    ],
+    "quadrotor0": [
+     -271.63,
+     505.34,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 24,
+   "owed_viewpoints": 1,
+   "assigned": {
+    "quadrotor2": [
+     -237.81,
+     494.1,
+     25.03
+    ],
+    "quadrotor1": [
+     -266.07,
+     520.88,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 25,
+   "owed_viewpoints": 7,
+   "assigned": {
+    "quadrotor2": [
+     -237.81,
+     494.1,
+     25.03
+    ],
+    "quadrotor1": [
+     -266.07,
+     520.88,
+     25.03
+    ],
+    "quadrotor0": [
+     -309.32,
+     482.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  },
+  {
+   "step": 26,
+   "owed_viewpoints": 3,
+   "assigned": {
+    "quadrotor2": [
+     -251.32,
+     490.68,
+     25.03
+    ]
+   },
+   "budget_blocked": false
+  }
+ ],
+ "safety_events": [],
+ "invalid_captures": [],
+ "contract": {
+  "planner": "frontier_only",
+  "pixel_stride": 12,
+  "plane_band_m": 1.5,
+  "pose_tolerance_m": 1.0,
+  "attitude_tolerance_deg": 0.5,
+  "height_band_m": [
+   23.0,
+   27.0
+  ],
+  "lateral_limit_m": 300.0,
+  "cell_m": 2.0,
+  "min_frontier_cells": 3,
+  "height_stride": 2,
+  "min_clearance_m": 2.0,
+  "prediction_margin_m": 1.0,
+  "safety_radius_m": 3.0,
+  "min_known_cells": 3,
+  "min_step_m": 5.0,
+  "viewpoint_margin_m": 10.0,
+  "viewpoint_separation_m": 30.0,
+  "max_viewpoint_attempts": 2,
+  "max_steps": 400,
+  "version": "SUCCESSOR-W1G",
+  "viewpoint_offsets_m": [
+   34.4,
+   24.0,
+   14.0,
+   4.0,
+   -10.0,
+   -20.0,
+   -30.0
+  ],
+  "rotated_offsets_m": [
+   15.0,
+   5.0
+  ],
+  "path_check_step_m": 2.0,
+  "record_below_plane": true,
+  "record_diagnostics": true,
+  "spawn_offsets_m": [
+   -12.815,
+   2.185,
+   17.185
+  ],
+  "joint_separation_m": 10.0,
+  "recovery_slots": true,
+  "deadlock_yield_steps": 3,
+  "hold_release_steps": 3,
+  "spawn_chainage_m": 1.239,
+  "joint_readback_tolerance_m": 0.0,
+  "assignment": "nearest_pair",
+  "utility_beta": 1.0,
+  "utility_range_m": 50.0,
+  "joint_clearance_check": true,
+  "stranded_rule": true,
+  "launch_guard": true,
+  "conservative_probes": true,
+  "launch_search_m": 30.0,
+  "launch_two_sided": true,
+  "launch_relocation": false,
+  "router_leg_probes": false,
+  "recovery_replans": 0,
+  "hold_at_goal_is_arrival": false,
+  "safety_trace": false
+ },
+ "declared": {
+  "capture_spacing_m": 25.0,
+  "usable_m": 2160.0,
+  "reserve_m": 240.0,
+  "projection": "depth-consistent back-projection; plane band +-1.5 m",
+  "completion": "SpatialTaskMap certificate (planner-independent)",
+  "safety_surface": "configs/development/safety_surface/ounasjoki_surface_4m.npz"
+ },
+ "launch_guard": {
+  "moves": [],
+  "nominal_positions": {
+   "quadrotor0": [
+    -436.39,
+    164.259,
+    25.029
+   ],
+   "quadrotor1": [
+    -436.17,
+    179.258,
+    25.029
+   ],
+   "quadrotor2": [
+    -435.95,
+    194.256,
+    25.029
+   ]
+  }
+ },
+ "launch_clearance_m": {
+  "quadrotor0": 24.970977783203125,
+  "quadrotor1": 24.985992431640625,
+  "quadrotor2": 24.988983154296875
+ },
+ "unreachable_owed_cells": 0,
+ "final": {
+  "consumed_distance_m": {
+   "quadrotor0": 713.6,
+   "quadrotor1": 707.7,
+   "quadrotor2": 720.2
+  },
+  "budget_per_uav_m": 2400.0,
+  "reserve_m": 240.0,
+  "within_budget": true,
+  "reserve_untouched": true,
+  "inferences": {
+   "quadrotor0": 26,
+   "quadrotor1": 27,
+   "quadrotor2": 28
+  },
+  "inference_budget_per_uav": 96,
+  "recovery_confirmed": true,
+  "trajectory": {
+   "quadrotor0": [
+    [
+     -436.39,
+     164.26
+    ],
+    [
+     -411.82,
+     159.63
+    ],
+    [
+     -386.85,
+     160.84
+    ],
+    [
+     -371.39,
+     167.9
+    ],
+    [
+     -360.86,
+     167.64
+    ],
+    [
+     -344.97,
+     173.12
+    ],
+    [
+     -332.73,
+     179.32
+    ],
+    [
+     -322.72,
+     193.08
+    ],
+    [
+     -314.65,
+     210.77
+    ],
+    [
+     -307.94,
+     230.46
+    ],
+    [
+     -301.02,
+     250.12
+    ],
+    [
+     -294.89,
+     270.56
+    ],
+    [
+     -289.6,
+     291.03
+    ],
+    [
+     -291.69,
+     310.45
+    ],
+    [
+     -302.04,
+     324.06
+    ],
+    [
+     -311.94,
+     347.01
+    ],
+    [
+     -321.84,
+     369.97
+    ],
+    [
+     -346.75,
+     372.11
+    ],
+    [
+     -359.57,
+     393.58
+    ],
+    [
+     -372.38,
+     415.04
+    ],
+    [
+     -363.32,
+     408.68
+    ],
+    [
+     -371.14,
+     432.42
+    ],
+    [
+     -378.96,
+     456.17
+    ],
+    [
+     -383.77,
+     470.79
+    ],
+    [
+     -359.88,
+     478.15
+    ],
+    [
+     -334.98,
+     480.38
+    ],
+    [
+     -330.0,
+     482.0
+    ],
+    [
+     -326.0,
+     482.0
+    ],
+    [
+     -322.0,
+     482.0
+    ],
+    [
+     -318.0,
+     482.0
+    ],
+    [
+     -314.0,
+     482.0
+    ],
+    [
+     -310.0,
+     482.0
+    ],
+    [
+     -306.0,
+     482.0
+    ],
+    [
+     -302.0,
+     482.0
+    ],
+    [
+     -298.0,
+     482.0
+    ],
+    [
+     -294.0,
+     482.0
+    ],
+    [
+     -290.0,
+     482.0
+    ],
+    [
+     -286.0,
+     482.0
+    ],
+    [
+     -282.0,
+     482.0
+    ],
+    [
+     -278.0,
+     482.0
+    ],
+    [
+     -274.0,
+     482.0
+    ],
+    [
+     -270.0,
+     482.0
+    ],
+    [
+     -266.0,
+     482.0
+    ],
+    [
+     -262.0,
+     482.0
+    ],
+    [
+     -258.0,
+     482.0
+    ],
+    [
+     -254.0,
+     482.0
+    ],
+    [
+     -250.0,
+     478.0
+    ],
+    [
+     -246.0,
+     478.0
+    ],
+    [
+     -242.0,
+     478.0
+    ],
+    [
+     -238.0,
+     478.0
+    ],
+    [
+     -234.0,
+     478.0
+    ],
+    [
+     -230.0,
+     478.0
+    ],
+    [
+     -226.0,
+     478.0
+    ],
+    [
+     -222.0,
+     478.0
+    ],
+    [
+     -218.0,
+     478.0
+    ],
+    [
+     -214.0,
+     478.0
+    ],
+    [
+     -210.0,
+     478.0
+    ],
+    [
+     -206.0,
+     478.0
+    ],
+    [
+     -202.0,
+     474.0
+    ],
+    [
+     -198.0,
+     470.0
+    ],
+    [
+     -194.0,
+     466.0
+    ],
+    [
+     -190.0,
+     462.0
+    ],
+    [
+     -186.0,
+     458.0
+    ],
+    [
+     -182.0,
+     454.0
+    ],
+    [
+     -178.0,
+     450.0
+    ],
+    [
+     -174.0,
+     446.0
+    ],
+    [
+     -170.0,
+     442.0
+    ],
+    [
+     -166.0,
+     442.0
+    ],
+    [
+     -162.0,
+     438.0
+    ],
+    [
+     -156.79,
+     439.49
+    ]
+   ],
+   "quadrotor1": [
+    [
+     -436.17,
+     179.26
+    ],
+    [
+     -411.26,
+     177.19
+    ],
+    [
+     -388.8,
+     181.97
+    ],
+    [
+     -370.39,
+     179.18
+    ],
+    [
+     -364.13,
+     177.97
+    ],
+    [
+     -349.12,
+     187.85
+    ],
+    [
+     -342.65,
+     206.6
+    ],
+    [
+     -336.35,
+     227.39
+    ],
+    [
+     -330.05,
+     249.45
+    ],
+    [
+     -325.79,
+     264.39
+    ],
+    [
+     -320.7,
+     284.01
+    ],
+    [
+     -314.59,
+     306.18
+    ],
+    [
+     -312.09,
+     331.05
+    ],
+    [
+     -294.81,
+     349.12
+    ],
+    [
+     -275.69,
+     364.55
+    ],
+    [
+     -287.45,
+     386.61
+    ],
+    [
+     -299.2,
+     408.68
+    ],
+    [
+     -293.25,
+     432.96
+    ],
+    [
+     -292.68,
+     453.32
+    ],
+    [
+     -316.11,
+     444.61
+    ],
+    [
+     -309.32,
+     456.68
+    ],
+    [
+     -327.16,
+     474.19
+    ],
+    [
+     -345.0,
+     491.71
+    ],
+    [
+     -326.81,
+     508.87
+    ],
+    [
+     -308.63,
+     526.02
+    ],
+    [
+     -283.81,
+     523.02
+    ],
+    [
+     -266.07,
+     520.88
+    ],
+    [
+     -262.0,
+     518.0
+    ],
+    [
+     -258.0,
+     514.0
+    ],
+    [
+     -254.0,
+     510.0
+    ],
+    [
+     -250.0,
+     506.0
+    ],
+    [
+     -246.0,
+     502.0
+    ],
+    [
+     -242.48,
+     498.36
+    ],
+    [
+     -239.54,
+     494.78
+    ],
+    [
+     -234.44,
+     494.22
+    ],
+    [
+     -230.68,
+     490.5
+    ],
+    [
+     -226.03,
+     490.02
+    ],
+    [
+     -223.29,
+     486.64
+    ],
+    [
+     -219.28,
+     486.34
+    ],
+    [
+     -216.2,
+     482.55
+    ],
+    [
+     -212.11,
+     482.06
+    ],
+    [
+     -208.07,
+     478.01
+    ],
+    [
+     -203.63,
+     477.64
+    ],
+    [
+     -199.74,
+     473.96
+    ],
+    [
+     -195.47,
+     473.67
+    ],
+    [
+     -191.35,
+     473.67
+    ],
+    [
+     -186.35,
+     469.91
+    ],
+    [
+     -182.0,
+     470.0
+    ],
+    [
+     -178.0,
+     466.0
+    ],
+    [
+     -174.0,
+     466.0
+    ],
+    [
+     -170.0,
+     462.0
+    ],
+    [
+     -166.0,
+     462.0
+    ],
+    [
+     -162.0,
+     458.0
+    ],
+    [
+     -158.0,
+     458.0
+    ],
+    [
+     -154.0,
+     454.0
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ],
+    [
+     -151.12,
+     453.38
+    ]
+   ],
+   "quadrotor2": [
+    [
+     -435.95,
+     194.26
+    ],
+    [
+     -411.11,
+     197.08
+    ],
+    [
+     -386.32,
+     193.81
+    ],
+    [
+     -365.0,
+     191.0
+    ],
+    [
+     -354.38,
+     213.63
+    ],
+    [
+     -343.75,
+     236.26
+    ],
+    [
+     -333.13,
+     258.89
+    ],
+    [
+     -322.51,
+     281.52
+    ],
+    [
+     -319.0,
+     289.0
+    ],
+    [
+     -307.82,
+     311.36
+    ],
+    [
+     -296.64,
+     333.72
+    ],
+    [
+     -285.46,
+     356.08
+    ],
+    [
+     -274.28,
+     378.44
+    ],
+    [
+     -265.0,
+     397.0
+    ],
+    [
+     -255.0,
+     409.0
+    ],
+    [
+     -271.32,
+     396.68
+    ],
+    [
+     -251.22,
+     411.53
+    ],
+    [
+     -233.0,
+     425.0
+    ],
+    [
+     -219.0,
+     435.0
+    ],
+    [
+     -229.32,
+     416.68
+    ],
+    [
+     -210.59,
+     433.23
+    ],
+    [
+     -195.0,
+     447.0
+    ],
+    [
+     -170.11,
+     449.37
+    ],
+    [
+     -168.62,
+     474.33
+    ],
+    [
+     -192.66,
+     481.2
+    ],
+    [
+     -216.7,
+     488.06
+    ],
+    [
+     -237.81,
+     494.1
+    ],
+    [
+     -251.32,
+     490.68
+    ],
+    [
+     -246.0,
+     490.0
+    ],
+    [
+     -242.0,
+     490.0
+    ],
+    [
+     -238.0,
+     490.0
+    ],
+    [
+     -234.0,
+     490.0
+    ],
+    [
+     -230.0,
+     490.0
+    ],
+    [
+     -226.0,
+     490.0
+    ],
+    [
+     -222.0,
+     486.0
+    ],
+    [
+     -218.0,
+     482.0
+    ],
+    [
+     -214.0,
+     482.0
+    ],
+    [
+     -210.0,
+     482.0
+    ],
+    [
+     -206.0,
+     482.0
+    ],
+    [
+     -202.0,
+     482.0
+    ],
+    [
+     -198.0,
+     482.0
+    ],
+    [
+     -194.0,
+     482.0
+    ],
+    [
+     -190.0,
+     482.0
+    ],
+    [
+     -186.0,
+     478.0
+    ],
+    [
+     -182.0,
+     478.0
+    ],
+    [
+     -178.0,
+     478.0
+    ],
+    [
+     -174.0,
+     478.0
+    ],
+    [
+     -170.0,
+     478.0
+    ],
+    [
+     -166.0,
+     474.0
+    ],
+    [
+     -162.0,
+     474.0
+    ],
+    [
+     -158.0,
+     470.0
+    ],
+    [
+     -154.0,
+     470.0
+    ],
+    [
+     -150.0,
+     466.0
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ],
+    [
+     -145.44,
+     467.26
+    ]
+   ]
+  },
+  "n_replans": 0,
+  "certificate": {
+   "task_cells": 7805,
+   "task_area_m2": 31220.0,
+   "frontier_cells": 0,
+   "frontier_clusters": 0,
+   "tolerated_frontier_cells": 0,
+   "unknown_extent": false,
+   "centreline_unseen_cells": 0,
+   "complete": true,
+   "state_counts": {
+    "UNOBSERVED": 57211,
+    "OBSERVED_NON_TARGET": 11714,
+    "OBSERVED_TARGET": 0,
+    "INFERRED_TARGET": 0,
+    "SURVEY_COMPLETED": 7805,
+    "ELEVATED": 0,
+    "BELOW_PLANE": 0
+   },
+   "wet_below_plane_groups": 0,
+   "tolerated_wet_below_plane_cells": 0
+  },
+  "retired": []
+ },
+ "frames": [
+  {
+   "step": -1,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step-01_quadrotor0_rgb.png",
+   "evidence": "step-01_quadrotor0_evidence.npy",
+   "position": [
+    -436.39038622679413,
+    164.2592896354476,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.014684093919011538,
+     0.9998921828806232,
+     0.0
+    ],
+    [
+     -0.9998921828806232,
+     -0.014684093919011538,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -90.84136684566698,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494915,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.571604938271605
+  },
+  {
+   "step": -1,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step-01_quadrotor1_rgb.png",
+   "evidence": "step-01_quadrotor1_evidence.npy",
+   "position": [
+    -436.170124818009,
+    179.25767237865693,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.014684093919011538,
+     0.9998921828806232,
+     0.0
+    ],
+    [
+     -0.9998921828806232,
+     -0.014684093919011538,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -90.84136684566698,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494915,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5697530864197531
+  },
+  {
+   "step": -1,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step-01_quadrotor2_rgb.png",
+   "evidence": "step-01_quadrotor2_evidence.npy",
+   "position": [
+    -435.94986340922384,
+    194.25605512186627,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.014684093919011538,
+     0.9998921828806232,
+     0.0
+    ],
+    [
+     -0.9998921828806232,
+     -0.014684093919011538,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -90.84136684566698,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494915,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.567283950617284
+  },
+  {
+   "step": 0,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step000_quadrotor0_rgb.png",
+   "evidence": "step000_quadrotor0_evidence.npy",
+   "position": [
+    -411.82220575117225,
+    159.6327890013538,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 0.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454949905,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5858024691358025
+  },
+  {
+   "step": 0,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step000_quadrotor1_rgb.png",
+   "evidence": "step000_quadrotor1_evidence.npy",
+   "position": [
+    -411.25598794461183,
+    177.18745889845002,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.2486651516119022,
+     0.9685895118025126,
+     0.0
+    ],
+    [
+     -0.9685895118025126,
+     0.2486651516119022,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -75.601463207496,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454949216,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.582716049382716
+  },
+  {
+   "step": 0,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step000_quadrotor2_rgb.png",
+   "evidence": "step000_quadrotor2_evidence.npy",
+   "position": [
+    -411.1097152403557,
+    197.07864948675046,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     1.0,
+     -0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 0.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454949905,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6697530864197531
+  },
+  {
+   "step": 1,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step001_quadrotor0_rgb.png",
+   "evidence": "step001_quadrotor0_evidence.npy",
+   "position": [
+    -386.8513890550513,
+    160.84039553028876,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9863939238321437,
+     0.16439898730535726,
+     0.0
+    ],
+    [
+     -0.16439898730535726,
+     0.9863939238321437,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -9.462322208025615,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495185,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.48148148148148145
+  },
+  {
+   "step": 1,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step001_quadrotor1_rgb.png",
+   "evidence": "step001_quadrotor1_evidence.npy",
+   "position": [
+    -388.80479526067467,
+    181.9683587784325,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9207499862661136,
+     0.3901531273627724,
+     0.0
+    ],
+    [
+     -0.3901531273627724,
+     0.9207499862661136,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -22.96402776704221,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454950976,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.7265432098765432
+  },
+  {
+   "step": 1,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step001_quadrotor2_rgb.png",
+   "evidence": "step001_quadrotor2_evidence.npy",
+   "position": [
+    -386.3241638187242,
+    193.81116716458538,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.36657515400615387,
+     0.9303884438584588,
+     0.0
+    ],
+    [
+     -0.9303884438584588,
+     0.36657515400615387,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -68.49544743384095,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454948095,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5061728395061729
+  },
+  {
+   "step": 2,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step002_quadrotor0_rgb.png",
+   "evidence": "step002_quadrotor0_evidence.npy",
+   "position": [
+    -371.38766913022283,
+    167.90306752250694,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9892111783902384,
+     -0.1464965683823202,
+     0.0
+    ],
+    [
+     0.1464965683823202,
+     0.9892111783902384,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 8.42395176493546,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494922,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.512962962962963
+  },
+  {
+   "step": 2,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step002_quadrotor1_rgb.png",
+   "evidence": "step002_quadrotor1_evidence.npy",
+   "position": [
+    -370.3943435116437,
+    179.18474337799768,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9207499862661136,
+     0.3901531273627724,
+     0.0
+    ],
+    [
+     -0.3901531273627724,
+     0.9207499862661136,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -22.96402776704221,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494705,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6148148148148148
+  },
+  {
+   "step": 2,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step002_quadrotor2_rgb.png",
+   "evidence": "step002_quadrotor2_evidence.npy",
+   "position": [
+    -365.0,
+    191.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.36657515400615387,
+     0.9303884438584588,
+     0.0
+    ],
+    [
+     -0.9303884438584588,
+     0.36657515400615387,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -68.49544743384095,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494532,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4654320987654321
+  },
+  {
+   "step": 3,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step003_quadrotor0_rgb.png",
+   "evidence": "step003_quadrotor0_evidence.npy",
+   "position": [
+    -360.8558914754948,
+    167.64099308575106,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9892111783902384,
+     -0.1464965683823202,
+     0.0
+    ],
+    [
+     0.1464965683823202,
+     0.9892111783902384,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 8.42395176493546,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495342,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.40617283950617283
+  },
+  {
+   "step": 3,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step003_quadrotor1_rgb.png",
+   "evidence": "step003_quadrotor1_evidence.npy",
+   "position": [
+    -364.13181611742914,
+    177.9681178711429,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9207499862661136,
+     0.3901531273627724,
+     0.0
+    ],
+    [
+     -0.3901531273627724,
+     0.9207499862661136,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -22.96402776704221,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494705,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5666666666666667
+  },
+  {
+   "step": 3,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step003_quadrotor2_rgb.png",
+   "evidence": "step003_quadrotor2_evidence.npy",
+   "position": [
+    -354.37732157465325,
+    213.6309236018257,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9977213112795007,
+     0.06746988230843189,
+     0.0
+    ],
+    [
+     -0.06746988230843189,
+     0.9977213112795007,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -3.8686784518061694,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495036,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5796296296296296
+  },
+  {
+   "step": 4,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step004_quadrotor0_rgb.png",
+   "evidence": "step004_quadrotor0_evidence.npy",
+   "position": [
+    -344.9705614565508,
+    173.1176809144061,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9892111783902384,
+     -0.1464965683823202,
+     0.0
+    ],
+    [
+     0.1464965683823202,
+     0.9892111783902384,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 8.42395176493546,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494922,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.341358024691358
+  },
+  {
+   "step": 4,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step004_quadrotor1_rgb.png",
+   "evidence": "step004_quadrotor1_evidence.npy",
+   "position": [
+    -349.1248344513841,
+    187.84517464581535,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9207499862661136,
+     0.3901531273627724,
+     0.0
+    ],
+    [
+     -0.3901531273627724,
+     0.9207499862661136,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -22.96402776704221,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494705,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5345679012345679
+  },
+  {
+   "step": 4,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step004_quadrotor2_rgb.png",
+   "evidence": "step004_quadrotor2_evidence.npy",
+   "position": [
+    -343.7546431493065,
+    236.26184720365143,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9977213112795007,
+     0.06746988230843189,
+     0.0
+    ],
+    [
+     -0.06746988230843189,
+     0.9977213112795007,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -3.8686784518061694,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495179,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4049382716049383
+  },
+  {
+   "step": 5,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step005_quadrotor0_rgb.png",
+   "evidence": "step005_quadrotor0_evidence.npy",
+   "position": [
+    -332.7347845379128,
+    179.32364719215587,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9892111783902384,
+     -0.1464965683823202,
+     0.0
+    ],
+    [
+     0.1464965683823202,
+     0.9892111783902384,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 8.42395176493546,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495342,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3111111111111111
+  },
+  {
+   "step": 5,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step005_quadrotor1_rgb.png",
+   "evidence": "step005_quadrotor1_evidence.npy",
+   "position": [
+    -342.6471882961076,
+    206.60219382426283,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495352,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4858024691358025
+  },
+  {
+   "step": 5,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step005_quadrotor2_rgb.png",
+   "evidence": "step005_quadrotor2_evidence.npy",
+   "position": [
+    -333.13196472395975,
+    258.89277080547714,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9977213112795007,
+     0.06746988230843189,
+     0.0
+    ],
+    [
+     -0.06746988230843189,
+     0.9977213112795007,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -3.8686784518061694,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495191,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.36666666666666664
+  },
+  {
+   "step": 6,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step006_quadrotor0_rgb.png",
+   "evidence": "step006_quadrotor0_evidence.npy",
+   "position": [
+    -322.7179188616327,
+    193.08391733408888,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494993,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4111111111111111
+  },
+  {
+   "step": 6,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step006_quadrotor1_rgb.png",
+   "evidence": "step006_quadrotor1_evidence.npy",
+   "position": [
+    -336.3517025894262,
+    227.3855311904206,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495352,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.38765432098765434
+  },
+  {
+   "step": 6,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step006_quadrotor2_rgb.png",
+   "evidence": "step006_quadrotor2_evidence.npy",
+   "position": [
+    -322.50928629861295,
+    281.52369440730286,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9977213112795007,
+     0.06746988230843189,
+     0.0
+    ],
+    [
+     -0.06746988230843189,
+     0.9977213112795007,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -3.8686784518061694,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495191,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.38395061728395063
+  },
+  {
+   "step": 7,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step007_quadrotor0_rgb.png",
+   "evidence": "step007_quadrotor0_evidence.npy",
+   "position": [
+    -314.654743368752,
+    210.76859518500333,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494993,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.39012345679012345
+  },
+  {
+   "step": 7,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step007_quadrotor1_rgb.png",
+   "evidence": "step007_quadrotor1_evidence.npy",
+   "position": [
+    -330.046142977322,
+    249.4511739603286,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495352,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3950617283950617
+  },
+  {
+   "step": 7,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step007_quadrotor2_rgb.png",
+   "evidence": "step007_quadrotor2_evidence.npy",
+   "position": [
+    -319.0,
+    289.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9977213112795007,
+     0.06746988230843189,
+     0.0
+    ],
+    [
+     -0.06746988230843189,
+     0.9977213112795007,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -3.8686784518061694,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495191,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.39444444444444443
+  },
+  {
+   "step": 8,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step008_quadrotor0_rgb.png",
+   "evidence": "step008_quadrotor0_evidence.npy",
+   "position": [
+    -307.93986385754454,
+    230.46245063908475,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454952464,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.39567901234567904
+  },
+  {
+   "step": 8,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step008_quadrotor1_rgb.png",
+   "evidence": "step008_quadrotor1_evidence.npy",
+   "position": [
+    -325.79443330744033,
+    264.3893186621799,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495307,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4074074074074074
+  },
+  {
+   "step": 8,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step008_quadrotor2_rgb.png",
+   "evidence": "step008_quadrotor2_evidence.npy",
+   "position": [
+    -307.819660112501,
+    311.3606797749979,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.753113902007838,
+     0.6578901508629906,
+     0.0
+    ],
+    [
+     -0.6578901508629906,
+     0.753113902007838,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -41.13916151953768,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495093,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4271604938271605
+  },
+  {
+   "step": 9,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step009_quadrotor0_rgb.png",
+   "evidence": "step009_quadrotor0_evidence.npy",
+   "position": [
+    -301.0153541870228,
+    250.11802631453227,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454947395,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.39444444444444443
+  },
+  {
+   "step": 9,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step009_quadrotor1_rgb.png",
+   "evidence": "step009_quadrotor1_evidence.npy",
+   "position": [
+    -320.7037185456821,
+    284.0125611687548,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495218,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.42098765432098767
+  },
+  {
+   "step": 9,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step009_quadrotor2_rgb.png",
+   "evidence": "step009_quadrotor2_evidence.npy",
+   "position": [
+    -296.6393202250021,
+    333.7213595499958,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.753113902007838,
+     0.6578901508629906,
+     0.0
+    ],
+    [
+     -0.6578901508629906,
+     0.753113902007838,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -41.13916151953768,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495093,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3549382716049383
+  },
+  {
+   "step": 10,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step010_quadrotor0_rgb.png",
+   "evidence": "step010_quadrotor0_evidence.npy",
+   "position": [
+    -294.89332953515344,
+    270.5572804186421,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494916,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3845679012345679
+  },
+  {
+   "step": 10,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step010_quadrotor1_rgb.png",
+   "evidence": "step010_quadrotor1_evidence.npy",
+   "position": [
+    -314.5922785966373,
+    306.1781560947219,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9060488106115405,
+     0.4231731947907532,
+     0.0
+    ],
+    [
+     -0.4231731947907532,
+     0.9060488106115405,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -25.03508726784564,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495218,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.408641975308642
+  },
+  {
+   "step": 10,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step010_quadrotor2_rgb.png",
+   "evidence": "step010_quadrotor2_evidence.npy",
+   "position": [
+    -285.45898033750314,
+    356.0820393249937,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.753113902007838,
+     0.6578901508629906,
+     0.0
+    ],
+    [
+     -0.6578901508629906,
+     0.753113902007838,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -41.13916151953768,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495093,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.35
+  },
+  {
+   "step": 11,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step011_quadrotor0_rgb.png",
+   "evidence": "step011_quadrotor0_evidence.npy",
+   "position": [
+    -289.59839350784847,
+    291.02919334680615,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.8753283412927567,
+     0.48352900112575586,
+     0.0
+    ],
+    [
+     -0.48352900112575586,
+     0.8753283412927567,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -28.916141444609607,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494967,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.37037037037037035
+  },
+  {
+   "step": 11,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step011_quadrotor1_rgb.png",
+   "evidence": "step011_quadrotor1_evidence.npy",
+   "position": [
+    -312.09099288797955,
+    331.05271277024207,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6030864197530864
+  },
+  {
+   "step": 11,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step011_quadrotor2_rgb.png",
+   "evidence": "step011_quadrotor2_evidence.npy",
+   "position": [
+    -274.2786404500042,
+    378.44271909999156,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.753113902007838,
+     0.6578901508629906,
+     0.0
+    ],
+    [
+     -0.6578901508629906,
+     0.753113902007838,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -41.13916151953768,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495093,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4703703703703704
+  },
+  {
+   "step": 12,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step012_quadrotor0_rgb.png",
+   "evidence": "step012_quadrotor0_evidence.npy",
+   "position": [
+    -291.689422428114,
+    310.450599417144,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -1.0,
+     -1.2246467991473532e-16,
+     0.0
+    ],
+    [
+     1.2246467991473532e-16,
+     -1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 180.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494831,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.412962962962963
+  },
+  {
+   "step": 12,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step012_quadrotor1_rgb.png",
+   "evidence": "step012_quadrotor1_evidence.npy",
+   "position": [
+    -294.81193105294324,
+    349.1201979881962,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6185185185185185
+  },
+  {
+   "step": 12,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step012_quadrotor2_rgb.png",
+   "evidence": "step012_quadrotor2_evidence.npy",
+   "position": [
+    -265.0,
+    397.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.753113902007838,
+     0.6578901508629906,
+     0.0
+    ],
+    [
+     -0.6578901508629906,
+     0.753113902007838,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -41.13916151953768,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495093,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6117283950617284
+  },
+  {
+   "step": 13,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step013_quadrotor0_rgb.png",
+   "evidence": "step013_quadrotor0_evidence.npy",
+   "position": [
+    -302.03958972621575,
+    324.0594336684563,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6345679012345679
+  },
+  {
+   "step": 13,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step013_quadrotor1_rgb.png",
+   "evidence": "step013_quadrotor1_evidence.npy",
+   "position": [
+    -275.6944319975427,
+    364.54782971841655,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5728395061728395
+  },
+  {
+   "step": 13,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step013_quadrotor2_rgb.png",
+   "evidence": "step013_quadrotor2_evidence.npy",
+   "position": [
+    -255.0,
+    409.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.7391921667749752,
+     0.6734945735330888,
+     0.0
+    ],
+    [
+     -0.6734945735330888,
+     0.7391921667749752,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -42.337354029442174,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494849,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6691358024691358
+  },
+  {
+   "step": 14,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step014_quadrotor0_rgb.png",
+   "evidence": "step014_quadrotor0_evidence.npy",
+   "position": [
+    -311.94170574629504,
+    347.01478377088097,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5228395061728395
+  },
+  {
+   "step": 14,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step014_quadrotor1_rgb.png",
+   "evidence": "step014_quadrotor1_evidence.npy",
+   "position": [
+    -287.4455485535003,
+    386.61389551384775,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6660493827160494
+  },
+  {
+   "step": 14,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step014_quadrotor2_rgb.png",
+   "evidence": "step014_quadrotor2_evidence.npy",
+   "position": [
+    -271.3244732728172,
+    396.6755267271828,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.7487654320987654
+  },
+  {
+   "step": 15,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step015_quadrotor0_rgb.png",
+   "evidence": "step015_quadrotor0_evidence.npy",
+   "position": [
+    -321.84382176637433,
+    369.97013387330566,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.2808641975308642
+  },
+  {
+   "step": 15,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step015_quadrotor1_rgb.png",
+   "evidence": "step015_quadrotor1_evidence.npy",
+   "position": [
+    -299.1966651094579,
+    408.67996130927895,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6679012345679012
+  },
+  {
+   "step": 15,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step015_quadrotor2_rgb.png",
+   "evidence": "step015_quadrotor2_evidence.npy",
+   "position": [
+    -251.2194901745424,
+    411.5345191095109,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.5748461675337077,
+     0.8182615007879868,
+     0.0
+    ],
+    [
+     -0.8182615007879868,
+     0.5748461675337077,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -54.91114007390583,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454947196,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6858024691358025
+  },
+  {
+   "step": 16,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step016_quadrotor0_rgb.png",
+   "evidence": "step016_quadrotor0_evidence.npy",
+   "position": [
+    -346.75201265226235,
+    372.1107008057244,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.15987654320987654
+  },
+  {
+   "step": 16,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step016_quadrotor1_rgb.png",
+   "evidence": "step016_quadrotor1_evidence.npy",
+   "position": [
+    -293.2534276494094,
+    432.96324627020374,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 45.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454950693,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.9574074074074074
+  },
+  {
+   "step": 16,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step016_quadrotor2_rgb.png",
+   "evidence": "step016_quadrotor2_evidence.npy",
+   "position": [
+    -233.0,
+    425.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.5748461675337077,
+     0.8182615007879868,
+     0.0
+    ],
+    [
+     -0.8182615007879868,
+     0.5748461675337077,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -54.91114007390583,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454947196,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6580246913580247
+  },
+  {
+   "step": 17,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step017_quadrotor0_rgb.png",
+   "evidence": "step017_quadrotor0_evidence.npy",
+   "position": [
+    -359.5663564451343,
+    393.5767808660913,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     -0.7071067811865476,
+     0.0
+    ],
+    [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.12283950617283951
+  },
+  {
+   "step": 17,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step017_quadrotor1_rgb.png",
+   "evidence": "step017_quadrotor1_evidence.npy",
+   "position": [
+    -292.6755267271828,
+    453.3244732728172,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 45.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 1.0
+  },
+  {
+   "step": 17,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step017_quadrotor2_rgb.png",
+   "evidence": "step017_quadrotor2_evidence.npy",
+   "position": [
+    -219.0,
+    435.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.5290430276477841,
+     0.8485950005139472,
+     0.0
+    ],
+    [
+     -0.8485950005139472,
+     0.5290430276477841,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -58.05918116053341,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454953474,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6154320987654321
+  },
+  {
+   "step": 18,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step018_quadrotor0_rgb.png",
+   "evidence": "step018_quadrotor0_evidence.npy",
+   "position": [
+    -372.3807002380062,
+    415.0428609264583,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     -0.7071067811865476,
+     0.0
+    ],
+    [
+     0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.18888888888888888
+  },
+  {
+   "step": 18,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step018_quadrotor1_rgb.png",
+   "evidence": "step018_quadrotor1_evidence.npy",
+   "position": [
+    -316.1090462304098,
+    444.61412519183443,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.9962962962962963
+  },
+  {
+   "step": 18,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step018_quadrotor2_rgb.png",
+   "evidence": "step018_quadrotor2_evidence.npy",
+   "position": [
+    -229.32447327281724,
+    416.6755267271828,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6450617283950617
+  },
+  {
+   "step": 19,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step019_quadrotor0_rgb.png",
+   "evidence": "step019_quadrotor0_evidence.npy",
+   "position": [
+    -363.3244732728172,
+    408.6755267271828,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4203703703703704
+  },
+  {
+   "step": 19,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step019_quadrotor1_rgb.png",
+   "evidence": "step019_quadrotor1_evidence.npy",
+   "position": [
+    -309.3244732728172,
+    456.6755267271828,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494511,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 1.0
+  },
+  {
+   "step": 19,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step019_quadrotor2_rgb.png",
+   "evidence": "step019_quadrotor2_evidence.npy",
+   "position": [
+    -210.58886770190756,
+    433.2277798635778,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.28788905620442645,
+     0.9576637673618672,
+     0.0
+    ],
+    [
+     -0.9576637673618672,
+     0.28788905620442645,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -73.26838097743293,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454952325,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5185185185185185
+  },
+  {
+   "step": 20,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step020_quadrotor0_rgb.png",
+   "evidence": "step020_quadrotor0_evidence.npy",
+   "position": [
+    -371.1400287529592,
+    432.42246532012194,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.6618280501292456,
+     -0.7496556756685837,
+     0.0
+    ],
+    [
+     0.7496556756685837,
+     -0.6618280501292456,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 131.43943974585943,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.459752644549496,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.2845679012345679
+  },
+  {
+   "step": 20,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step020_quadrotor1_rgb.png",
+   "evidence": "step020_quadrotor1_evidence.npy",
+   "position": [
+    -327.16057797027975,
+    474.1933282222664,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7808688094430304,
+     -0.6246950475544242,
+     0.0
+    ],
+    [
+     0.6246950475544242,
+     -0.7808688094430304,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 141.34019174590992,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494728,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.8382716049382716
+  },
+  {
+   "step": 20,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step020_quadrotor2_rgb.png",
+   "evidence": "step020_quadrotor2_evidence.npy",
+   "position": [
+    -195.0,
+    447.0,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.28788905620442645,
+     0.9576637673618672,
+     0.0
+    ],
+    [
+     -0.9576637673618672,
+     0.28788905620442645,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -73.26838097743293,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454951476,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4487654320987654
+  },
+  {
+   "step": 21,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step021_quadrotor0_rgb.png",
+   "evidence": "step021_quadrotor0_evidence.npy",
+   "position": [
+    -378.9555842331012,
+    456.1694039130611,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.6618280501292456,
+     -0.7496556756685837,
+     0.0
+    ],
+    [
+     0.7496556756685837,
+     -0.6618280501292456,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 131.43943974585943,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.459752644549496,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.18580246913580248
+  },
+  {
+   "step": 21,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step021_quadrotor1_rgb.png",
+   "evidence": "step021_quadrotor1_evidence.npy",
+   "position": [
+    -344.99668266774233,
+    491.71112971735005,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7808688094430304,
+     -0.6246950475544242,
+     0.0
+    ],
+    [
+     0.6246950475544242,
+     -0.7808688094430304,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 141.34019174590992,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494728,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.571604938271605
+  },
+  {
+   "step": 21,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step021_quadrotor2_rgb.png",
+   "evidence": "step021_quadrotor2_evidence.npy",
+   "position": [
+    -170.1126131851512,
+    449.3702273156999,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.37831907339486587,
+     0.9256752555327652,
+     0.0
+    ],
+    [
+     -0.9256752555327652,
+     -0.37831907339486587,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -112.22960099719789,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494811,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3814814814814815
+  },
+  {
+   "step": 22,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step022_quadrotor0_rgb.png",
+   "evidence": "step022_quadrotor0_evidence.npy",
+   "position": [
+    -383.76688492444606,
+    470.78815524299927,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.6618280501292456,
+     -0.7496556756685837,
+     0.0
+    ],
+    [
+     0.7496556756685837,
+     -0.6618280501292456,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 131.43943974585943,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.459752644549496,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.11604938271604938
+  },
+  {
+   "step": 22,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step022_quadrotor1_rgb.png",
+   "evidence": "step022_quadrotor1_evidence.npy",
+   "position": [
+    -326.8109133225311,
+    508.8656566220122,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.10562812232929156,
+     -0.9944057018004212,
+     0.0
+    ],
+    [
+     0.9944057018004212,
+     0.10562812232929156,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 83.93664342854427,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454948395,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5796296296296296
+  },
+  {
+   "step": 22,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step022_quadrotor2_rgb.png",
+   "evidence": "step022_quadrotor2_evidence.npy",
+   "position": [
+    -168.61968994862195,
+    474.3256111077763,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     6.123233995736766e-17,
+     -1.0,
+     0.0
+    ],
+    [
+     1.0,
+     6.123233995736766e-17,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 90.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454949905,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3530864197530864
+  },
+  {
+   "step": 23,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step023_quadrotor0_rgb.png",
+   "evidence": "step023_quadrotor0_evidence.npy",
+   "position": [
+    -359.87543711985217,
+    478.15013336035105,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.9701425001453319,
+     -0.24253562503633289,
+     0.0
+    ],
+    [
+     0.24253562503633289,
+     0.9701425001453319,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 14.036243467926473,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494787,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.42530864197530865
+  },
+  {
+   "step": 23,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step023_quadrotor1_rgb.png",
+   "evidence": "step023_quadrotor1_evidence.npy",
+   "position": [
+    -308.6251439773199,
+    526.0201835266743,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.10562812232929156,
+     -0.9944057018004212,
+     0.0
+    ],
+    [
+     0.9944057018004212,
+     0.10562812232929156,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 83.93664342854427,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495206,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.4679012345679012
+  },
+  {
+   "step": 23,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step023_quadrotor2_rgb.png",
+   "evidence": "step023_quadrotor2_evidence.npy",
+   "position": [
+    -192.6573601405064,
+    481.1951388751115,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.6159790279564173,
+     -0.7877625512283934,
+     0.0
+    ],
+    [
+     0.7877625512283934,
+     0.6159790279564173,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 51.976907306128815,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495329,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.3358024691358025
+  },
+  {
+   "step": 24,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step024_quadrotor1_rgb.png",
+   "evidence": "step024_quadrotor1_evidence.npy",
+   "position": [
+    -283.8058023511087,
+    523.0201366534706,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.375993175376302,
+     -0.9266224323155821,
+     0.0
+    ],
+    [
+     0.9266224323155821,
+     0.375993175376302,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 67.91428955654513,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454951,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5814814814814815
+  },
+  {
+   "step": 24,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step024_quadrotor2_rgb.png",
+   "evidence": "step024_quadrotor2_evidence.npy",
+   "position": [
+    -216.69503033239084,
+    488.06466664244675,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.6159790279564173,
+     -0.7877625512283934,
+     0.0
+    ],
+    [
+     0.7877625512283934,
+     0.6159790279564173,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 51.976907306128815,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495329,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.5179012345679013
+  },
+  {
+   "step": 25,
+   "uav": "quadrotor0",
+   "phase": "RESIDUAL",
+   "rgb": "step025_quadrotor0_rgb.png",
+   "evidence": "step025_quadrotor0_evidence.npy",
+   "position": [
+    -334.97501502586636,
+    480.3792541604294,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445494961,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.7993827160493827
+  },
+  {
+   "step": 25,
+   "uav": "quadrotor1",
+   "phase": "RESIDUAL",
+   "rgb": "step025_quadrotor1_rgb.png",
+   "evidence": "step025_quadrotor1_evidence.npy",
+   "position": [
+    -266.0658347670552,
+    520.875811671656,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.375993175376302,
+     -0.9266224323155821,
+     0.0
+    ],
+    [
+     0.9266224323155821,
+     0.375993175376302,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 67.91428955654513,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454951,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.6166666666666667
+  },
+  {
+   "step": 25,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step025_quadrotor2_rgb.png",
+   "evidence": "step025_quadrotor2_evidence.npy",
+   "position": [
+    -237.81032143829924,
+    494.09903176225674,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     0.6159790279564173,
+     -0.7877625512283934,
+     0.0
+    ],
+    [
+     0.7877625512283934,
+     0.6159790279564173,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": 51.976907306128815,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.4597526445495329,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.7722222222222223
+  },
+  {
+   "step": 26,
+   "uav": "quadrotor2",
+   "phase": "RESIDUAL",
+   "rgb": "step026_quadrotor2_rgb.png",
+   "evidence": "step026_quadrotor2_evidence.npy",
+   "position": [
+    -251.32447327281724,
+    490.6755267271828,
+    25.02899169921875
+   ],
+   "rotation": [
+    [
+     -0.7071067811865475,
+     0.7071067811865476,
+     0.0
+    ],
+    [
+     -0.7071067811865476,
+     -0.7071067811865475,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "commanded_yaw_deg": -135.0,
+   "attitude_error_deg": 0.0,
+   "corner_error_m": 0.45975264454950693,
+   "clearance_m": 25.02401837532863,
+   "nearest_depth_m": 24.82899169921875,
+   "plane_fraction": 1.0,
+   "low_fraction": 0.0,
+   "samples": 1620,
+   "target_fraction": 0.9290123456790124
+  }
+ ],
+ "joint_safety": {
+  "separation_m": 10.0,
+  "min_survey_segment_m": 10.793089870978104,
+  "min_recovery_segment_m": 15.0,
+  "filter_modified_steps": 13,
+  "deadlock_events": [],
+  "hold_releases": [],
+  "max_readback_error_m": 0.0,
+  "min_measured_endpoint_m": 10.834259946700895,
+  "clearance_holds": 0,
+  "recovery_extra_legs": 0
+ },
+ "acceptance": {
+  "attitude_error_deg_max": 0.0,
+  "attitude_ok": true,
+  "corner_error_m_max": 0.4597526445495352,
+  "footprint_ok": true,
+  "capture_step_m_max": 25.006833066184146,
+  "cadence_ok": true,
+  "clearance_min_m": 25.02401837532863,
+  "clearance_ok": true,
+  "invalid_captures": 0,
+  "safety_events": 0,
+  "ok": true
+ },
+ "task_map_grid": {
+  "origin": [
+   -742.0,
+   -128.0
+  ],
+  "cell_m": 2.0,
+  "rows": 443,
+  "cols": 448
+ },
+ "perception_identity": {
+  "model": "readback-oracle-perception"
+ },
+ "span_m": 450.0,
+ "perception": "water",
+ "firewall_clean": true,
+ "planner": "frontier_only"
+}

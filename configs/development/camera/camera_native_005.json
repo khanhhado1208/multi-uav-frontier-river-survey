@@ -1,0 +1,45 @@
+{
+  "status": "MEASURED_FIXED_CAMERA_EXTRINSICS_NOT_YET_LIVE_ADMISSION",
+  "camera_id": "DownCamera",
+  "rotation_body_from_camera": [
+    [
+      1.0,
+      2.449291676458009e-16,
+      2.1374795894433386e-19
+    ],
+    [
+      2.449291676458009e-16,
+      -0.9999984768151746,
+      -0.0017453845796318035
+    ],
+    [
+      -2.1374795894433386e-19,
+      0.0017453845796318035,
+      -0.9999984768151746
+    ]
+  ],
+  "translation_body_from_camera_m": [
+    0,
+    0,
+    -0.2
+  ],
+  "angle_from_nominal_nadir_degrees": 0.10000322081216458,
+  "calibration_source": "results/analysis/CAPTURE-IDENTITY-005/immediate_trace_02/process_00/sensors/result.json",
+  "calibration_source_sha256": "08cec9a1e10c18c96715bd31e2807746365cc9dac456d3c206aae4fb7742d2fd",
+  "calibration_event": "N1 first event, commanded identity body rotation",
+  "validation_captures": 576,
+  "validation_max_rotation_element_difference": 0.0,
+  "native_cause": "Pinned TransformUtils::ToQuaternion adjusts exact -90 degree pitch to -90.1 to avoid Euler singularity",
+  "source_commit": "09755454b8d82b0231af7e59fd1ab8f980ff32c5",
+  "intrinsics": {
+    "width_px": 640,
+    "height_px": 360,
+    "fx": 180.0,
+    "fy": 180.0,
+    "cx": 319.5,
+    "cy": 179.5
+  },
+  "pixel_convention": "Integer array index denotes pixel center; native raster sample is index plus 0.5 relative to image-edge origin.",
+  "geometry_evidence": "results/analysis/CAPTURE-IDENTITY-005/blocks_geometry_04/comparison.json",
+  "scope": "Stationary native camera, original blocks robot_nonphysics_v1 configuration; development calibration only"
+}

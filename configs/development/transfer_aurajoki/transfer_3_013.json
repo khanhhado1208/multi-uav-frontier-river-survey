@@ -1,0 +1,44 @@
+{
+  "id": "HADOtransferAurajoki013",
+  "actors": [
+    {
+      "type": "robot",
+      "name": "quadrotor0",
+      "origin": {
+        "xyz": "-28.10062087699771 845.8107728553878 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor1",
+      "origin": {
+        "xyz": "-28.10062087699771 855.8107728553878 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor2",
+      "origin": {
+        "xyz": "-28.10062087699771 865.8107728553878 -25.0",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    }
+  ],
+  "clock": {
+    "type": "steppable",
+    "step-ns": 1000000,
+    "real-time-update-rate": 1000000,
+    "pause-on-start": true
+  },
+  "home-geo-point": {
+    "latitude": 60.46466665980257,
+    "longitude": 22.31041973358671,
+    "altitude": 0.0
+  },
+  "scene-type": "UnrealNative"
+}

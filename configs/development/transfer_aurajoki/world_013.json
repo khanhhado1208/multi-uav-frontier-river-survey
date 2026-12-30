@@ -1,0 +1,12 @@
+{
+  "name": "aurajoki_transfer_013",
+  "prior": "configs/development/transfer_aurajoki/corridor_prior_aurajoki_013.json",
+  "scene_config": "configs/development/transfer_aurajoki/transfer_3_013.json",
+  "unreal_scene": "/Sim/HADOtransferAurajoki013",
+  "map": "/Game/AurajokiTransfer013",
+  "out_root": "results/analysis/TRANSFER-AURAJOKI",
+  "origin_epsg3067": [
+    242251.0,
+    6712347.0
+  ]
+}

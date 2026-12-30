@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\caption{Robustness of the frozen configuration to label noise, pose error and a wrong GIS prior}
+\label{tab:t4_robustness}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Perturbation & Certified & False & Effect \\
+\midrule
+Label noise $\lambda$ = 2.5 vs 1 --- Ounasjoki & 40/40 & 0 & travel $\times$0.98 [0.95, 1.01] \\
+Label noise $\lambda$ = 2.5 vs 1 --- Aurajoki & 40/40 & 0 & travel $\times$1.00 [0.98, 1.01] \\
+Label noise $\lambda$ = 2.5 vs 1 --- Lapuanjoki & 40/40 & 0 & travel $\times$1.00 [0.98, 1.02] \\
+Pose error 0.5 m, 1$^\circ$ & 15/15 & 0 & map IoU 0.984 \\
+Pose error 1 m, 2$^\circ$ & 15/15 & 0 & map IoU 0.976 \\
+Pose error 2 m, 5$^\circ$ & 15/15 & 0 & map IoU 0.955 \\
+GIS centreline shifted ±10–30 m & 14/18 & 0 & 10/12 at $|\delta|$ $\le$ 20 m \\
+\bottomrule
+\end{tabular}}
+\par\vspace{2pt}\footnotesize Rendered-truth connected reaches (Ounasjoki, Aurajoki, Lapuanjoki). Pose error: 5 runs per reach and level; map IoU median. Wrong prior: every failure (all Lapuanjoki) had a complete certificate but refused an unchecked return leg; the survey succeeded, the safe return did not.
+\end{table}

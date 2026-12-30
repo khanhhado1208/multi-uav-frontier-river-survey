@@ -1,0 +1,110 @@
+{
+ "source": "w1-separation-001",
+ "original_summary_sha256": "59a9f4de5a607354a360e6ae20cc71c449b078472a4e709cf1bfa8aacfc88ef7",
+ "terminal_counts": {
+  "TASK_COMPLETE_UNDER_DECLARED_CONTRACT": 4,
+  "EXECUTION_FAILURE": 2
+ },
+ "rows": [
+  {
+   "world": "ounasjoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/ounasjoki_W1_001",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 32,
+   "fleet_distance_m": 2556.9,
+   "captures": 90,
+   "coverage": null,
+   "holes": 10,
+   "observed_cells": 20200,
+   "hole_share": 0.0005,
+   "wall_s": 20.9,
+   "result_sha256": "6258b60b9fb33b3c1cdddfd652619adf1c387acf560a903f8d1c9a5b0ba91f64"
+  },
+  {
+   "world": "ounasjoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/ounasjoki_W1_replay_001",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 32,
+   "fleet_distance_m": 2556.9,
+   "captures": 90,
+   "coverage": null,
+   "holes": 10,
+   "observed_cells": 20200,
+   "hole_share": 0.0005,
+   "wall_s": 21.5,
+   "result_sha256": "6258b60b9fb33b3c1cdddfd652619adf1c387acf560a903f8d1c9a5b0ba91f64",
+   "replay_equal": true
+  },
+  {
+   "world": "aurajoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/aurajoki_W1_001",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 22,
+   "fleet_distance_m": 1586.9,
+   "captures": 66,
+   "coverage": null,
+   "holes": 21,
+   "observed_cells": 16670,
+   "hole_share": 0.00126,
+   "wall_s": 14.3,
+   "result_sha256": "3c17dda899a5fad863b7392cf9d4f4cd1169153059c1dff43279cb70445c441b"
+  },
+  {
+   "world": "aurajoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/aurajoki_W1_replay_001",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 22,
+   "fleet_distance_m": 1586.9,
+   "captures": 66,
+   "coverage": null,
+   "holes": 21,
+   "observed_cells": 16670,
+   "hole_share": 0.00126,
+   "wall_s": 14.4,
+   "result_sha256": "3c17dda899a5fad863b7392cf9d4f4cd1169153059c1dff43279cb70445c441b",
+   "replay_equal": true
+  },
+  {
+   "world": "oulankajoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/oulankajoki_W1_001",
+   "status": "EXECUTION_FAILURE",
+   "steps": 34,
+   "fleet_distance_m": 2594.3,
+   "captures": 101,
+   "coverage": null,
+   "holes": 58,
+   "observed_cells": 20434,
+   "hole_share": 0.00284,
+   "wall_s": 28.9,
+   "result_sha256": "61ab58224f7184e5b0ddd24f158c4f21b932c23a4da71ab42ef38f680bef0d94"
+  },
+  {
+   "world": "oulankajoki",
+   "contract": "W1",
+   "out": "external/research-artifacts/w1-separation-001/oulankajoki_W1_replay_001",
+   "status": "EXECUTION_FAILURE",
+   "steps": 34,
+   "fleet_distance_m": 2594.3,
+   "captures": 101,
+   "coverage": null,
+   "holes": 58,
+   "observed_cells": 20434,
+   "hole_share": 0.00284,
+   "wall_s": 28.8,
+   "result_sha256": "61ab58224f7184e5b0ddd24f158c4f21b932c23a4da71ab42ef38f680bef0d94",
+   "replay_equal": true
+  }
+ ],
+ "additional_result_files": {
+  "identity_ounasjoki_019_001/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "748fa2cfdc27f02047412015a8133057b2b0220f1b21d0fc0d5f19c77065643c"
+  }
+ }
+}

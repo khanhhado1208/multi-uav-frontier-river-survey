@@ -1,0 +1,12 @@
+{
+  "name": "c9_siuruanjoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_siuruanjoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_siuruanjoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_siuruanjoki",
+  "map": "/Game/c9_siuruanjoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_siuruanjoki",
+  "origin_epsg3067": [
+    486082.0,
+    7280513.0
+  ]
+}

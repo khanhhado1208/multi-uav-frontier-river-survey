@@ -1,0 +1,50 @@
+{
+ "ounasjoki": {
+  "n": 20,
+  "certified": 20,
+  "certified_lambda1": 20,
+  "false_completions": 0,
+  "travel_ratio": {
+   "n": 20,
+   "ratio": 0.9892487119396142,
+   "lower": 0.9395694067121121,
+   "upper": 1.0415547878455313
+  },
+  "recall_median": 0.9799663952436345,
+  "recall_median_lambda1": 0.9879798371461807,
+  "min_coverage_certified": 1.0,
+  "flip_share": 0.01989256370755504
+ },
+ "aurajoki": {
+  "n": 20,
+  "certified": 18,
+  "certified_lambda1": 18,
+  "false_completions": 0,
+  "travel_ratio": {
+   "n": 20,
+   "ratio": 0.9934082246306748,
+   "lower": 0.9642088250575156,
+   "upper": 1.0234918776075324
+  },
+  "recall_median": 0.9821280820784379,
+  "recall_median_lambda1": 0.9893264934635115,
+  "min_coverage_certified": 1.0,
+  "flip_share": 0.017520517676767676
+ },
+ "lapuanjoki": {
+  "n": 20,
+  "certified": 18,
+  "certified_lambda1": 20,
+  "false_completions": 0,
+  "travel_ratio": {
+   "n": 20,
+   "ratio": 0.9903494743435409,
+   "lower": 0.961138359081833,
+   "upper": 1.0204483798456132
+  },
+  "recall_median": 0.9864845938375351,
+  "recall_median_lambda1": 0.9920868347338936,
+  "min_coverage_certified": 0.9995798319327731,
+  "flip_share": 0.015551935680536503
+ }
+}

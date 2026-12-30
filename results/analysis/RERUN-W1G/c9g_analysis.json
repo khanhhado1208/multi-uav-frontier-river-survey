@@ -1,0 +1,152 @@
+{
+ "c9_kiiminkijoki": {
+  "predicted_S3": true,
+  "components": 1,
+  "W1G": {
+   "n": 20,
+   "certified": 20,
+   "false": 0,
+   "travel": 1717.9499999999998,
+   "coverage": 1.0
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 10,
+   "false": 0,
+   "travel": 1409.8000000000002,
+   "coverage": 1.0
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 486.20000000000005,
+   "coverage": 0.977
+  }
+ },
+ "c9_lestijoki": {
+  "predicted_S3": true,
+  "components": 1,
+  "W1G": {
+   "n": 20,
+   "certified": 20,
+   "false": 0,
+   "travel": 1479.15,
+   "coverage": 1.0
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 10,
+   "false": 0,
+   "travel": 1402.55,
+   "coverage": 1.0
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 488.25,
+   "coverage": 0.999
+  }
+ },
+ "c9_loimijoki": {
+  "predicted_S3": true,
+  "components": 1,
+  "W1G": {
+   "n": 20,
+   "certified": 19,
+   "false": 0,
+   "travel": 1620.1,
+   "coverage": 1.0
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 10,
+   "false": 0,
+   "travel": 1422.3,
+   "coverage": 1.0
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 485.35,
+   "coverage": 0.973
+  }
+ },
+ "c9_muonionjoki": {
+  "predicted_S3": false,
+  "components": 2,
+  "W1G": {
+   "n": 20,
+   "certified": 20,
+   "false": 20,
+   "travel": 1687.3,
+   "coverage": 0.98
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 4,
+   "false": 4,
+   "travel": 1418.75,
+   "coverage": 0.97
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 485.5,
+   "coverage": 0.944
+  }
+ },
+ "c9_siuruanjoki": {
+  "predicted_S3": false,
+  "components": 2,
+  "W1G": {
+   "n": 20,
+   "certified": 20,
+   "false": 20,
+   "travel": 1941.5,
+   "coverage": 0.918
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 1438.3,
+   "coverage": 0.877
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 485.70000000000005,
+   "coverage": 0.735
+  }
+ },
+ "c9_vaskojoki": {
+  "predicted_S3": false,
+  "components": 1,
+  "W1G": {
+   "n": 20,
+   "certified": 20,
+   "false": 0,
+   "travel": 1869.45,
+   "coverage": 1.0
+  },
+  "W3S3G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 1420.6,
+   "coverage": 0.963
+  },
+  "W3S1G": {
+   "n": 10,
+   "certified": 0,
+   "false": 0,
+   "travel": 485.35,
+   "coverage": 0.922
+  }
+ }
+}

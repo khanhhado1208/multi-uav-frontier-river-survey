@@ -1,0 +1,46 @@
+{
+ "source": "f8-check-001",
+ "original_summary_sha256": "605eb4a240ee36953a000136e93821493e4ff1b6255024c62ac58373ef83881d",
+ "terminal_counts": {
+  "TASK_COMPLETE_UNDER_DECLARED_CONTRACT": 1
+ },
+ "rows": [
+  {
+   "world": "lapuanjoki",
+   "arm": "W1SR",
+   "stratum": "ideal",
+   "draw": 1,
+   "lateral_m": 2.823,
+   "chainage_m": 4.768,
+   "out": "external/research-artifacts/f8-check-001/lapuanjoki_W1SR_ideal_d01",
+   "wall_s": 39.9,
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 24,
+   "fleet_distance_m": 1097.0,
+   "captures": 51,
+   "complete": true,
+   "unknown_extent": false,
+   "e2_coverage": 1.0,
+   "observation_coverage": 1.0,
+   "map_iou": 0.9879467996674979,
+   "map_recall": 0.9987394957983193,
+   "map_precision": 0.9891801914273824,
+   "false_completion": false,
+   "min_segment_m": 9.999024952464142,
+   "mission_time_s": 294.0,
+   "joint_safety": {
+    "separation_m": 10.0,
+    "min_survey_segment_m": 10.004803986202678,
+    "min_recovery_segment_m": 14.240171149982018,
+    "filter_modified_steps": 16,
+    "deadlock_events": [],
+    "hold_releases": [],
+    "max_readback_error_m": 0.0,
+    "min_measured_endpoint_m": 10.004804402924712,
+    "clearance_holds": 0,
+    "recovery_extra_legs": 0
+   }
+  }
+ ],
+ "additional_result_files": {}
+}

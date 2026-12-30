@@ -1,0 +1,18 @@
+{
+ "hyperparameters": {
+  "lr": 6e-05,
+  "weight_decay": 0.01,
+  "epochs": 8,
+  "batch": 2,
+  "accum": 2,
+  "size": 512,
+  "seed": 0
+ },
+ "base_model": "nvidia/segformer-b4-finetuned-ade-512-512",
+ "checkpoint": "external/segformer_b4_water_ounasjoki",
+ "steps": 1728,
+ "train_frames": 864,
+ "seconds": 500.3,
+ "final_loss": 0.0315,
+ "peak_gpu_mib": 4421
+}

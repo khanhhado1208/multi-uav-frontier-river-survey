@@ -1,0 +1,44 @@
+{
+  "id": "HADOPilot006Smoke3",
+  "actors": [
+    {
+      "type": "robot",
+      "name": "quadrotor0",
+      "origin": {
+        "xyz": "0 0 -25",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor1",
+      "origin": {
+        "xyz": "10 0 -25",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    },
+    {
+      "type": "robot",
+      "name": "quadrotor2",
+      "origin": {
+        "xyz": "20 0 -25",
+        "rpy-deg": "0 0 0"
+      },
+      "robot-config": "robot_nonphysics_v1.json"
+    }
+  ],
+  "clock": {
+    "type": "steppable",
+    "step-ns": 1000000,
+    "real-time-update-rate": 1000000,
+    "pause-on-start": true
+  },
+  "home-geo-point": {
+    "latitude": 68.39945400985481,
+    "longitude": 23.882242557269763,
+    "altitude": 0.0
+  },
+  "scene-type": "UnrealNative"
+}

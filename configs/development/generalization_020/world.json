@@ -1,0 +1,12 @@
+{
+  "name": "lapuanjoki_generalization_020",
+  "prior": "configs/development/generalization_020/corridor_prior_lapuanjoki_020.json",
+  "scene_config": "configs/development/generalization_020/generalization_3_020.json",
+  "unreal_scene": "/Sim/HADOgeneralizationLapuanjoki020",
+  "map": "/Game/LapuanjokiGeneralization020",
+  "out_root": "results/analysis/SUCCESSOR-019",
+  "origin_epsg3067": [
+    280743.0,
+    7041101.0
+  ]
+}

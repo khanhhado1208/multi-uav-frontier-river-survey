@@ -1,0 +1,9 @@
+{
+ "c9_kietsimajoki": {
+  "round": 2,
+  "seed": 31,
+  "step": "transfer_world_inputs.build (DEM sampling)",
+  "error": "RuntimeError: masked DEM sample inside the world",
+  "note": "reach at 69.10 N on the national border; replaced by the next selected reach (round 7, Kiiminkijoki) per REACH_BENCHMARK_PROTOCOL_C9.md"
+ }
+}

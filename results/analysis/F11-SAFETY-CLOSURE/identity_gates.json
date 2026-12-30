@@ -1,0 +1,31 @@
+{
+ "W1G": {
+  "n": 60,
+  "mismatches": []
+ },
+ "W1F": {
+  "n": 60,
+  "mismatches": []
+ },
+ "W1": {
+  "n": 20,
+  "mismatches": [
+   {
+    "ref": "external/research-artifacts/w4-perturbation-001/lapuanjoki_W1_ideal_d02",
+    "cand": "external/research-artifacts/f11-gates-001/lapuanjoki_W1_ideal_d02",
+    "diffs": [
+     "mission_events.jsonl: 413 != 211 lines",
+     "mission_events.jsonl line 203 (start) differs"
+    ]
+   }
+  ]
+ },
+ "S-arms-determinism": {
+  "n": 6,
+  "mismatches": []
+ },
+ "W1H-trace-on-vs-off": {
+  "n": 10,
+  "mismatches": []
+ }
+}

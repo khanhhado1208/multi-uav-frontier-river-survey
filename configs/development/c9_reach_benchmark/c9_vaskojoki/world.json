@@ -1,0 +1,12 @@
+{
+  "name": "c9_vaskojoki",
+  "prior": "configs/development/c9_reach_benchmark/c9_vaskojoki/corridor_prior.json",
+  "scene_config": "configs/development/c9_reach_benchmark/c9_vaskojoki/scene_offline_only.json",
+  "unreal_scene": "/Sim/C9c9_vaskojoki",
+  "map": "/Game/c9_vaskojoki",
+  "out_root": "results/analysis/C9-REACH-BENCHMARK/runs/c9_vaskojoki",
+  "origin_epsg3067": [
+    448006.0,
+    7635801.0
+  ]
+}

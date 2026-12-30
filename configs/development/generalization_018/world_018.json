@@ -1,0 +1,12 @@
+{
+  "name": "oulankajoki_generalization_018",
+  "prior": "configs/development/generalization_018/corridor_prior_oulankajoki_018.json",
+  "scene_config": "configs/development/generalization_018/generalization_3_018.json",
+  "unreal_scene": "/Sim/HADOgeneralizationOulankajoki018",
+  "map": "/Game/OulankajokiGeneralization018",
+  "out_root": "results/analysis/GENERALIZATION-018",
+  "origin_epsg3067": [
+    609040.0,
+    7361171.0
+  ]
+}

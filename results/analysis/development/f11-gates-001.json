@@ -1,0 +1,868 @@
+{
+ "source": "f11-gates-001",
+ "original_summary_sha256": null,
+ "terminal_counts": {},
+ "rows": [],
+ "additional_result_files": {
+  "aurajoki_C0S1RS_ideal_d01_a/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "be58fd666e523f2b33650b16dbd4d77bd77ed300c5c2d8925217fd1606a42caf"
+  },
+  "aurajoki_C0S1RS_ideal_d01_b/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "be58fd666e523f2b33650b16dbd4d77bd77ed300c5c2d8925217fd1606a42caf"
+  },
+  "aurajoki_W1F_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "328ef75066c83ca5cb2f4bdbb4239027c60bcd2f3414fc564c12a5f970728f78"
+  },
+  "aurajoki_W1F_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "639be4804c880c723ba77e17db5b3a5ded427ba0ff4a6538310d2c2d1f0b08e9"
+  },
+  "aurajoki_W1F_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "29e178875dc15558ff497aefb87924d8dccf5e64f9d8c20c4c78a3309e1d951a"
+  },
+  "aurajoki_W1F_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "cf4d7c81a95d4f38a2d29c165ddf07f403b025cbc21778e98e511a5ed907be9d"
+  },
+  "aurajoki_W1F_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b72a2fd0ca4603af11fef8025dc3d76e8d18c439cdef35919da4fcc81951dfd4"
+  },
+  "aurajoki_W1F_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "44b2297bcd9eee13df1a42598f2524d9994d766689411233c77897ce49648d45"
+  },
+  "aurajoki_W1F_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f32c5bb5f0d5a06474074c67cd5d23850344b0275b462f806beb8171bd51ffd3"
+  },
+  "aurajoki_W1F_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b94d179ddad9dbb066cb7aef5f8dc0e0242701423e7a23b0275d0dc54e455ee2"
+  },
+  "aurajoki_W1F_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "bd2f2d7ea2631096346fd575f586ddb83e45a617c89bb90db2cd0f598391b00f"
+  },
+  "aurajoki_W1F_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "75a9a723ade0b8f748dab3626c0711fce152a48057af5f51eab533e2eeec9529"
+  },
+  "aurajoki_W1F_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2c5baa23166dc4202cc245b4a156cef8d4550e487f802e276086ddf429bd45a0"
+  },
+  "aurajoki_W1F_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "92a7ba1fbc8b0b10e94c7135c5f403ba233daf67e62b0c4f6c8e843737a722d2"
+  },
+  "aurajoki_W1F_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "063e2686520314e38529611b8abe8fd2811567a6852b96a2ca573c4bb218ec0d"
+  },
+  "aurajoki_W1F_ideal_d14/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "71c24bef86db7d90502dbe1e48b3c6df6f7d5f1f81d7b07a699a7504942866a9"
+  },
+  "aurajoki_W1F_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1d29d184d217fcd5b96281ea2df94a9075dc705a7e15779d01dea7915aee31f2"
+  },
+  "aurajoki_W1F_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "17d65405ebf91a3811b27a83f67efcb03b3392eba02c897e80ac1d39833f5d69"
+  },
+  "aurajoki_W1F_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ae074efd95461f7d1715d2834d73a61e7f46235ac949a929d616eeed1623abd7"
+  },
+  "aurajoki_W1F_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "aad5a3f54a3465f98bd04a26900a3973ebba7c41688a0936685c3f67a488b0c3"
+  },
+  "aurajoki_W1F_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "dc6900f164a9424b4f87a1b9c65ba9f7832dd169b832ec2d8b78ded846c40977"
+  },
+  "aurajoki_W1F_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b5cc1e8e490fee7e0a52a966baae6cfed2c3ab211d5d664de673368431300bf1"
+  },
+  "aurajoki_W1G_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a2d80931170eb23e08a3b7f971da76b4a37bee6cd0a905a1d9c15c51e8302022"
+  },
+  "aurajoki_W1G_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "786b790599cf9e87ea917549f35a2eb158e99e0dfb05526706f06deab45870f7"
+  },
+  "aurajoki_W1G_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "637c3f0efbd517f9c5b355dac93b4704b1409d37356e4201a3b4f1d1293424f4"
+  },
+  "aurajoki_W1G_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "e5ce610b1ee45edc824f252dee36fb28b727e4ce7875f7a7f02864c2817caac6"
+  },
+  "aurajoki_W1G_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "68b0bb2524fd964240d4aa38afc00f89c78695739fc1524c289fe562af6d0105"
+  },
+  "aurajoki_W1G_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "c5637e49caf920c8ac9edf22a88c0f0150bbb26f3da823faffb84df4f7aae496"
+  },
+  "aurajoki_W1G_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "83b4d6a9cfe22f30fdc8bdc62c059d7052915b3e7acd44a6d712b32787ceddc4"
+  },
+  "aurajoki_W1G_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "73926f9eacc7e29ac578494a629525319fa643b9eb75b1f3555d14be49deee35"
+  },
+  "aurajoki_W1G_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "eafaad4c856772255615179f87305cb5e01835d1a38756f9207ddc118317c3cb"
+  },
+  "aurajoki_W1G_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0c211ea9e47648f3007e9c1b54526d3d7a83942203b41061994d6d52a3f46a42"
+  },
+  "aurajoki_W1G_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1dab9acb960d1cd81fb4523601b38c6e3e48723f875ec0ddd824e9db30c29e95"
+  },
+  "aurajoki_W1G_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0de15603abeb0b8144f5ba6848932419d5a41a6678897335c6b0574f82d7393b"
+  },
+  "aurajoki_W1G_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "3fd7d74d45e8d92eee4ca1a129d4c03b45bdd5400bb7541eea4c6a158ac607ee"
+  },
+  "aurajoki_W1G_ideal_d14/result.json": {
+   "status": "STEP_BUDGET_REACHED_AND_RECOVERED",
+   "detail": null,
+   "sha256": "a41ec18aa26bcb35aa3f414c3f2a4f033608415b8f8e2cf84ae257fc00258b0f"
+  },
+  "aurajoki_W1G_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5524210e51ffbbb96581bc0b81e8a05ddc513913d6cad4d149042c2ad16a31d7"
+  },
+  "aurajoki_W1G_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "48201d576208eab8b7641edf4ae028b6748ecbb2acdad17d66d65e0dcd671b87"
+  },
+  "aurajoki_W1G_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "192066621af1fbad004fb521c786e6e2b6f64896a6defbce902227a59c42994e"
+  },
+  "aurajoki_W1G_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1e77e792e26b95f666101066368a4051f2b18a6dfc10b30c226c187c84ef41d3"
+  },
+  "aurajoki_W1G_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f21b14b409b73e4b6af3463846d4a3230ebe8fa88c1c48b0e24680b308be5102"
+  },
+  "aurajoki_W1G_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "9450bf4c5b177865d0d833d9d351db6f910a206fd3ea2b6fc4205dd1c4f97acd"
+  },
+  "aurajoki_W1H_trace_off_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "66c18041179e07305fb0cf476aa9832e2a1e8b5ec0c26bf7eb54f13fcdf3fa42"
+  },
+  "aurajoki_W1H_trace_off_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "61aca1a86a1690c885c9d23c03158018ed480dce93286e9aba8be99eb55cddfb"
+  },
+  "aurajoki_W1H_trace_off_d14/result.json": {
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "detail": "owed cells remain after max_viewpoint_attempts",
+   "sha256": "d5edbcebff5b90b4e9c7fdef946dd06fac6afcaae2bed82dd8c91289f8939e8a"
+  },
+  "aurajoki_W1H_trace_off_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "c58851b33374d6120f2e4e410f899f30517cc63550330e3fd7148ba1d37b145b"
+  },
+  "aurajoki_W1H_trace_off_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d67d58d2ad415cd6488dbe66bfbe41c26dcd5928c959b3abcf2c8a37089f8954"
+  },
+  "aurajoki_W1H_trace_on_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "93a8a17a60662e45ac1a04a35a385b7f36f2a493f5e7cbb4a3fa24f77e21bcc0"
+  },
+  "aurajoki_W1H_trace_on_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f22c42e3d889fe3ed1b3d70860ac23d2d50d7dbd93674f79da4a37537a1188c5"
+  },
+  "aurajoki_W1H_trace_on_d14/result.json": {
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "detail": "owed cells remain after max_viewpoint_attempts",
+   "sha256": "46841f74fb8c1d848c669770830396329982dc5b9b21f906651c7054544c122a"
+  },
+  "aurajoki_W1H_trace_on_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "74d8b391e259a8b9aefa1536d5484dca9589be36f28c1bd381329b5d8926830c"
+  },
+  "aurajoki_W1H_trace_on_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a82993b3687c0a75f81cf66666b57d67c8b0fc4633852d15c4fbb0a6c6e565a2"
+  },
+  "aurajoki_W1_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0a8009da34b16c1f36345e4e2f74245747d90183ba3bd00b122536583e3bf232"
+  },
+  "aurajoki_W1_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a8c246cbcd93ba85d45043e8b1c9cb2485f28ba1f431d6ad54f002e736b37186"
+  },
+  "aurajoki_W1_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "22db6bfc48849fe3299d5ac78bb8fc4f4bf51ebe2127852e92fc0dae45c204f7"
+  },
+  "aurajoki_W1_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "64ff5ade3c1d1b6cf5544822d3c1d0e38b9fc03a5abea7188df22f5c2051e5b3"
+  },
+  "aurajoki_W1_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "842665a8da053f840e5b6db56089015f9e09fa855cdb6f67d1b308d4fa34ae33"
+  },
+  "aurajoki_W3LS_ideal_d01_a/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a02abef2c45b36689b35a0167095e415f98d3a3cde363a5ca1bedeec1701820e"
+  },
+  "aurajoki_W3LS_ideal_d01_b/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a02abef2c45b36689b35a0167095e415f98d3a3cde363a5ca1bedeec1701820e"
+  },
+  "aurajoki_W3S1S_ideal_d01_a/result.json": {
+   "status": "SWEEP_PASS_COMPLETE_UNCERTIFIED",
+   "detail": null,
+   "sha256": "4bad16c70dbdf72088d90a4c4269602ffe8c068366975705235e320f3d409408"
+  },
+  "aurajoki_W3S1S_ideal_d01_b/result.json": {
+   "status": "SWEEP_PASS_COMPLETE_UNCERTIFIED",
+   "detail": null,
+   "sha256": "4bad16c70dbdf72088d90a4c4269602ffe8c068366975705235e320f3d409408"
+  },
+  "lapuanjoki_W1F_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d72821f5b7dc1d83d0fdc3ca059dff69da85fa44f4ec454f8e4bb4a7fe36cada"
+  },
+  "lapuanjoki_W1F_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "bcc23f3eac2b1a76b2fc9266f22c8266de769effa3df19232cba1b4fdd37d94c"
+  },
+  "lapuanjoki_W1F_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2b26ca6494fb3618fcb9873b1ae2658f7b4374db5024e47ee25f5a583edfd245"
+  },
+  "lapuanjoki_W1F_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "6a55a6e7c9a35b2a797cf33b5a6b28e83dcbf906454df9d73490f69d90f6df68"
+  },
+  "lapuanjoki_W1F_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f16ed031061edc1cca85b5e2aab1408b3f3dc51c215a4acdd2a514aaa6cb4583"
+  },
+  "lapuanjoki_W1F_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1ceb2e12ec7033279a8e774bfe8771c849813e68d28f98121cf2142ac5e9e0be"
+  },
+  "lapuanjoki_W1F_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "9382351f595df307f239a4dd1799259600ac336325a4a2c39662a208819e33d6"
+  },
+  "lapuanjoki_W1F_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "baad7bbad22d1751a6cffba645322849c996cd38bee8e832ec9128bc99b12945"
+  },
+  "lapuanjoki_W1F_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5cedd2c971791874e837508575b11057d34850863f7c7f103044436375a027b8"
+  },
+  "lapuanjoki_W1F_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "3690a0681d8a2c2b44535ba9cf25a8cf5a34c1a27216774f6bfb90f365b568f5"
+  },
+  "lapuanjoki_W1F_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a4cabc6901fc5399fb062e30c3ed68fe59c1166256c8dd913700db0403966776"
+  },
+  "lapuanjoki_W1F_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f72e8982fc50b507353b2aaefeefbf715a4cb02803d6994bfeb613323fb14775"
+  },
+  "lapuanjoki_W1F_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "eeb655b8486002d25cd16a9906c4688408df5af7d27fc744143c824cebb553b6"
+  },
+  "lapuanjoki_W1F_ideal_d14/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a1f04bfa43390fea5e22b90422a8527691b62fba6cca63640a416f0e9fbeb529"
+  },
+  "lapuanjoki_W1F_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ae949941bc4170e3043d87201d92a10ace7bda4134b9adeafb61d19d69e270c5"
+  },
+  "lapuanjoki_W1F_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "234502f153487e14a4d1190fb3a74ec292a23a04c99c660118d85efe7499d4db"
+  },
+  "lapuanjoki_W1F_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d3cbeaa9167ccbd65ad834241fae69a86379d695c855c543d07ee910e3000d64"
+  },
+  "lapuanjoki_W1F_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4c40f657784fe9861c4bd5f9a3cda6e4c022d148bedb0a9ed6d44c67f1cd5ab1"
+  },
+  "lapuanjoki_W1F_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "9f60b00fefeefccb45c8934f0db68ec6c6d1dde92b96f66d0a69dce7f10523ed"
+  },
+  "lapuanjoki_W1F_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "12d6dd0674a7bea04368ea1756dda9c5d0749dc77a47e5e5736cc73aa38adc46"
+  },
+  "lapuanjoki_W1G_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "77e060c686ba0ce14c908521476c5accce3a0f9e4716c5dd809bab85827d9ff8"
+  },
+  "lapuanjoki_W1G_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "aa009e816ac9b3c650971752d5a864e0bef6332df4e16b0bc3f9d5d355339d99"
+  },
+  "lapuanjoki_W1G_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2d517760943d521f2a728b308ffe66fb75bf5db79d37676223e64fa1937efd2e"
+  },
+  "lapuanjoki_W1G_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "62d91855de38d576143951342974302bcb15975db481c63aceefd938f7eafcea"
+  },
+  "lapuanjoki_W1G_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4857e7c2bb8e0498cfe2e16b2b84f68c8bb41ca70429e69812f0ad87a9612292"
+  },
+  "lapuanjoki_W1G_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b73a9cf257af74198d7c458cb450f08f64fd65537d987b2f5833b72c35546868"
+  },
+  "lapuanjoki_W1G_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ed9470e4015368935b72239eb4117191d878d7367f3034b0c9bc4a73ad7ea968"
+  },
+  "lapuanjoki_W1G_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "93410c1193e7c2593f9eacd726bea4e5de05d85fcca4cf88764b5eb26da5e5b6"
+  },
+  "lapuanjoki_W1G_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "921de79ba755f28a7ff73dd2c98a1e11c6f87decfc682cc63bddaa2b9e736ff6"
+  },
+  "lapuanjoki_W1G_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1fc0c3fdfe31bd9aa6e8428a4b9fba4b8e7c0a21b36fe8e338ab98697b1846fb"
+  },
+  "lapuanjoki_W1G_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4fdebe7c7f5696a6489991c14ed3f2874b9e5e8815156b18318265c9baaa259c"
+  },
+  "lapuanjoki_W1G_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a0360849add3a7b75f3853e0a4c49146b9ef0e096ef6eb72cb933f0821df9658"
+  },
+  "lapuanjoki_W1G_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d39cbc90ac9351e8ed8ccbd2baba2891c29485aba4ac2080a09f3a0b0715b3e8"
+  },
+  "lapuanjoki_W1G_ideal_d14/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "23b3816acb875244246c6630a07e09afc6b6c3fc76097379e4498824f84e71ff"
+  },
+  "lapuanjoki_W1G_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "6daecb7c8215ecc9fca7b964999fe83e5fd826725c22914df3e303a8517c2aac"
+  },
+  "lapuanjoki_W1G_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "e838f6cc8ca2a3a48fcc0b4db800204c61809060cf77e126969541ccee8fcc73"
+  },
+  "lapuanjoki_W1G_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "661716916ea5752aac73134616ed5c4c80b802ed7e471f62c7d1470cf3bd30cc"
+  },
+  "lapuanjoki_W1G_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5f3994f8cc332db9e4cf25ba6b47ff8b9b14805e9f3d9ba489a72b583c588d66"
+  },
+  "lapuanjoki_W1G_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ea9213d77f455e68e99b2e0b4591cdf4bd1d7f7485df7f517f83fb3e5691dd0c"
+  },
+  "lapuanjoki_W1G_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "29d64e0df3be73d7f432f0b4165e6891b59b6c169557266784b46ea37bced607"
+  },
+  "lapuanjoki_W1_ideal_d01/result.json": {
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "detail": null,
+   "sha256": "3883648813ff323e263f09d80817d6c90d8f2b356fb7f29fbafbae4985afaa56"
+  },
+  "lapuanjoki_W1_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "41761324e843ba58c7af539b9f8361e824417373e7649ed2a88bfc56b0579e88"
+  },
+  "lapuanjoki_W1_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "6269cb949921541074e4f42b7c4ed0d2f086becaaac01d4ce7ffd39da33efebe"
+  },
+  "lapuanjoki_W1_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "941c5a223bc45e75919ad9818d781d43ae6038bee759358314bc79adcb681135"
+  },
+  "lapuanjoki_W1_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "3162cabf52e57c4f049e6e2696a6a16fc92fae27ec824270e35d6fb0d91eaf06"
+  },
+  "oulankajoki_W1_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "03909dee308c17333439aea7fc8233729558c02013f4d6806c6d413e7e423e0b"
+  },
+  "oulankajoki_W1_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2d1c72e5b4b65d62e6146a3e1e1086be43cd06f78c7b311a0acc975e7a2d41c4"
+  },
+  "oulankajoki_W1_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f93ae8dfb8d0eef90b2b88c555943c0e17e9832fb86be75db267ebc1354ddde4"
+  },
+  "oulankajoki_W1_ideal_d04/result.json": {
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "detail": null,
+   "sha256": "79f9034a7cbdf3bf03c5f89a98835e71428e657b2aef8e0c545c519231ed35ae"
+  },
+  "oulankajoki_W1_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5efee2fd40b57739c478004701beb1c7c3963872b88918c4932eb768d4a733a0"
+  },
+  "ounasjoki_C0S1RS_ideal_d01_a/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d10c37793c21a09f4f54ca43133da647263c1e2aabb51bfc7514019a6eb32476"
+  },
+  "ounasjoki_C0S1RS_ideal_d01_b/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d10c37793c21a09f4f54ca43133da647263c1e2aabb51bfc7514019a6eb32476"
+  },
+  "ounasjoki_W1F_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f3e829073a09e6a14b25d1a485bc3d47654a1aa6d43b5adbae5e43f411d60772"
+  },
+  "ounasjoki_W1F_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "c2ab3ca08c1f981dff88e49b0e0142efa5134e658519d9a7881fa025b445bae6"
+  },
+  "ounasjoki_W1F_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4396489f691fb3c0c3ef9c11860a3e9115e21aed2bac7977622f115074b4f390"
+  },
+  "ounasjoki_W1F_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "02b5cb61e371f1d298b6128d44a08f2abba6acbf168ee501886805213d728a17"
+  },
+  "ounasjoki_W1F_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "419d221ebfa01cb61713f25d940c1ac60d42481a1fa78ca1babbc80424094551"
+  },
+  "ounasjoki_W1F_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "8c001062edbc819abb423f7ecab7f7d18a2005ccda52776fdbebc40ad63a7382"
+  },
+  "ounasjoki_W1F_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1df8fafc931793920d4ac834ce1b229bce4cec23d2554f21c936f78db596e9dd"
+  },
+  "ounasjoki_W1F_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "be9786b9fa03c4361eaa97fbbbc4f83a47d2b51903c724f9f3e21a12979df99c"
+  },
+  "ounasjoki_W1F_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "283d440d401502d14a84b24a32612f6915dcc09b28b94c9ffda736f265a4f690"
+  },
+  "ounasjoki_W1F_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "1eef2559f561d66e9537bacc8bd1e73d5c970b5ac1f62e21b02d87de56d51c07"
+  },
+  "ounasjoki_W1F_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ff87d3c4d57648c47b337941174312bd91bbfe0abdee43d8b26b1bc083126ed2"
+  },
+  "ounasjoki_W1F_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "dd3054d275a5bf8215d15748d6b6bfe72c247e05a6736a4d38cbda5edcd09a05"
+  },
+  "ounasjoki_W1F_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5b399189f6f85daa0db3c8e6cc3b6a988ad9a6ba4a2cf38ca113ae960e821297"
+  },
+  "ounasjoki_W1F_ideal_d14/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "8a3c14a6d8619dcf5db81d4ac510ce60fc99264f188d5217b191765b7e3b0e69"
+  },
+  "ounasjoki_W1F_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "22f2a27b298bfb19c681bfe87870a2d1cf6ba3b3da01e589ca919996b0105940"
+  },
+  "ounasjoki_W1F_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "6fae895e95dfc5fee64fd43dd8d409ca5c20b84580e311fc9bb978b4b89406fc"
+  },
+  "ounasjoki_W1F_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a003e7a0378ae0e96f8921e73758fd7d6be793e67fcc14527091db75c0b77922"
+  },
+  "ounasjoki_W1F_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2a69632f58636c9d373cf4f8e041de5da334ee860852669e36058c63bb66a68a"
+  },
+  "ounasjoki_W1F_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "2c62dcde0b26aa209f4809ef6c95a8eb1e7861c1fff552c71f257ffd06c9fd80"
+  },
+  "ounasjoki_W1F_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ee28f23eaf46f746bc43c336eea56ba4475293b146e024ab7f395b6f1cfaaf88"
+  },
+  "ounasjoki_W1G_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "3d0083e3e54d478fda3d071eb5839906b0033fcec443a05ea225a83efe6bedbd"
+  },
+  "ounasjoki_W1G_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "db85342742e8f453d1665c03aaf38136575b9844d7ebd9295c54a331a2a9366a"
+  },
+  "ounasjoki_W1G_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "adede99b819c25a60b402919b589d4f78e9bfb0ef7d59b1844b1523104f0a6fc"
+  },
+  "ounasjoki_W1G_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "fb6d5ed42118a9137a1a8d2669dd94ff93022ed1cfe31320b2867a82c27bf960"
+  },
+  "ounasjoki_W1G_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "693d7308b495b6d7774d304c9a67151ad53fd20f8940bc2daadcc13caf94a381"
+  },
+  "ounasjoki_W1G_ideal_d06/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "5da7f78fb0cccff4c185ea0b261cec6a02f761bf94d39971a6ab747f7f45f33d"
+  },
+  "ounasjoki_W1G_ideal_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "420f2d3e6dc22c768551255f65eada85924fa6e7ba19b126669df8aa1fbfa73a"
+  },
+  "ounasjoki_W1G_ideal_d08/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b1e3f0b13cabdcaeae14b75926502d7f90c73b9e2327b2565bfda8b0ba66de5e"
+  },
+  "ounasjoki_W1G_ideal_d09/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "7e55e8377e267964fa68e2edde6290428cca4257c317551a350f842f853d442d"
+  },
+  "ounasjoki_W1G_ideal_d10/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0424809c9e4ffbcca67fe4128d3d81f1de186be302ebdaefffdf42de432e8d53"
+  },
+  "ounasjoki_W1G_ideal_d11/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "143f506509fd5ef4f1f1ace63790d1eefc1eb5e9f9c9a1474686ec6a004437bc"
+  },
+  "ounasjoki_W1G_ideal_d12/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "55013fa061bf3e2dce85b1d79364989df2ab6c645f215eccc10448a51ac7b3ee"
+  },
+  "ounasjoki_W1G_ideal_d13/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "12eadd9996377b31c116164de61f340b8e899cc711eebb97a78c3996a29bf375"
+  },
+  "ounasjoki_W1G_ideal_d14/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b937f2275842ecf3f2d93e6a1afefc04c9d8c4bfd6def861c0dc78466a80c4e9"
+  },
+  "ounasjoki_W1G_ideal_d15/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4a4848036baaf910112c61f39f4f9dcbe5fd0a258a86b0d73077fa813e2ecb1e"
+  },
+  "ounasjoki_W1G_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "f6e6c01fd7d91f3bf267d34312c549fc7ce5bf60a736e7fbe98352a27e4db784"
+  },
+  "ounasjoki_W1G_ideal_d17/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "e68d93e2f27d12e1d4b5aa04753938becce80190d45d6e5751ff2708b6396e29"
+  },
+  "ounasjoki_W1G_ideal_d18/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a35db1b2b8f5d1fc209b0285945467049be612c0b7231b8a5565fa947eb9b963"
+  },
+  "ounasjoki_W1G_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ffc699d97892b891b64079515d0a6155a9571be7562a11c9c5e0b9ffe4e49887"
+  },
+  "ounasjoki_W1G_ideal_d20/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "fccfb3ec973367558013e1648161847b561636fb098c99cfb8f2f1a2c3a0e49d"
+  },
+  "ounasjoki_W1H_trace_off_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "3006a3a18a7a1edb2fca6a53c1b944755abb62d330a8e56a7963cfd01a326ff4"
+  },
+  "ounasjoki_W1H_trace_off_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "d7c674abaaaeddcc211a5d591f674bc41dd513910f07ac6abad5fb12fa30b5f9"
+  },
+  "ounasjoki_W1H_trace_off_d14/result.json": {
+   "status": "EXECUTION_FAILURE",
+   "detail": "recovery not confirmed",
+   "sha256": "b4678449c85623ba7affc26cb5a9888d3c81d778ceb3f8f7f0530432b3500c9c"
+  },
+  "ounasjoki_W1H_trace_off_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "31cf803c830a48ae6fdcee87881be4eab0db10475474e84a9c0d154b5dae25ae"
+  },
+  "ounasjoki_W1H_trace_off_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "a4e6e0679127725a9a248712dfbc9ececbbdb49cb0cbf2f4a74ba351488e7ce7"
+  },
+  "ounasjoki_W1H_trace_on_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "098f03d68dc1a98addf85eeabbf7b119e15a6c8b26cd48a73edb0002256731d0"
+  },
+  "ounasjoki_W1H_trace_on_d07/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4f12cd773fe2b62a386ca9c83795e8a817639e368a304e1888bc27ba6bb2088d"
+  },
+  "ounasjoki_W1H_trace_on_d14/result.json": {
+   "status": "EXECUTION_FAILURE",
+   "detail": "recovery not confirmed",
+   "sha256": "93354a7cc2b9ef58e40199bf60e13073d6488b107c432b16c5d17342feb92e53"
+  },
+  "ounasjoki_W1H_trace_on_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "b2733572c24ff6013e2bfb329255bf934ecd6e97ad7bbbb2597cafa2545e1476"
+  },
+  "ounasjoki_W1H_trace_on_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4859dc8999974e4f01c89774fa249ec9347757d486a2c2916cc49ed8204da791"
+  },
+  "ounasjoki_W1_ideal_d01/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0494a944c3cb7ce5f978e1196c056e9421f860968027df538d5bd96812644a0e"
+  },
+  "ounasjoki_W1_ideal_d02/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "4dd4e6c233b3ce6584a04d329a1f9b5d100587e6429b990eeab01fae6ada1399"
+  },
+  "ounasjoki_W1_ideal_d03/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "9a3a2984a60bcdc8f3ca2c57fc18f7f4f570aa07b8dfde0ec3577f79eb4dcff5"
+  },
+  "ounasjoki_W1_ideal_d04/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "9321f6ff719a0ac21d4f364fc6ee92c01863333bf121d004b72d611c3203aeb4"
+  },
+  "ounasjoki_W1_ideal_d05/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "0bd9ce4c4c15a257dec7b56bb349fc17b1cf907c14c0527a70197a008106cf4d"
+  },
+  "ounasjoki_W3LS_ideal_d01_a/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "eb3e629a479e0564597b2fbe6fdd9d49d6b50d620b66ca3aa1f823873439d602"
+  },
+  "ounasjoki_W3LS_ideal_d01_b/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "eb3e629a479e0564597b2fbe6fdd9d49d6b50d620b66ca3aa1f823873439d602"
+  },
+  "ounasjoki_W3S1S_ideal_d01_a/result.json": {
+   "status": "SWEEP_PASS_COMPLETE_UNCERTIFIED",
+   "detail": null,
+   "sha256": "d01a27edce6c344aae0f217ec23f2b3c7a87c3265254aef97986a56556b469eb"
+  },
+  "ounasjoki_W3S1S_ideal_d01_b/result.json": {
+   "status": "SWEEP_PASS_COMPLETE_UNCERTIFIED",
+   "detail": null,
+   "sha256": "d01a27edce6c344aae0f217ec23f2b3c7a87c3265254aef97986a56556b469eb"
+  }
+ }
+}

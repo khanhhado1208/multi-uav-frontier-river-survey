@@ -1,0 +1,45 @@
+{
+ "source": "c4-identity-001",
+ "original_summary_sha256": "95a5ac4bb4f748844bfa7d1b3e74116c6bdf869746a1b26faf9153d1773d8220",
+ "terminal_counts": {
+  "TASK_COMPLETE_UNDER_DECLARED_CONTRACT": 1
+ },
+ "rows": [
+  {
+   "world": "ounasjoki",
+   "arm": "W1",
+   "stratum": "ideal",
+   "draw": 1,
+   "lateral_m": 2.823,
+   "chainage_m": 4.768,
+   "out": "external/research-artifacts/c4-identity-001/ounasjoki_W1_ideal_d01",
+   "wall_s": 16.3,
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "steps": 27,
+   "fleet_distance_m": 2106.9,
+   "captures": 81,
+   "complete": true,
+   "unknown_extent": false,
+   "e2_coverage": 1.0,
+   "observation_coverage": 1.0,
+   "map_iou": 0.9868421052631579,
+   "map_recall": 0.9984490112446684,
+   "map_precision": 0.9883572159672467,
+   "false_completion": false,
+   "min_segment_m": 11.041128544277088,
+   "mission_time_s": 408.7,
+   "joint_safety": {
+    "separation_m": 10.0,
+    "min_survey_segment_m": 11.03953189511179,
+    "min_recovery_segment_m": 14.182592151069853,
+    "filter_modified_steps": 14,
+    "deadlock_events": [],
+    "hold_releases": [],
+    "max_readback_error_m": 0.0,
+    "min_measured_endpoint_m": 11.157127419301569,
+    "recovery_extra_legs": 0
+   }
+  }
+ ],
+ "additional_result_files": {}
+}

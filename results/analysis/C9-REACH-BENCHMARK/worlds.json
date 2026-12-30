@@ -1,0 +1,56 @@
+{
+ "c9_kiiminkijoki": {
+  "basin": 60,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_kiiminkijoki/world.json",
+  "key": "c9_kiiminkijoki",
+  "lat": 65.07465515237445,
+  "name": "Kiiminkijoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_kiiminkijoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ },
+ "c9_lestijoki": {
+  "basin": 51,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_lestijoki/world.json",
+  "key": "c9_lestijoki",
+  "lat": 63.94836806296079,
+  "name": "Lestijoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_lestijoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ },
+ "c9_loimijoki": {
+  "basin": 35,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_loimijoki/world.json",
+  "key": "c9_loimijoki",
+  "lat": 61.141986592052966,
+  "name": "Loimijoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_loimijoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ },
+ "c9_muonionjoki": {
+  "basin": 67,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_muonionjoki/world.json",
+  "key": "c9_muonionjoki",
+  "lat": 66.0074233776114,
+  "name": "Muonionjoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_muonionjoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ },
+ "c9_siuruanjoki": {
+  "basin": 61,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_siuruanjoki/world.json",
+  "key": "c9_siuruanjoki",
+  "lat": 65.64446629646945,
+  "name": "Siuruanjoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_siuruanjoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ },
+ "c9_vaskojoki": {
+  "basin": 71,
+  "descriptor": "configs/development/c9_reach_benchmark/c9_vaskojoki/world.json",
+  "key": "c9_vaskojoki",
+  "lat": 68.82888459603556,
+  "name": "Vaskojoki",
+  "p_task": "results/analysis/C9-REACH-BENCHMARK/worlds/c9_vaskojoki/inputs_01/water_3067.geojson",
+  "truth": "GIS JokiAlue10 water (not rendered)"
+ }
+}

@@ -1,0 +1,468 @@
+{
+  "status": "CORRIDOR_ADMITTED_BY_FROZEN_V2_PHYSICAL_GIS_RESOURCE_CRITERIA",
+  "created_utc": "2026-09-13T03:08:38.287174+00:00",
+  "contract": {
+    "path": "configs/development/camera/corridor_screen_v2.json",
+    "sha256": "6929dd5d9e1da29ee7c532968c6410c214ccfb6e5242683c355e62251b2a07f2",
+    "bytes": 10080
+  },
+  "SCREEN_V1_RESULT": "FAIL_REQUIRED_OCCLUSION",
+  "candidate": "run000_s002000_l2000",
+  "core_length_m": 2000,
+  "physical_padding_river_length_m": 2785.7838332617202,
+  "source_geometry": {
+    "type": "Feature",
+    "properties": {
+      "id": "run000_s002000_l2000",
+      "length_m": 1999.9999999998101,
+      "bends_45deg_over_200m": 4,
+      "endpoint_a_lon_lat": [
+        23.86512519717883,
+        68.40245664052533
+      ],
+      "endpoint_b_lon_lat": [
+        23.885501617334768,
+        68.3971624055777
+      ],
+      "anchor_lon_lat": [
+        23.88387747953289,
+        68.4041936020548
+      ],
+      "bbox_epsg3067": [
+        371273.5589240222,
+        7590378.999436966,
+        372148.4093000004,
+        7591288.944899999
+      ],
+      "direction": "SOURCE_GEOMETRY_ORDER_NOT_ADMITTED_UPSTREAM_DOWNSTREAM",
+      "river_width_sample_count": 20,
+      "river_width_requested_count": 20,
+      "river_width_p10_p50_p90_m": [
+        23.61437529668909,
+        40.130433835661265,
+        106.87002152439273
+      ],
+      "canopy_statistics": null,
+      "elevation_range_m": null,
+      "urban_fraction": null,
+      "occluded_continuations": null,
+      "all_selection_criteria_pass": false
+    },
+    "geometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          371273.5589240222,
+          7591011.091101551
+        ],
+        [
+          371292.1158999996,
+          7591008.785799999
+        ],
+        [
+          371309.41700000037,
+          7591014.400400002
+        ],
+        [
+          371321.4051999999,
+          7591016.625399999
+        ],
+        [
+          371335.97250000015,
+          7591021.815200001
+        ],
+        [
+          371351.71719999984,
+          7591028.204500001
+        ],
+        [
+          371357.72979999986,
+          7591031.794
+        ],
+        [
+          371364.07830000017,
+          7591033.791099999
+        ],
+        [
+          371377.04310000036,
+          7591036.719799999
+        ],
+        [
+          371391.38150000013,
+          7591065.542199999
+        ],
+        [
+          371394.44130000006,
+          7591075.491300002
+        ],
+        [
+          371393.88960000034,
+          7591083.77
+        ],
+        [
+          371389.3674999997,
+          7591104.009
+        ],
+        [
+          371388.8426999999,
+          7591111.642999999
+        ],
+        [
+          371391.93450000044,
+          7591121.845899999
+        ],
+        [
+          371393.26099999994,
+          7591132.1688
+        ],
+        [
+          371396.2298999997,
+          7591145.272599999
+        ],
+        [
+          371399.0048000002,
+          7591155.048700001
+        ],
+        [
+          371432.7576000001,
+          7591216.1510999985
+        ],
+        [
+          371468.31060000043,
+          7591255.172200002
+        ],
+        [
+          371510.4338999996,
+          7591281.4333
+        ],
+        [
+          371521.4464999996,
+          7591284.473000001
+        ],
+        [
+          371539.5992999999,
+          7591287.835499998
+        ],
+        [
+          371550.27699999977,
+          7591288.944899999
+        ],
+        [
+          371614.0245000003,
+          7591262.891600002
+        ],
+        [
+          371626.9442999996,
+          7591265.0955
+        ],
+        [
+          371636.35259999987,
+          7591265.670200001
+        ],
+        [
+          371644.3733999999,
+          7591264.2267
+        ],
+        [
+          371703.51669999957,
+          7591248.047400001
+        ],
+        [
+          371726.1637000004,
+          7591236.9826
+        ],
+        [
+          371780.86479999963,
+          7591230.283599999
+        ],
+        [
+          371853.3139000004,
+          7591232.050099999
+        ],
+        [
+          371954.03479999956,
+          7591242.650800001
+        ],
+        [
+          372005.61620000005,
+          7591234.0537
+        ],
+        [
+          372017.6484000003,
+          7591232.048300002
+        ],
+        [
+          372067.1253000004,
+          7591138.3939
+        ],
+        [
+          372139.57409999985,
+          7591051.808400001
+        ],
+        [
+          372148.4093000004,
+          7590989.9608
+        ],
+        [
+          372147.7834000001,
+          7590954.295000002
+        ],
+        [
+          372143.9809999997,
+          7590954.295000002
+        ],
+        [
+          372141.2910000002,
+          7590939.717799999
+        ],
+        [
+          372137.75930000003,
+          7590928.076499999
+        ],
+        [
+          372133.66889999993,
+          7590916.922899999
+        ],
+        [
+          372125.4592000004,
+          7590904.6548999995
+        ],
+        [
+          372122.2834000001,
+          7590893.3884
+        ],
+        [
+          372123.8866999997,
+          7590883.000500001
+        ],
+        [
+          372123.4159000004,
+          7590876.4461
+        ],
+        [
+          372121.7474999996,
+          7590864.435899999
+        ],
+        [
+          372121.26570000034,
+          7590857.1888
+        ],
+        [
+          372121.89639999997,
+          7590845.2535
+        ],
+        [
+          372120.51180000044,
+          7590819.648600001
+        ],
+        [
+          372119.8729999997,
+          7590798.691
+        ],
+        [
+          372125.91860000044,
+          7590797.865200002
+        ],
+        [
+          372121.3244000003,
+          7590788.403999999
+        ],
+        [
+          372119.68400000036,
+          7590783.364
+        ],
+        [
+          372120.2117999997,
+          7590776.5997
+        ],
+        [
+          372120.5946000004,
+          7590768.882800002
+        ],
+        [
+          372117.74069999997,
+          7590762.1105
+        ],
+        [
+          372110.8404000001,
+          7590754.0967000015
+        ],
+        [
+          372102.6635999996,
+          7590740.973000001
+        ],
+        [
+          372069.1886999998,
+          7590672.3336
+        ],
+        [
+          372053.6288999999,
+          7590660.041700002
+        ],
+        [
+          372043.9417000003,
+          7590656.3182
+        ],
+        [
+          372034.9452999998,
+          7590654.312100001
+        ],
+        [
+          372029.1975999996,
+          7590653.4695000015
+        ],
+        [
+          372023.9707000004,
+          7590654.4802
+        ],
+        [
+          371966.0678000003,
+          7590653.1873
+        ],
+        [
+          371953.93450000044,
+          7590627.578600001
+        ],
+        [
+          371952.37710000016,
+          7590622.211800002
+        ],
+        [
+          371948.5806,
+          7590616.8649
+        ],
+        [
+          371945.4308000002,
+          7590611.519099999
+        ],
+        [
+          371943.62650000025,
+          7590601.4771
+        ],
+        [
+          371942.9537000004,
+          7590588.363299999
+        ],
+        [
+          371943.67650000006,
+          7590586.800900001
+        ],
+        [
+          371942.36400000006,
+          7590580.745299999
+        ],
+        [
+          371959.0471999999,
+          7590555.945999999
+        ],
+        [
+          371965.6425000001,
+          7590538.6657
+        ],
+        [
+          371972.3937999997,
+          7590520.977699999
+        ],
+        [
+          371970.22559999954,
+          7590512.135200001
+        ],
+        [
+          371978.00540000014,
+          7590489.450100001
+        ],
+        [
+          371980.1835000003,
+          7590470.047800001
+        ],
+        [
+          371980.0645000003,
+          7590461.2782000005
+        ],
+        [
+          371984.1377999997,
+          7590451.721000001
+        ],
+        [
+          371984.78450000007,
+          7590445.571400002
+        ],
+        [
+          372052.96219999995,
+          7590401.960999999
+        ],
+        [
+          372079.83565225924,
+          7590378.999436966
+        ]
+      ]
+    }
+  },
+  "origin_epsg3067": [
+    371711.0,
+    7590834.0
+  ],
+  "origin_height_N2000_m": 284.4429931640625,
+  "world_bounds_epsg3067": [
+    370955.0,
+    7590078.0,
+    372467.0,
+    7591590.0
+  ],
+  "world_square_extent_m": 1512,
+  "selection_rule": "First candidate in prospectively fixed original GIS rank passing v2; no controller outcome used",
+  "known_history": "Pilot006 engineering/model results and source GIS summaries predated v2, explicitly disclosed in contract",
+  "physical_evidence": [
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/physical_screen_02.json",
+      "bytes": 2058,
+      "sha256": "2671d097d8e93d178281c203714528a9130f56e83e87a87e5ad71144286e39ff"
+    },
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/candidate_inputs_01/inputs.json",
+      "bytes": 120690,
+      "sha256": "574ec4d2ce6661448079fd0e207277bb283cb3178eb06f1cd2235d7071c90fa9"
+    },
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/candidate_native_audit_02/audit.json",
+      "bytes": 20822,
+      "sha256": "24fd288728c449eadb00d52d29b6fa8558c4fa077244218430ee6a57bfb1d1ac"
+    }
+  ],
+  "resource_evidence": [
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/resource_capture_02/result.json",
+      "bytes": 34172,
+      "sha256": "318439c158ea519cfe2ea75f0c1c492f325937548bca90ae83bf40e8cd684f21"
+    },
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/candidate_resource_capture_01/result.json",
+      "bytes": 70335,
+      "sha256": "73268e0a018a9f10f1621da65e5414ccc0982c6f189d7fd558584a1af9c97d98"
+    },
+    {
+      "path": "results/analysis/CORRIDOR-SCREEN-007/candidate_capture_repeatability_01.json",
+      "bytes": 17976,
+      "sha256": "f26ecb62eac05c7c0f88df9f81ed91821882ad8e2b35b1c4a6d6b37e0706128b"
+    }
+  ],
+  "new_project_and_package_disk_bytes": 14675624423,
+  "pilot_original_pins_verified": 107,
+  "selected_map": "/Game/OunasjokiCandidate007",
+  "selected_project": ".cache/survey/corridor-candidate-007/HadoRiverPilot006",
+  "selected_package": ".cache/survey/corridor-candidate-007/packaged-candidate-007/Linux",
+  "physical_occlusion": "Independent covariate; not an admission requirement. Selected-world paired-mask survey pending; original negative result retained.",
+  "secondary_strategy": {
+    "path": "results/analysis/CORRIDOR-SCREEN-007/two_river_pi_decision_01.json",
+    "bytes": 1391,
+    "sha256": "b42b947ec6e68384c992e4b42641f2a8f8c82eb2cc3b4ab001ff892a72fd849a"
+  },
+  "secondary_world_built": false,
+  "new_semantic_inferences": 0,
+  "new_baseline_outcomes": 0,
+  "next_gate": "Requalify selected-world optical geometry/projection, construct separate P_RENDER/P_TASK evaluators, measure occlusion covariate, then freeze mission/baselines. No conference or planning-success claim.",
+  "BACKEND": "SELECTED_2KM_CAPTURE_RESOURCE_PASS_FULL_PIXEL_GEOMETRY_PENDING",
+  "MISSION": "UNVALIDATED",
+  "NOVELTY": "UNVERIFIED",
+  "PAPER": "MORE_EVIDENCE"
+}

@@ -1,0 +1,38 @@
+{
+ "source": "f11-smoke-001",
+ "original_summary_sha256": null,
+ "terminal_counts": {},
+ "rows": [],
+ "additional_result_files": {
+  "aurajoki_W1G_ideal_d14/result.json": {
+   "status": "STEP_BUDGET_REACHED_AND_RECOVERED",
+   "detail": null,
+   "sha256": "a41ec18aa26bcb35aa3f414c3f2a4f033608415b8f8e2cf84ae257fc00258b0f"
+  },
+  "aurajoki_W1H_ideal_d14/result.json": {
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "detail": "owed cells remain after max_viewpoint_attempts",
+   "sha256": "46841f74fb8c1d848c669770830396329982dc5b9b21f906651c7054544c122a"
+  },
+  "lapuanjoki_W1G_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "e838f6cc8ca2a3a48fcc0b4db800204c61809060cf77e126969541ccee8fcc73"
+  },
+  "lapuanjoki_W1G_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "ea9213d77f455e68e99b2e0b4591cdf4bd1d7f7485df7f517f83fb3e5691dd0c"
+  },
+  "lapuanjoki_W1H_ideal_d16/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "79a664fe17f8ec311367fd71a8930b4d36710637a8248091f4ea613c78c6ed81"
+  },
+  "lapuanjoki_W1H_ideal_d19/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "sha256": "629b5b265cf48f881269a81aa41efe68414f0226f8785cd5bc04db4cab8f0515"
+  }
+ }
+}

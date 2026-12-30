@@ -1,0 +1,257 @@
+{
+ "runs": 10,
+ "min_clearance_m": 3.01,
+ "below_min": 0,
+ "below_margin": 0,
+ "unknown_samples": 0,
+ "rows": [
+  {
+   "run": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d21_l02/lapuanjoki/frontier_only_20261015T213345_29019_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3032,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.01,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 25.21,
+    "quadrotor1": 24.977,
+    "quadrotor2": 2.085
+   },
+   "placement_below_margin": [
+    "quadrotor2"
+   ],
+   "guard_flight_min_m": 2.085,
+   "guard_flight_below_margin": true,
+   "guard_flight_below_min": false,
+   "world": "lapuanjoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 21
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d22_l03/lapuanjoki/frontier_only_20261015T213501_30112_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3291,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.544,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 25.21,
+    "quadrotor1": 24.883,
+    "quadrotor2": 2.085
+   },
+   "placement_below_margin": [
+    "quadrotor2"
+   ],
+   "guard_flight_min_m": 2.085,
+   "guard_flight_below_margin": true,
+   "guard_flight_below_min": false,
+   "world": "lapuanjoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 22
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d23_l04/lapuanjoki/frontier_only_20261015T213627_31205_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3513,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 4.324,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 25.225,
+    "quadrotor1": 25.042,
+    "quadrotor2": 2.085
+   },
+   "placement_below_margin": [
+    "quadrotor2"
+   ],
+   "guard_flight_min_m": 2.085,
+   "guard_flight_below_margin": true,
+   "guard_flight_below_min": false,
+   "world": "lapuanjoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 23
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d24_l05/lapuanjoki/frontier_only_20261015T213752_32262_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3660,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.242,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 25.22,
+    "quadrotor1": 24.883,
+    "quadrotor2": 1.373
+   },
+   "placement_below_margin": [
+    "quadrotor2"
+   ],
+   "guard_flight_min_m": -2.28,
+   "guard_flight_below_margin": true,
+   "guard_flight_below_min": true,
+   "world": "lapuanjoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 24
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/lapuanjoki_W1GL_live_d25_l06/lapuanjoki/frontier_only_20261015T213923_33128_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 2920,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.057,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 25.221,
+    "quadrotor1": 24.958,
+    "quadrotor2": 2.085
+   },
+   "placement_below_margin": [
+    "quadrotor2"
+   ],
+   "guard_flight_min_m": -2.28,
+   "guard_flight_below_margin": true,
+   "guard_flight_below_min": true,
+   "world": "lapuanjoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 25
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d21_l07/aurajoki/frontier_only_20261015T214054_34030_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3255,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.209,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 16.183,
+    "quadrotor1": 24.988,
+    "quadrotor2": 24.394
+   },
+   "placement_below_margin": [],
+   "guard_flight_min_m": null,
+   "guard_flight_below_margin": false,
+   "guard_flight_below_min": false,
+   "world": "aurajoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 21
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d22_l08/aurajoki/frontier_only_20261015T214204_34725_0",
+   "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+   "samples": 3477,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.091,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 24.94,
+    "quadrotor1": 24.988,
+    "quadrotor2": 23.858
+   },
+   "placement_below_margin": [],
+   "guard_flight_min_m": null,
+   "guard_flight_below_margin": false,
+   "guard_flight_below_min": false,
+   "world": "aurajoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 22
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d23_l09/aurajoki/frontier_only_20261015T214315_35429_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3413,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.547,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 21.483,
+    "quadrotor1": 24.988,
+    "quadrotor2": 24.458
+   },
+   "placement_below_margin": [],
+   "guard_flight_min_m": null,
+   "guard_flight_below_margin": false,
+   "guard_flight_below_min": false,
+   "world": "aurajoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 23
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d24_l10/aurajoki/frontier_only_20261015T214435_36143_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3328,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.348,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 24.94,
+    "quadrotor1": 24.988,
+    "quadrotor2": 23.84
+   },
+   "placement_below_margin": [],
+   "guard_flight_min_m": null,
+   "guard_flight_below_margin": false,
+   "guard_flight_below_min": false,
+   "world": "aurajoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 24
+  },
+  {
+   "run": "external/research-artifacts/live-heldout-001/aurajoki_W1GL_live_d25_l11/aurajoki/frontier_only_20261015T214541_36753_0",
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "samples": 3767,
+   "unknown": 0,
+   "not_launched": [],
+   "min_clearance_m": 3.032,
+   "below_min": false,
+   "below_margin": false,
+   "placement_clearance_m": {
+    "quadrotor0": 24.94,
+    "quadrotor1": 24.988,
+    "quadrotor2": 23.838
+   },
+   "placement_below_margin": [],
+   "guard_flight_min_m": null,
+   "guard_flight_below_margin": false,
+   "guard_flight_below_min": false,
+   "world": "aurajoki",
+   "arm": "W1GL",
+   "stratum": "live",
+   "draw": 25
+  }
+ ],
+ "ac1": {
+  "placement_runs_below_margin": 5,
+  "placement_uavs_below_margin": 5,
+  "guard_flight_runs": 5,
+  "guard_flight_min_m": -2.28,
+  "guard_flight_runs_below_margin": 5,
+  "guard_flight_runs_below_min": 2
+ }
+}

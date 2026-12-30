@@ -1,0 +1,160 @@
+{
+ "launches": 11,
+ "valid_runs": 10,
+ "invalid_launches": [],
+ "reaches": {
+  "lapuanjoki": {
+   "n": 5,
+   "certified": 5,
+   "wilson": [
+    0.5655175352168251,
+    1.0
+   ],
+   "false": 0,
+   "min_coverage_certified": 1.0,
+   "map_iou_median": 0.9912109375,
+   "map_recall_median": 0.9950980392156863,
+   "min_commanded_segment_m": 12.35511634910816,
+   "min_measured_endpoint_m": 10.39416898565098,
+   "max_readback_error_m": 8.824986670807598e-05,
+   "travel_ratio": {
+    "median": 1.0270120259019426,
+    "min": 0.9165174723161595,
+    "max": 1.1324780814853017
+   },
+   "captures_ratio": {
+    "median": 1.0508474576271187,
+    "min": 1.0,
+    "max": 1.1323529411764706
+   },
+   "per_draw": [
+    {
+     "draw": 21,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9926101505856108,
+     "travel_m": 1432.4,
+     "offline_travel_m": 1482.8,
+     "captures": 65
+    },
+    {
+     "draw": 22,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9912109375,
+     "travel_m": 1562.9,
+     "offline_travel_m": 1464.5,
+     "captures": 69
+    },
+    {
+     "draw": 23,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9917689732142857,
+     "travel_m": 1665.3,
+     "offline_travel_m": 1621.5,
+     "captures": 73
+    },
+    {
+     "draw": 24,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9909331845445669,
+     "travel_m": 1756.7,
+     "offline_travel_m": 1551.2,
+     "captures": 77
+    },
+    {
+     "draw": 25,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9907859835264554,
+     "travel_m": 1382.2,
+     "offline_travel_m": 1508.1,
+     "captures": 62
+    }
+   ],
+   "ref_certified": 5
+  },
+  "aurajoki": {
+   "n": 5,
+   "certified": 4,
+   "wilson": [
+    0.37553462976252533,
+    0.9637758913675698
+   ],
+   "false": 0,
+   "min_coverage_certified": 1.0,
+   "map_iou_median": 0.9842442146725751,
+   "map_recall_median": 0.9923878868111865,
+   "min_commanded_segment_m": 10.000724973720645,
+   "min_measured_endpoint_m": 10.000678920705761,
+   "max_readback_error_m": 9.032522296081012e-05,
+   "travel_ratio": {
+    "median": 1.043409579173512,
+    "min": 0.9963604417670683,
+    "max": 1.1356276588989775
+   },
+   "captures_ratio": {
+    "median": 1.0895522388059702,
+    "min": 0.9852941176470589,
+    "max": 1.1515151515151516
+   },
+   "per_draw": [
+    {
+     "draw": 21,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9842442146725751,
+     "travel_m": 1550.1,
+     "offline_travel_m": 1536.3,
+     "captures": 70
+    },
+    {
+     "draw": 22,
+     "status": "NO_FEASIBLE_CONTINUATION_FOUND",
+     "coverage": 1.0,
+     "iou": 0.9835931091058244,
+     "travel_m": 1651.3,
+     "offline_travel_m": 1582.6,
+     "captures": 73
+    },
+    {
+     "draw": 23,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.985079521232989,
+     "travel_m": 1610.7,
+     "offline_travel_m": 1476.2,
+     "captures": 71
+    },
+    {
+     "draw": 24,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9837598425196851,
+     "travel_m": 1587.8,
+     "offline_travel_m": 1593.6,
+     "captures": 67
+    },
+    {
+     "draw": 25,
+     "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+     "coverage": 1.0,
+     "iou": 0.9853882777868987,
+     "travel_m": 1788.5,
+     "offline_travel_m": 1574.9,
+     "captures": 76
+    }
+   ],
+   "ref_certified": 5
+  }
+ },
+ "predictions": {
+  "LH-1_liveness": true,
+  "LH-2_certification": true,
+  "LH-3_map": true,
+  "LH-4_separation_readback": true,
+  "LH-5_cost": true
+ }
+}

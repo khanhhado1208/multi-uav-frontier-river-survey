@@ -1,0 +1,456 @@
+{
+ "contracts": {
+  "8aae66ebfea5f7f3": {
+   "planner": "frontier_only",
+   "pixel_stride": 12,
+   "plane_band_m": 1.5,
+   "pose_tolerance_m": 1.0,
+   "attitude_tolerance_deg": 0.5,
+   "height_band_m": [
+    23.0,
+    27.0
+   ],
+   "lateral_limit_m": 300.0,
+   "cell_m": 2.0,
+   "min_frontier_cells": 3,
+   "height_stride": 2,
+   "min_clearance_m": 2.0,
+   "prediction_margin_m": 1.0,
+   "safety_radius_m": 3.0,
+   "min_known_cells": 3,
+   "min_step_m": 5.0,
+   "viewpoint_margin_m": 10.0,
+   "viewpoint_separation_m": 30.0,
+   "max_viewpoint_attempts": 2,
+   "max_steps": 400,
+   "version": "SUCCESSOR-W1G",
+   "viewpoint_offsets_m": [
+    34.4,
+    24.0,
+    14.0,
+    4.0,
+    -10.0,
+    -20.0,
+    -30.0
+   ],
+   "rotated_offsets_m": [
+    15.0,
+    5.0
+   ],
+   "path_check_step_m": 2.0,
+   "record_below_plane": true,
+   "record_diagnostics": true,
+   "spawn_offsets_m": [
+    -15.0,
+    0.0,
+    15.0
+   ],
+   "joint_separation_m": 10.0,
+   "recovery_slots": true,
+   "deadlock_yield_steps": 3,
+   "hold_release_steps": 3,
+   "spawn_chainage_m": 0.0,
+   "joint_readback_tolerance_m": 0.0,
+   "assignment": "nearest_pair",
+   "utility_beta": 1.0,
+   "utility_range_m": 50.0,
+   "joint_clearance_check": true,
+   "stranded_rule": true,
+   "launch_guard": true,
+   "conservative_probes": true,
+   "launch_search_m": 30.0,
+   "launch_two_sided": true,
+   "launch_relocation": false,
+   "router_leg_probes": false,
+   "recovery_replans": 0,
+   "hold_at_goal_is_arrival": false,
+   "safety_trace": false
+  }
+ },
+ "records": {
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L0_s0/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "50ce2cc6bd0883261cd105cc14d211489037131af47b64cb1b2ec6c887862f3a",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L1_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "cba228e6fecda981f29add072ff08b73cadf6d3bc3b841342358eec5056a3ca5",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L1_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "d87a974775d2097eb887d1d3f016640005b26a865d22a5802c8ba36f1407c458",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L1_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "13bf02f96f1115cf07ae615694539f68210d7ed286230f5b31e30ff543de36ff",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L1_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "916ca6729f1285616a60d531a8356df65ed2c412ec8fc21b849a60e6a771b7b4",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L1_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "48ea3c0266e0a5c65ecf7f8da394b5a7ab17e709981dd8038a8b7a0bb035019a",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L2_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "490ba7a595ac8d2d2f6d4f8c1001f9baf5c3690743c354b5c93fedd950433d9d",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L2_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "981fa9135a420b5df04829c23c9dad1d6e96e5b6eb5a40ae0c50b1cc38de0a75",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L2_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "6f440f8b3c5a8659b144a0b7f29f798bd60188cc268851d86ee5344636d2a527",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L2_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "4066b1eb23995279e1a86c8c1ff287703a28ed9a8b8c9dd054fb5133d331037c",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L2_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "832123951b22fa03f8b59c7cdae320ac557a4e276a8d5093bd0d7acb77d9af4c",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L3_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "17ed7732f868b855834027cb388967713822c1143a87b4a9ab35b3aa8fe9662c",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L3_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "cb6b39d52600719855e84946d588c5270f957720ee36f2482512ec8e26c7e072",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L3_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "3feb78b7f3c524a12cdfad1bf9a86953b588814a2cf9eff5e3836cb90b7d0972",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L3_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "5167c907243a6aaa8198e6c98390a2536660085d741e9cfb027f7a283b00efca",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/ounasjoki_L3_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "2228d491f495629058c690ced08584227f73600ad295d31af6f7de5e57db0383",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L0_s0/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "e93042290f3d9c97ef6ed46d35aeb377d22e6ee34fd5d7e314429c856c8a0690",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L1_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "3f1153f9af454a68deba0a7423e9a643863a4d61b0a41be838f2800dcd738be5",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L1_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "2ef4356cb63b4d154f33530a71c147e74b4a6786956eda2515092e98633cd49f",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L1_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "4bfce3311fbdf98acec79b5ee521aac2cab6562680d8d83bd4a8a1504108c4a8",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L1_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "a9219c9d0eb6b2820b9c3e199b88dcc1e47b8bbd9158d76e2d9c9b68271774b0",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L1_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "99072895aca713bbf2b16441d199ae89c16cbf08ca46e73324ee1177bcb55eae",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L2_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "111312cc2a567212a620a0ca04ce646fff7e9d9cbf8069e842d39d559adb2643",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L2_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "7db3872684c15606fa9486c11b4835653dfdc3b8d813b7b39c6599e82176d82f",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L2_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "8d2fd61cb858895bd0c0d0c6ae2cc69f38ce59fa56b30a7f0d993788a0e4efb0",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L2_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "9be5417a9ee228611d128a0c88d46d87d136c206eb513a9c273715ca59387bfc",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L2_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "23e258a3fc00a125fe42d5327c43c493a0387a4012888c9a66d55c5083c01c27",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L3_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "b319648e19f2a08ab2574ec4e1f023a27ccaa7a4964b36529daeec365b0499c1",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L3_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "6df6a49eb2d7416a98a025c1de4b9ba4b7d54cde851111b82dd5075b94823692",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L3_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "72b621c76d782041df15505ec10c17e50c23140353bf417af0986e22e09221b6",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L3_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "83dcca8b5820d2f2b5e719429a7c23651e41b3fc9d163812b1ef5a14bff416b6",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/aurajoki_L3_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "9437c3dc63b2774d574d36f521716e2b875ce28f7e9a2eb44a468a04650f6cd0",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L0_s0/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "f8ac701ad68517989ce78eff677c00f1893ab62498f3077dd40803a690a389af",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L1_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "3dae6dc6f22f64a531453fad7734855d7b91555f83b2d36fd2ebf1893fffbca8",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L1_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "652338034187004942c88bdfd7fbaa9f48c2766a5718ba43eb606998233114a9",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L1_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "58e94a61ddbd5011deb600e46a137d93458134ea0f5203c4a8d2ac47a5191592",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L1_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "9a73aa933cf41418ce0c194ac5e6427d2398a51b9b7c8a065e5b47c65ab8858d",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L1_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "7d32f3d035374f3fc896be8f8963e118255055d0d4ff994f03744ae554e4d5f1",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L2_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "5b0bfa38c5dbcbdfc70289f79575a8fe1ca07479ecfc22dc32932b867f0dc16c",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L2_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "1467194beb602452e465a7d0f358eff2b97af635e43ea85bd87f45333aec1b83",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L2_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "fac2e9c31848dbdebb58a1f3cc37e9a4d62d1c2ee95f476d735a70cd6f972469",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L2_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "2a9249b0c87b262e51863faddb396f5a2f6a043e8f9864638a4a7683e41044f7",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L2_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "aa4f4e22632c220140c2e8e3287a69821b1ade18f9737c4c9c7727733b4b03b9",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L3_s20261101/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "13b9b88c621ee1ac8b45c5673c4e4fec2512cc4df6c6b13791fa4c1a371f9451",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L3_s20261102/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "6298b70a87d8b2893a9720cc0732b5122b63abaef5d302db2e585c0a1ffd9dd4",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L3_s20261103/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "ae4350e1b5775670dd05e56d5b892c0076ad24728da51fc45ab3ade4f57fee73",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L3_s20261104/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "5ae8c66350c1e729935616651f305b9accbca3675759a89948955ea20bdc6589",
+   "contract_id": "8aae66ebfea5f7f3"
+  },
+  "external/research-artifacts/rerun-c6a-g-001/lapuanjoki_L3_s20261105/result.json": {
+   "status": "TASK_COMPLETE_UNDER_DECLARED_CONTRACT",
+   "detail": null,
+   "recovery_confirmed": true,
+   "within_budget": true,
+   "sha256": "3c6fa5d77c5cbae4fe7606acc752ef81f45dc416a9bea324506e85d2d89b8b6d",
+   "contract_id": "8aae66ebfea5f7f3"
+  }
+ }
+}
